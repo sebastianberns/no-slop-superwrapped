@@ -48,6 +48,20 @@ class _RefUploads:
         self.urls: dict[str, str] = {}
         self.lock = threading.Lock()
 
+    def _fetch(self, asset_id: str, url: str) -> Path | None:
+        import httpx
+
+        suffix = Path(url.split("?")[0]).suffix.lower() or ".img"
+        dest = (self.ctx.artifact("refs") if self.ctx else Path("refs")) / f"{asset_id}-src{suffix}"
+        try:
+            r = httpx.get(url, headers={"User-Agent": "Mozilla/5.0"}, follow_redirects=True, timeout=30)
+            r.raise_for_status()
+        except httpx.HTTPError:
+            return None
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(r.content)
+        return dest
+
     def _raster(self, asset_id: str, path: Path) -> Path | None:
         if path.suffix.lower() in self.RASTER:
             return path
@@ -61,14 +75,17 @@ class _RefUploads:
         with self.lock:
             if asset_id not in self.urls:
                 if a.local_path and Path(a.local_path).is_file():
-                    path = self._raster(asset_id, Path(a.local_path))
-                    if path is None:
-                        return None
-                    self.urls[asset_id] = fal.upload(path)
+                    src = Path(a.local_path)
                 elif a.uri.startswith("http"):
-                    self.urls[asset_id] = a.uri
+                    # brand-extract keeps media remote; fetch once (brand sites often block
+                    # hotlinking from model servers), then rasterise and upload like a file
+                    src = self._fetch(asset_id, a.uri)
                 else:
+                    src = None
+                path = self._raster(asset_id, src) if src else None
+                if path is None:
                     return None
+                self.urls[asset_id] = fal.upload(path)
             return self.urls[asset_id]
 
 

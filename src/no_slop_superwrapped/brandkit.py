@@ -1,7 +1,8 @@
 """Adapter for Sebastian's brand-extract skill (.claude/skills/brand-extract).
 
 The skill measures a brand from its live site and writes a kit to outputs/<slug>/brandkit/:
-brand.json (tokens), BRAND.md (guide for agents), logos/, imagery/, videos/, fonts/.
+brand.json (tokens + an `assets` list of source URLs registered in fal Assets) and BRAND.md
+(guide for agents); media isn't downloaded, except inline-SVG logos.
 This module runs it (locally, in headless Claude Code, because it drives a browser and
 curates files), validates the kit with the skill's own validate.py, and maps it onto
 our contracts. Kits are reused across runs once they validate.
@@ -30,7 +31,7 @@ TOOLS = [
     "Read", "Write", "Edit", "Glob", "Grep", "WebFetch",
     "Bash(python3:*)", "Bash(npx agent-browser:*)", "Bash(agent-browser:*)",
     "Bash(curl:*)", "Bash(mkdir:*)", "Bash(cp:*)", "Bash(mv:*)", "Bash(ls:*)",
-    "Bash(file:*)", "Bash(ffprobe:*)", "Bash(identify:*)",
+    "Bash(file:*)", "Bash(ffprobe:*)", "Bash(identify:*)", "Bash(npx -y agent-browser:*)",
 ]
 
 PROMPT = """\
@@ -40,7 +41,9 @@ You are running non-interactively inside an automated pipeline:
 - Write the kit to {kit_dir} exactly (it does not exist yet; create it).
 - Do not ask questions. If the site has an anti-bot wall, fall back to public knowledge and
   mark those values "(from brand knowledge)" as the skill describes.
-- Do not delete files (no rm): leave leftover candidate folders under _evidence/ in place.
+- Do not delete files (no rm). If you curl a file just to inspect it, save it under
+  {kit_dir}/_evidence/inspect/ and leave it there.
+- Run register.py as the skill says (FAL_KEY is set in the environment).
 - Shell commands must be single commands (no `cd`, `&&`, `;`, pipes or loops); use absolute
   paths. Run Python scripts as `python3 <absolute path>`.
 - Finish by running `python3 {validate} {kit_dir}` and fixing problems until it prints OK.
@@ -126,7 +129,44 @@ def to_brand_kit(brand: dict[str, Any]) -> BrandKit:
 
 
 def to_assets(brand: dict[str, Any], kit: Path) -> list[Asset]:
-    """Logos, imagery samples and videos in the kit → reference assets with local paths."""
+    """The kit's curated media → reference assets.
+
+    Current kit format: brand.json `assets` = [{id, type: image|video, url | file, caption,
+    fal_asset_id}], with logo / imagery.samples / videos pointing at those ids. Media stays
+    remote (url); only inline-SVG logos are local files. Older kits (file paths, no `assets`
+    list) are still read.
+    """
+    if "assets" not in brand:
+        return _to_assets_v1(brand, kit)
+    logo = brand.get("logo", {})
+    logo_ids = [logo.get("primary"), logo.get("mark"), *(logo.get("alternates") or [])]
+    samples = {s.get("asset"): s for s in (brand.get("imagery") or {}).get("samples", [])}
+    out: list[Asset] = []
+    for a in brand["assets"]:
+        aid = a.get("id")
+        if not aid:
+            continue
+        local = (kit / a["file"]).resolve() if a.get("file") else None
+        if a.get("type") == "video":
+            kind = "video"
+        elif aid in logo_ids:
+            kind = "logo"
+        else:
+            sk = (samples.get(aid, {}).get("kind") or "").lower()
+            kind = "product_image" if any(k in sk for k in ("product", "screenshot", "app", "ui")) \
+                else "lifestyle_image"
+        caption = a.get("caption") or samples.get(aid, {}).get("caption", "")
+        if aid == logo.get("primary"):
+            caption = f"Primary logo. {logo.get('notes', '')} {caption}".strip()
+        out.append(Asset(id=aid, kind=kind, uri=a.get("url") or brand.get("sourceUrl", ""),
+                         description=caption, owner="brand",
+                         local_path=str(local) if local and local.is_file() else None,
+                         fal_asset_id=a.get("fal_asset_id")))
+    return out
+
+
+def _to_assets_v1(brand: dict[str, Any], kit: Path) -> list[Asset]:
+    """Older kits: media downloaded into the kit, referenced by relative file path."""
     out: list[Asset] = []
     seen: set[str] = set()
 

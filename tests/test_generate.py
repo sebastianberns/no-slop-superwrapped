@@ -98,3 +98,25 @@ def test_prewarmed_keyframes_are_reused(tmp_path, monkeypatch):
                                                  board.shots[1]]})
     generate._keyframes([changed], generate._RefUploads(enhanced), ctx)
     assert len(image_calls) == 3  # only the changed shot re-renders
+
+
+def test_remote_svg_reference_is_fetched_rasterised_and_uploaded(tmp_path, monkeypatch):
+    import httpx
+    svg = b'<svg xmlns="http://www.w3.org/2000/svg" width="40" height="20"><rect width="40" height="20" fill="#5b6f00"/></svg>'
+
+    class R:
+        content = svg
+        def raise_for_status(self): pass
+
+    monkeypatch.setattr(httpx, "get", lambda *a, **k: R())
+    uploaded = []
+    monkeypatch.setattr(fal, "upload", lambda p: uploaded.append(Path(p)) or "https://fal/u.png")
+    enhanced = EnhancedBrief(brief=Brief(slug="x", name="x", description="d", raw="r"),
+                             brand_summary="s", brand_kit=BrandKit(), products=[], objective="o",
+                             audience="a", assets=[Asset(id="logo", kind="logo", uri="https://brand/logo.svg"),
+                                                   Asset(id="loop", kind="video", uri="https://brand/l.mp4")])
+    ctx = RunContext.create("x", "b", run_dir=tmp_path / "run")
+    refs = generate._RefUploads(enhanced, ctx)
+    assert refs.url("logo") == "https://fal/u.png"
+    assert uploaded[0].suffix == ".png" and uploaded[0].stat().st_size > 0  # rendered SVG
+    assert refs.url("loop") is None  # videos aren't image references

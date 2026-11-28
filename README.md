@@ -58,15 +58,19 @@ pipeline. `skills.py` runs them in one of two ways:
 `NOSLOP_ENHANCE_MODE=brandkit`):
 
 1. It runs locally through `claude -p` and writes a measured kit to `outputs/<slug>/brandkit/`:
-   `brand.json`, `BRAND.md`, and logos, imagery, videos and fonts. If a kit already there
-   passes the skill's `validate.py`, it's reused and costs nothing.
+   `brand.json` (tokens plus an `assets` list of source URLs, registered in fal Assets by the
+   skill's `register.py`) and `BRAND.md`. Media isn't downloaded, apart from inline-SVG logos. If
+   a kit already there passes the skill's `validate.py`, it's reused and costs nothing.
 2. The prompt adapts the skill to run without a person: write to the exact path, don't ask
-   questions, don't delete files, use single shell commands only, and keep running
-   `validate.py` until it prints OK. The tool allowlist is `python3`, `agent-browser`,
+   questions, don't delete files, use single shell commands only, keep running
+   `validate.py` until it prints OK, then run `register.py`. The tool allowlist is `python3`, `agent-browser`,
    `curl`, `mkdir`, `cp`, `mv`, `ls`, `file`, `ffprobe`, plus file reads, writes and web fetch.
 3. The pipeline validates the kit itself, then maps the measured values straight into
-   `BrandKit`. Logos, imagery and videos become reference assets with local paths, and
-   generation conditions keyframes on them. SVG and WebP files are converted to PNG first.
+   `BrandKit`. Each kit asset becomes a reference asset (source URL, fal asset id, a local path
+   for inline SVGs). When a shot needs one, generation downloads it once, converts it to PNG if
+   it isn't one (SVG via ffmpeg's librsvg, WebP), uploads it to fal storage, and conditions the
+   keyframe on it. Brand sites often block hotlinking, so the source URL isn't passed to the
+   model directly.
 4. One fal call then reads the brief, `BRAND.md` and `brand.json` to fill in what the kit
    doesn't state: product truth, products, objective, audience, brand sounds, dos and don'ts.
    `BRAND.md` itself is passed on to ideation as `brand_guide`.
