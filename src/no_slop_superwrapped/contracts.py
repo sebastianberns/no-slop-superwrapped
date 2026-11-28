@@ -93,7 +93,7 @@ class Concept(BaseModel):
 
 class Shot(BaseModel):
     id: str
-    duration_s: float = Field(ge=1.0, le=10.0)
+    duration_s: float = Field(description="Seconds; ideation checks keep it within 1.5-6")
     purpose: Literal["hook", "build", "product", "payoff", "endcard"]
     render: Literal["t2v", "i2v", "image_kenburns"] = "i2v"
     keyframe_prompt: str  # still image prompt (used for i2v / image_kenburns)

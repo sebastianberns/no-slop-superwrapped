@@ -13,6 +13,7 @@ The file is rewritten after every step so a crash still leaves a usable trace.
 from __future__ import annotations
 
 import json
+import threading
 import time
 from contextlib import contextmanager
 from contextvars import ContextVar
@@ -54,12 +55,14 @@ class Tracer:
         if path.exists():  # resuming a run: keep earlier steps
             self.data = json.loads(path.read_text())
         self._steps: list[Step] = []
+        self._lock = threading.RLock()  # stages may open steps from worker threads
 
     @contextmanager
     def step(self, name: str, inputs: dict[str, Any] | None = None) -> Iterator[Step]:
-        step = Step(id=f"step-{len(self.data['steps']) + len(self._steps) + 1}", name=name,
-                    inputs=inputs or {})
-        self._steps.append(step)
+        with self._lock:
+            step = Step(id=f"step-{len(self.data['steps']) + len(self._steps) + 1}", name=name,
+                        inputs=inputs or {})
+            self._steps.append(step)
         token = _current_step.set(step)
         t0 = time.monotonic()
         try:
@@ -77,10 +80,11 @@ class Tracer:
         self.flush()
 
     def flush(self) -> None:
-        out = dict(self.data)
-        out["steps"] = self.data["steps"] + [asdict(s) for s in self._steps]
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        self.path.write_text(json.dumps(out, indent=2, default=str))
+        with self._lock:
+            out = dict(self.data)
+            out["steps"] = self.data["steps"] + [asdict(s) for s in self._steps]
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+            self.path.write_text(json.dumps(out, indent=2, default=str))
 
     def finish(self, output_video: str | None) -> None:
         self.set(output_video=output_video, finished_at=_now())
