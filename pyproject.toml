@@ -7,7 +7,9 @@ authors = [
     { name = "Sebastian Berns", email = "sebastianberns@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "fal>=1.85.0",
+]
 
 [project.scripts]
 no-slop-superwrapped = "no_slop_superwrapped:main"
