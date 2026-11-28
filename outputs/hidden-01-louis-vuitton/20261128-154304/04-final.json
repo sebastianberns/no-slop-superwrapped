@@ -1,0 +1,172 @@
+{
+  "path": "outputs/hidden-01-louis-vuitton/20261128-154304/final.mp4",
+  "duration_s": 18.065,
+  "storyboard_title": "A Louis Vuitton trunk opens like a theatre, and inside a hand-built puppet world shows a tiny trunk travelling from 1854 Paris to today's Singapore. Then the camera pulls back and the whole world fits inside the lid.",
+  "contact_sheet": "outputs/hidden-01-louis-vuitton/20261128-154304/contact_sheet.jpg",
+  "critique": {
+    "stage": "final",
+    "item_id": "c1",
+    "scores": {
+      "craft": 4,
+      "emotional_payoff": 3,
+      "rewatchability": 4,
+      "edit_rhythm": 3,
+      "sound_design": 2,
+      "artefact_free": 2,
+      "first_3s": 3,
+      "type_and_end_frame": 1
+    },
+    "evidence": {
+      "craft": "Production design is the standout. The s2-s4 toy-theatre stages read as authored practical craft in the spirit of rule 31: painted Paris quay flats, a wave-row sea, a brass-rail proscenium, and a wire-hung biplane lifting the trunk off a flatcar on a cut-out viaduct. The grade still jumps from cream (s2) to sunset (s3) to saturated blue and pink (s4).",
+      "emotional_payoff": "The pull-back at ~12.4s, revealing the whole journey glowing inside an open trunk on a marble floor, is a real turn at ~68%. Three things blunt it: the s4 inverted-glass pavilion becomes a small gazebo lantern in the s5 miniature, the daylight room is flat, and the brass-click rhyme on the lid seal is missing.",
+      "rewatchability": "The s5 reveal invites a second viewing to spot the quay, viaduct and pavilion packed inside the trunk, and the glow match cut from s4 to s5 is a moment worth showing someone.",
+      "edit_rhythm": "Cuts land on beats and the payoff cut hits the drop at 12.4s after 0.5s of silence. However, s2-s5 run at a near-uniform 3-4s each with no quick-hold-quick variation, so the rhythm reads as even rather than shaped.",
+      "sound_design": "The delivered audio is a licensed 136 BPM violin/piano/synth track instead of the designed 66 BPM chamber score. There is zero foley: no key ticks, no brass click at 1.4s or its repeat on the lid seal, no crank, rail or pulley sounds, and no Paris footsteps. Sound does nothing the picture doesn't, though the track is melodic and cut-aware, so it is not a hard fail.",
+      "artefact_free": "In s1 the key changes shape mid-shot: frames 1-2 show a smooth bowless shaft, and frames 3-4 show a notched bit sitting outside the lock. The trunk also jumps position on the s4 jetty, and the pavilion's geometry doesn't survive into the s5 miniature, so the cut has a stitched feel.",
+      "first_3s": "The brass lock close-up is brand-specific and the key starts turning immediately. But it is slow and, without its designed tick-tick-click foley, plays as a quiet still-like opener rather than a sensory hook.",
+      "type_and_end_frame": "s6 is ~2.5s of blank brown ground with no white logo and no 'L'Art du Voyage' line, so the film ends with the brand unrecognisable."
+    },
+    "hard_fails": [
+      "visible_morphing_or_flicker"
+    ],
+    "soft_penalties": [
+      "Painterly flats in s4 drift toward a saturated pink/blue AI-poster palette inconsistent with s2-s3",
+      "Narrative-shape loop not closed: the opening click motif never returns in the delivered audio"
+    ],
+    "top_fix": "Re-render c1-s1 from the trunk-lock reference with the key already seated and its bow kept rigid throughout. It should be one solid key rotating a single quarter-turn, so no bit or teeth ever appear outside the lock. Trim to the clean frames if needed. This clears the hard fail. Then lay the planned foley (two ticks plus the brass click at 1.4s, repeated identically on the s5 lid seal) and the end card, which are already specified.",
+    "weighted_total": 48.8,
+    "pass_threshold": 72,
+    "verdict": "reject"
+  },
+  "music": {
+    "source": "itunes preview",
+    "query": "Jóhann Jóhannsson Flight from the City",
+    "artist": "Francesca Guccione, Ben J. Connolly & Bryan Senti",
+    "title": "Flight from the City (Arranged for Violin, Piano and Synthesizers by Francesca Guccione)",
+    "path": "outputs/hidden-01-louis-vuitton/20261128-154304/music/6833108729.m4a",
+    "score": 3.618,
+    "tempo_bpm": 136.0,
+    "melodic": 0.91,
+    "section": {
+      "start": 0.372,
+      "end": 18.437,
+      "length": 18.065
+    },
+    "drop": 12.399,
+    "silence_before_drop": [
+      11.899,
+      12.399
+    ],
+    "beats": [
+      0.0,
+      0.488,
+      0.929,
+      1.347,
+      1.858,
+      2.322,
+      2.81,
+      3.32,
+      3.808,
+      4.272,
+      4.69,
+      5.108,
+      5.55,
+      5.968,
+      6.385,
+      6.803,
+      7.198,
+      7.639,
+      8.057,
+      8.499,
+      8.94,
+      9.358,
+      9.776,
+      10.217,
+      10.635,
+      11.076,
+      11.517,
+      11.958,
+      12.399,
+      12.91,
+      13.351,
+      13.769,
+      14.211,
+      14.675,
+      15.116,
+      15.604,
+      16.091,
+      16.556,
+      17.067,
+      17.554,
+      18.065
+    ],
+    "bars": [
+      0.0,
+      1.858,
+      3.808,
+      5.55,
+      7.198,
+      8.94,
+      10.635,
+      12.399,
+      14.211,
+      16.091,
+      18.065
+    ],
+    "cuts": [
+      1.858,
+      5.968,
+      9.358,
+      12.399,
+      15.604
+    ],
+    "beat_period": 0.441,
+    "candidates": [
+      {
+        "query": "Jóhann Jóhannsson Flight from the City",
+        "artist": "Francesca Guccione, Ben J. Connolly & Bryan Senti",
+        "title": "Flight from the City (Arranged for Violin, Piano and Synthesizers by Francesca Guccione)",
+        "score": 3.618,
+        "tempo_bpm": 136.0,
+        "melodic": 0.91,
+        "error": null
+      },
+      {
+        "query": "A Winged Victory for the Sullen Steep Hills of Vicodin Tears",
+        "artist": "A Winged Victory For The Sullen",
+        "title": "Steep Hills of Vicodin Tears",
+        "score": 2.687,
+        "tempo_bpm": 172.3,
+        "melodic": 0.95,
+        "error": null
+      },
+      {
+        "query": "Yann Tiersen Porz Goret",
+        "artist": "Dalal",
+        "title": "Porz Goret",
+        "score": 2.544,
+        "tempo_bpm": 136.0,
+        "melodic": 0.98,
+        "error": null
+      },
+      {
+        "query": "Dustin O'Halloran We Move Lightly",
+        "artist": "Dustin O'Halloran",
+        "title": "We Move Lightly",
+        "score": 2.409,
+        "tempo_bpm": 152.0,
+        "melodic": 0.98,
+        "error": null
+      },
+      {
+        "query": "Ólafur Arnalds Ljósið",
+        "artist": "Ólafur Arnalds",
+        "title": "Ljósið",
+        "score": 2.247,
+        "tempo_bpm": 143.6,
+        "melodic": 0.99,
+        "error": null
+      }
+    ]
+  }
+}
