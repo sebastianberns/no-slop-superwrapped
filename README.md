@@ -3,6 +3,145 @@
 **36 Labs × fal**
 Ramen Space, Saturday 28 November 2026
 
+## Our system
+
+A Python CLI that turns a brief into a finished 15-20 second video in four stages. Each
+stage reads the previous stage's JSON and writes its own, and every model call is logged to
+`traces.json`.
+
+```
+briefs/x.md
+   │
+   ▼  enhance    LOCAL · Claude Code + enhancement skill (Sebastian)
+   │             web fetch/search, curl → brand kit, product truth, reference images
+   │             → 01-enhanced.json, assets/
+   ▼  ideate     fal · Claude Opus 5.5 + whats-good skill (Sam)
+   │             constraints → concepts → critique/score → storyboards
+   │             → 02-storyboards.json
+   ▼  generate   fal · FLUX 3 keyframes → Kling 4.0 Flash image-to-video
+   │             → 03-clips.json, keyframes/, clips/
+   ▼  assemble   local · ffmpeg trim + concat
+                 → final.mp4, 04-final.json        (+ traces.json throughout)
+```
+
+| Stage | Module | Who | What it does |
+|---|---|---|---|
+| enhance | `stages/enhance.py` | Sebastian (skill) | Researches the brand and writes the brand kit (palette, type, voice, visual and sonic signatures), product truth, objective, audience and assumptions. Downloads real logo and product reference images to `<run>/assets/`. |
+| ideate | `stages/ideate/` | ideation engine + Sam (whats-good skill) | Samples creative constraints, writes concepts, critiques and ranks them, then develops the best into shot-by-shot storyboards with automated checks. |
+| generate | `stages/generate.py` | open | Renders each shot of the chosen storyboard in parallel: a keyframe image, then image-to-video (or a slow zoom for a near-static shot). |
+| assemble | `stages/assemble.py` | open | Trims each clip to its storyboard length and cuts them together. Still to do: overlay text, end frame, music and sound. |
+
+### Where things run, and why
+
+- **Enhancement runs locally in headless Claude Code** (`claude -p`), because it needs real
+  tools: fetching pages, searching, downloading images. It bills to your Claude Code login or
+  `ANTHROPIC_API_KEY`. It may only use web fetch and search, `curl`, `mkdir`, `file`, `ls`,
+  and file reads and writes.
+- **Everything else runs on fal**, so it uses our fal credits:
+  - Claude Opus 5.5 through `openrouter/router` (`openrouter/router/vision` when the model
+    needs to see images)
+  - images and video through fal models
+- fal's LLM endpoint has no structured-output option. So `llm.py` puts the JSON schema in
+  the prompt, validates the reply with Pydantic, and retries with the error.
+
+### Skills
+
+Skills live in `.claude/skills/<name>/` and are the source of truth for their part of the
+pipeline. `skills.py` runs them in one of two ways:
+
+- **Locally** (`skills.run_local`): headless Claude Code in the repo, with tools, returning
+  JSON that matches a Pydantic schema. Used for enhancement.
+- **On fal** (`skills.run`): `SKILL.md` plus the reference `.md` files become the system
+  prompt. No tools are available, so anything the skill needs is passed in as data.
+
+**Plugging in the enhancement skill (Sebastian):**
+
+1. Put it at `.claude/skills/brief-enhancement/SKILL.md`, or anywhere else under
+   `.claude/skills/` and set `NOSLOP_ENHANCE_SKILL=<name>`. Until it's there, a built-in
+   prompt does the job.
+2. The pipeline asks it, through `claude -p` and a JSON schema, to return the
+   `EnhancementDraft` fields in `stages/enhance.py`. That's `EnhancedBrief` in
+   `contracts.py` without the brief itself:
+   - `brand_summary`
+   - `brand_kit`: palette, typography, voice, `visual_signatures`, `sonic_signatures`, dos, don'ts
+   - `products`
+   - `product_truth`
+   - `objective`
+   - `audience`
+   - `assets`: each with `id`, `kind`, `uri`, `owner` (brand or third party), `local_path`
+   - `assumptions`
+3. Downloaded files must be saved under `<run>/assets/`, with `local_path` set to the
+   absolute path. Assets pointing at missing files or files outside the run folder are
+   dropped.
+4. Shell commands must be single `curl`, `mkdir`, `file` or `ls` calls: no `cd`, `&&` or
+   pipes. Anything else is refused by the tool allowlist.
+
+**whats-good (Sam)** supplies the pipeline's taste. Its scripts run locally as-is: `sample_constraints.py`
+picks the creative constraints, and `score.py` turns rubric scores into a verdict. Its `SKILL.md` and craft library are
+the system prompt for the concept, storyboard and critique calls. (The wiring into
+`stages/ideate` is in progress on `ideation/whats-good`.)
+
+### Setup
+
+```sh
+curl -LsSf https://astral.sh/uv/install.sh | sh     # uv; Python 3.12 comes with it
+uv sync
+cp .env.example .env                                  # add FAL_KEY
+claude                                                # log in once, used by local enhancement
+```
+
+| Variable | Needed for | Default |
+|---|---|---|
+| `FAL_KEY` | everything on fal | required |
+| `NOSLOP_ENHANCE_MODE` | `local` (Claude Code) or `fal` (no tools) | `local` |
+| `NOSLOP_ENHANCE_SKILL` | enhancement skill folder name | `brief-enhancement` |
+| `NOSLOP_FAL_LLM_MODEL` | LLM on fal | `anthropic/claude-opus-5.5` |
+| `NOSLOP_IMAGE_MODEL` / `NOSLOP_VIDEO_MODEL` | fal image / video models | `blackforestlabs/flux-3/text-to-image` / `kling/v4/flash/image-to-video` |
+| `NOSLOP_LLM_PROVIDER` | `anthropic` to call the Anthropic API directly (needs `ANTHROPIC_API_KEY`) | `fal` |
+| `NOSLOP_LOCAL_MODEL`, `NOSLOP_LOCAL_TIMEOUT_S` | Claude Code model and timeout for local skills | Claude Code default, 900s |
+
+### Running it
+
+```sh
+uv run no-slop-superwrapped run briefs/04-granola.md                  # end to end
+uv run no-slop-superwrapped run briefs/04-granola.md --dry-run        # placeholders, no API calls
+uv run no-slop-superwrapped enhance briefs/04-granola.md --run-dir outputs/04-granola/test
+uv run no-slop-superwrapped ideate outputs/04-granola/test/01-enhanced.json --run-dir outputs/04-granola/test
+uv run no-slop-superwrapped run briefs/04-granola.md --from generate --run-dir outputs/04-granola/test  # resume
+uv run pytest
+```
+
+Each run writes to `outputs/<brief>/<run-id>/`:
+
+- `00-brief.json` … `04-final.json`: each stage's output
+- `assets/`: reference images from enhancement
+- `keyframes/`
+- `clips/`: not committed
+- `final.mp4`
+- `traces.json`: every step, with its prompts, model and tool calls, outputs, cost and timing
+
+### Code map
+
+```
+src/no_slop_superwrapped/
+├── cli.py          # typer CLI: run / enhance / ideate / generate / assemble
+├── contracts.py    # Pydantic models passed between stages: the shared interface
+├── trace.py        # traces.json writer; llm/fal/skill calls attach to the open step
+├── llm.py          # structured LLM calls: fal (default) or Anthropic
+├── fal.py          # fal-client wrapper (run / upload / download), traced
+├── skills.py       # run a .claude/skills skill on fal, or locally via Claude Code
+├── site.py         # plain-HTTP site fetch (used by enhance in fal mode)
+├── assets.py       # fal Assets library client (not used by the pipeline yet)
+├── goodness/       # base rubric (rules.yaml), to be replaced by whats-good
+└── stages/         # enhance, ideate/, generate, assemble
+```
+
+See `prior-art/REGISTER.md` for what inspired us, and `AGENTS.md` for coding-agent rules.
+
+---
+
+# The challenge brief
+
 ## Why we are here
 
 Generating a video from a prompt takes thirty seconds. Knowing what to make, how to compose it and whether it actually engages the viewer is the unsolved problem.

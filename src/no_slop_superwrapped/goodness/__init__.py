@@ -1,16 +1,25 @@
 """The "what's good" store: rubric principles + case studies.
 
-Ideation and critique depend only on the GoodnessStore protocol, so the stub
-(rules.yaml) can be swapped for a real store without touching the stages.
+Ideation and critique depend only on the GoodnessStore protocol.
+
+- YamlGoodnessStore: the base rubric in rules.yaml (always loaded)
+- the whats-good skill (.claude/skills/whats-good) will replace this; see load_store
 """
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
-from typing import Protocol
+from typing import TYPE_CHECKING, Protocol
 
 import yaml
 from pydantic import BaseModel
+
+
+if TYPE_CHECKING:
+    from ..context import RunContext
+    from ..contracts import EnhancedBrief
+
 
 
 class Principle(BaseModel):
@@ -43,8 +52,11 @@ class YamlGoodnessStore:
         return self._principles
 
     def case_studies(self, query: str, k: int = 5) -> list[CaseStudy]:
-        return self._cases[:k]  # TODO: real retrieval
+        return self._cases[:k]
 
 
-def load_store() -> GoodnessStore:
+def load_store(enhanced: "EnhancedBrief | None" = None,
+               ctx: "RunContext | None" = None) -> GoodnessStore:
+    """Base rubric for now. TODO: drive ideation/critique from .claude/skills/whats-good
+    (its sample_constraints.py, critic_rubric.json and score.py) instead."""
     return YamlGoodnessStore(Path(__file__).with_name("rules.yaml"))

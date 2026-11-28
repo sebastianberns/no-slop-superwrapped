@@ -38,11 +38,15 @@ def structured(
     system: str | None = None,
     effort: Effort = "high",
     max_tokens: int = 16000,
+    web_search: bool = False,
 ) -> T:
-    """One LLM call that returns a validated `schema` instance."""
+    """One LLM call that returns a validated `schema` instance.
+
+    web_search lets the model search the web (fal route only; billed on top of tokens).
+    """
     if PROVIDER == "anthropic":
         return _anthropic(prompt, schema, system=system, effort=effort, max_tokens=max_tokens)
-    return _fal(prompt, schema, system=system, max_tokens=max_tokens)
+    return _fal(prompt, schema, system=system, max_tokens=max_tokens, web_search=web_search)
 
 
 # --------------------------------------------------------------------------- fal
@@ -58,7 +62,8 @@ JSON: no prose, no markdown code fences.
 """
 
 
-def _fal(prompt: str, schema: type[T], *, system: str | None, max_tokens: int) -> T:
+def _fal(prompt: str, schema: type[T], *, system: str | None, max_tokens: int,
+         web_search: bool = False) -> T:
     import fal_client
 
     full_prompt = prompt + _JSON_INSTRUCTIONS.format(schema=json.dumps(schema.model_json_schema()))
@@ -73,6 +78,8 @@ def _fal(prompt: str, schema: type[T], *, system: str | None, max_tokens: int) -
         args = {"model": FAL_MODEL, "prompt": p, "max_tokens": max_tokens, "reasoning": True}
         if system:
             args["system_prompt"] = system
+        if web_search:
+            args["enable_web_search"] = True
         result = fal_client.subscribe(FAL_ENDPOINT, arguments=args)
         text = result.get("output") or ""
         try:
