@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from no-slop-superwrapped!")
+from .cli import main
+
+__all__ = ["main"]

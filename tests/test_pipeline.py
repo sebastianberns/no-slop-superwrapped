@@ -1,0 +1,47 @@
+import json
+from pathlib import Path
+
+from typer.testing import CliRunner
+
+from no_slop_superwrapped.cli import app
+from no_slop_superwrapped.contracts import StoryboardSet
+
+ROOT = Path(__file__).resolve().parents[1]
+runner = CliRunner()
+
+
+def test_dry_run_end_to_end(tmp_path):
+    run_dir = tmp_path / "run"
+    result = runner.invoke(app, ["run", str(ROOT / "briefs/01-ep-133.md"), "--dry-run",
+                                 "--seed", "1", "--run-dir", str(run_dir)])
+    assert result.exit_code == 0, result.output
+
+    assert (run_dir / "final.mp4").stat().st_size > 0
+    trace = json.loads((run_dir / "traces.json").read_text())
+    assert trace["output_video"].endswith("final.mp4")
+    assert trace["finished_at"]
+    assert [s["name"] for s in trace["steps"]][0] == "enhance"
+
+    boards = StoryboardSet.model_validate_json((run_dir / "02-storyboards.json").read_text())
+    assert 15 <= boards.chosen.duration_s <= 20
+
+
+def test_resume_keeps_seed(tmp_path):
+    run_dir = tmp_path / "run"
+    brief = str(ROOT / "briefs/02-nike.md")
+    runner.invoke(app, ["run", brief, "--dry-run", "--seed", "42", "--run-dir", str(run_dir)])
+    result = runner.invoke(app, ["run", brief, "--dry-run", "--from", "generate",
+                                 "--run-dir", str(run_dir)])
+    assert result.exit_code == 0, result.output
+    assert json.loads((run_dir / "traces.json").read_text())["seed"] == 42
+
+
+def test_territories_vary_by_seed():
+    import random
+
+    from no_slop_superwrapped.stages.ideate.territories import sample
+
+    a = sample(random.Random(1), 6)
+    b = sample(random.Random(2), 6)
+    assert len({t.format for t in a}) == 6
+    assert a != b
