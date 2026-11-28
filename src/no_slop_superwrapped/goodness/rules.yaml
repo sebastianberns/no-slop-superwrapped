@@ -1,0 +1,66 @@
+# Stub "what's good" rubric. Our own wording; `source` names the inspiration
+# (see prior-art/REGISTER.md). Critique steps log which ids fired into traces.json.
+
+principles:
+  - id: hook-first
+    text: The first 1.5 seconds must earn the rest; plan the hook before anything else.
+    applies_to: [concept, storyboard]
+    weight: 2.0
+    source: brag
+  - id: one-idea
+    text: One single-minded idea per film. If it needs "and", cut one half.
+    applies_to: [concept]
+    weight: 1.5
+    source: 36labs
+  - id: stranger-test
+    text: After one viewing a stranger knows what it is, who it's for and why it's different.
+    applies_to: [concept, storyboard]
+    weight: 1.5
+    source: brag
+  - id: product-is-hero
+    text: The product is seen doing its thing, not described. No abstract filler shots.
+    applies_to: [storyboard]
+    weight: 1.5
+    source: brag
+  - id: brand-early
+    text: A recognisable brand cue (colour, shape, sound, product) lands within the first 3 seconds.
+    applies_to: [storyboard]
+    weight: 1.0
+    source: 36labs
+  - id: specific-not-generic
+    text: It could only be for this brand. Swap the logo for a competitor's and it should break.
+    applies_to: [concept, storyboard]
+    weight: 2.0
+    source: brag
+  - id: sound-off
+    text: The story reads with the sound off; audio adds, it doesn't carry.
+    applies_to: [storyboard]
+    weight: 1.0
+    source: 36labs
+  - id: every-frame-postable
+    text: Any frozen frame is worth sharing on its own.
+    applies_to: [storyboard]
+    weight: 1.0
+    source: brag
+  - id: one-dominant-thing
+    text: Each shot has one dominant subject; colour shifts only when the story turns.
+    applies_to: [storyboard]
+    weight: 1.0
+    source: cvt:video-design
+  - id: reading-time
+    text: Overlay text gets ~0.3s per word fully settled on screen; cut copy rather than rush it.
+    applies_to: [overlay_text]
+    weight: 1.0
+    source: brag
+  - id: no-stock-phrasing
+    text: No stock marketing or AI phrasing (e.g. "seamless", "elevate", "unleash", "game-changer").
+    applies_to: [overlay_text]
+    weight: 1.0
+    source: cvt:copy_lint
+  - id: model-feasible
+    text: Avoid what video models do badly - legible in-video text, hand close-ups, crowds, long continuous takes, uncontrolled character drift.
+    applies_to: [storyboard]
+    weight: 1.5
+    source: 36labs
+
+case_studies: []  # to be filled by the "what's good" engine
