@@ -23,7 +23,7 @@ outputs/<slug>/brandkit/
 └── _evidence/      # raw harvest: evidence.json, page.html, css.txt, screenshot.png, fal-assets.json
 ```
 
-No media is downloaded. Logos, imagery and videos are listed in `brand.json` `assets` by source URL and registered with the fal Assets API (`https://api.fal.ai/v1/assets/uploads`, needs `FAL_KEY`). Fonts are recorded as URLs only (fal Assets has no font type).
+No media is downloaded. Logos, imagery and videos are listed in `brand.json` `assets` by source URL and copied to fal storage (the Assets API only accepts fal-hosted URLs) and registered with the fal Assets API (`https://api.fal.ai/v1/assets/uploads`, needs `FAL_KEY`) in a collection named after the project slug. Fonts are recorded as URLs only (fal Assets has no font type).
 
 Resolve `outputs/` relative to the repo root (create if missing). Pipeline runs live beside it as `outputs/<slug>/<run-id>/`; do not touch them. If `outputs/<slug>/brandkit/` already exists, ask before overwriting (non-interactively, write to `brandkit-2` instead).
 
