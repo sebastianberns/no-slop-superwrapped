@@ -32,7 +32,7 @@ Include the final video (repo path or public link) and `traces.json` path for ea
 |---|---|---|
 | hidden-01-louis-vuitton | [`outputs/hidden-01-louis-vuitton/20261128-154304/final.mp4`](outputs/hidden-01-louis-vuitton/20261128-154304/final.mp4) (finished after the deadline; final critique pending) | [`outputs/hidden-01-louis-vuitton/20261128-154304/traces.json`](outputs/hidden-01-louis-vuitton/20261128-154304/traces.json) |
 | hidden-02-no-slop-allowed | still rendering at the deadline (see notes) | [`outputs/hidden-02-no-slop-allowed/20261128-154304/traces.json`](outputs/hidden-02-no-slop-allowed/20261128-154304/traces.json) |
-| hidden-03-drake | [`outputs/hidden-03-drake/20261128-154304/final.mp4`](outputs/hidden-03-drake/20261128-154304/final.mp4) (finished after the deadline; final critique pending) | [`outputs/hidden-03-drake/20261128-154304/traces.json`](outputs/hidden-03-drake/20261128-154304/traces.json) |
+| hidden-03-drake | [`outputs/hidden-03-drake/20261128-154304/final.mp4`](outputs/hidden-03-drake/20261128-154304/final.mp4) (finished after the deadline; final gate 31.2/100, revise, no hard fails) | [`outputs/hidden-03-drake/20261128-154304/traces.json`](outputs/hidden-03-drake/20261128-154304/traces.json) |
 
 Each brief's measured brand kit (from the brand-extract skill) is in `outputs/<brief>/brandkit/`.
 

@@ -1,0 +1,170 @@
+{
+  "path": "outputs/hidden-03-drake/20261128-154304/final.mp4",
+  "duration_s": 18.46,
+  "storyboard_title": "A red record starts playing in Drake's frozen house, and the snow, wind and fog dance to it room by room; then the needle lifts and the house freezes back exactly as it was.",
+  "contact_sheet": "outputs/hidden-03-drake/20261128-154304/contact_sheet.jpg",
+  "critique": {
+    "stage": "final",
+    "item_id": "c3",
+    "scores": {
+      "craft": 3,
+      "emotional_payoff": 2,
+      "rewatchability": 2,
+      "edit_rhythm": 3,
+      "sound_design": 2,
+      "artefact_free": 2,
+      "first_3s": 2,
+      "type_and_end_frame": 1
+    },
+    "evidence": {
+      "craft": "The frozen isometric-diorama production design is specific and consistent in camera angle across all six rooms (house, red-vinyl studio, icicled bedroom, frozen pool), but the bedroom (frames 11-16) is graded warmer and greyer than the frost-blue shots, and the unified grade, blur-to-sharp and type are not applied, so no single axis reaches award level yet.",
+      "emotional_payoff": "The turn at s5 (frame 24) cuts straight to an already-melted dark patch with steam, and the lilo barely moves across frames 25-30; the delivered audio puts its 0.5s silence and drop at 14.77s on the cut to s6, not at the 11.5s turn, so the hang-and-release never lands.",
+      "rewatchability": "The roof-snow gust swallowing the G-Wagons (frames 33-35) is the one showable moment, but the planned loop breaks: s6's mansard-roof château with dormers (frames 31-37) is a different building from the gabled two-storey house in s1 (frames 1-4).",
+      "edit_rhythm": "Every cut lands on a beat and the shared isometric angle works as a graphic rhyme, but the shot lengths (1.8/3.3/2.8/3.7/3.2/3.7s) are near-uniform with no quick-hold-quick variation, and the money shot (the turn) is not held or set apart.",
+      "sound_design": "The delivered audio is a third-party iTunes preview ('Thinkin Bout You', 129 BPM, uncleared) with no foley at all: no snow-puff thumps, tuned icicle drips, ice crack, needle-lift or interface ticks. The spatial low-pass arc that carried the concept is absent; only the melody is in its favour.",
+      "artefact_free": "The house architecture changes between s1 and s6, the G-Wagon count and arrangement shifts through the snow burst (frames 32 vs 36-37), and the bedroom grade mismatch gives a stitched-clip feel, although no clear in-shot melting is visible.",
+      "first_3s": "Frames 1-4 are a near-static wide establishing view of the house with only a faint snow puff by the cars, and the blur-to-sharp resolve is not applied, so almost nothing changes in the first second; the frozen-miniature look is the only pull.",
+      "type_and_end_frame": "No overlay has been applied, so the end frame (frames 35-37) holds about 1.5s on the château with no 'Drake Related' mark, no 'Explore' and no ®, and the brand cannot be recognised beyond the mansion and G-Wagons."
+    },
+    "hard_fails": [],
+    "soft_penalties": [
+      "Hook is a default wide establishing view of the house with no change in the first second (frames 1-4)",
+      "Loop target broken: the payoff house (mansard château) does not match the opening house, so the last-frame-rhymes-first shape fails"
+    ],
+    "top_fix": "Replace the Frank Ocean preview with the briefed original 82 BPM Rhodes/sub/crackle track and build the full foley pass to the existing cuts. Run the spatial low-pass arc (through walls at s1, close at s2, one wall away at s3, outside at s4). Move the 0.5s total silence to 11.5s on the s5 cut, followed by a glassy ice crack and the unfiltered chorus. Add snow-puff thumps on kicks, tuned icicle drips in s3, the stereo wind circle in s4, the needle-lift at about 15.5s and the dry ticks on room changes. This makes the turn land, cures the uncleared-music problem and gives the sound work the picture can't do. After that, re-render s6 from the s1 house so the loop closes.",
+    "weighted_total": 31.2,
+    "pass_threshold": 72,
+    "verdict": "revise"
+  },
+  "music": {
+    "source": "itunes preview",
+    "query": "Frank Ocean Sweet Life",
+    "artist": "Frank Ocean",
+    "title": "Thinkin Bout You",
+    "path": "outputs/hidden-03-drake/20261128-154304/music/1440766128.m4a",
+    "score": 2.973,
+    "tempo_bpm": 129.2,
+    "melodic": 0.89,
+    "section": {
+      "start": 5.944,
+      "end": 24.404,
+      "length": 18.46
+    },
+    "drop": 14.768,
+    "silence_before_drop": [
+      14.268,
+      14.768
+    ],
+    "beats": [
+      0.0,
+      0.464,
+      0.929,
+      1.393,
+      1.834,
+      2.299,
+      2.763,
+      3.228,
+      3.692,
+      4.156,
+      4.621,
+      5.085,
+      5.526,
+      5.991,
+      6.455,
+      6.92,
+      7.384,
+      7.848,
+      8.313,
+      8.777,
+      9.218,
+      9.683,
+      10.147,
+      10.612,
+      11.076,
+      11.54,
+      12.005,
+      12.469,
+      12.91,
+      13.375,
+      13.839,
+      14.303,
+      14.768,
+      15.232,
+      15.697,
+      16.184,
+      16.625,
+      17.09,
+      17.531,
+      17.995,
+      18.46
+    ],
+    "bars": [
+      0.0,
+      1.834,
+      3.692,
+      5.526,
+      7.384,
+      9.218,
+      11.076,
+      12.91,
+      14.768,
+      16.625,
+      18.46
+    ],
+    "cuts": [
+      1.834,
+      5.085,
+      7.848,
+      11.54,
+      14.768
+    ],
+    "beat_period": 0.464,
+    "candidates": [
+      {
+        "query": "Frank Ocean Sweet Life",
+        "artist": "Frank Ocean",
+        "title": "Thinkin Bout You",
+        "score": 2.973,
+        "tempo_bpm": 129.2,
+        "melodic": 0.89,
+        "error": null
+      },
+      {
+        "query": "Lucky Daye Roll Some Mo",
+        "artist": "Lucky Daye",
+        "title": "Roll Some Mo",
+        "score": 2.627,
+        "tempo_bpm": 172.3,
+        "melodic": 0.92,
+        "error": null
+      },
+      {
+        "query": "Majid Jordan My Love (feat. Drake)",
+        "artist": "Majid Jordan",
+        "title": "My Love (feat. Drake)",
+        "score": 2.392,
+        "tempo_bpm": 161.5,
+        "melodic": 0.9,
+        "error": null
+      },
+      {
+        "query": "Snoh Aalegra I Want You Around",
+        "artist": "Snoh Aalegra",
+        "title": "I Want You Around (Remix) [feat. 6LACK]",
+        "score": 1.849,
+        "tempo_bpm": 83.4,
+        "melodic": 0.34,
+        "error": null
+      },
+      {
+        "query": "Daniel Caesar Get You (feat. Kali Uchis)",
+        "artist": "Daniel Caesar",
+        "title": "Get You (feat. Kali Uchis)",
+        "score": null,
+        "tempo_bpm": null,
+        "melodic": null,
+        "error": "operands could not be broadcast together with shapes (37,) (36,) "
+      }
+    ]
+  }
+}
