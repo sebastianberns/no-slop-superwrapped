@@ -1,0 +1,1361 @@
+{
+  "enhanced": {
+    "brief": {
+      "slug": "hidden-01-louis-vuitton",
+      "name": "Louis Vuitton",
+      "url": "https://www.louisvuitton.com/",
+      "description": "A French fashion house founded in Paris in 1854 as a trunk maker. Its collections include luggage, handbags, clothing, shoes and accessories.",
+      "raw": "# Louis Vuitton\n\nURL: https://www.louisvuitton.com/\n\nA French fashion house founded in Paris in 1854 as a trunk maker. Its collections include luggage, handbags, clothing, shoes and accessories.\n",
+      "path": "/home/wachirandaiga/projects/hackathons/36labs/no-slop-superwrapped/briefs/hidden-01-louis-vuitton.md"
+    },
+    "brand_summary": "Louis Vuitton is the Paris maison founded in 1854 as a trunk maker, now making luggage, handbags, clothing, shoes and accessories. It carries heritage travel craftsmanship (L'Art du Voyage), iconic canvases (Monogram, Damier) and cultural patronage into every surface. Its manner is assured, understated and cinematic: white or warm brown-black grounds, one object per frame, one short poetic line, and a small centred wordmark. Warmth comes only from the products themselves: canvas brown, cognac leather, polished brass.",
+    "brand_kit": {
+      "palette": [
+        "#5A3E2B",
+        "#FFFFFF",
+        "#19110B",
+        "#B8915A",
+        "#F6F5F3",
+        "#6F6A64",
+        "#E1DFDB",
+        "#D9622B",
+        "#C1272D"
+      ],
+      "typography": [
+        "display: Louis Vuitton Web (fallbacks: Jost, Futura, Helvetica Neue, Arial, sans-serif). (from brand knowledge) Proprietary house sans; the wordmark is a Futura-like geometric sans in all caps. Jost is a stand-in for Louis Vuitton Web. Headlines are set in uppercase or sentence case with generous letter-spacing, light-to-regular weight, never bold.",
+        "body: Louis Vuitton Web (fallbacks: Jost, Helvetica Neue, Arial, sans-serif). (from brand knowledge) Same family at small sizes; Jost is a stand-in for Louis Vuitton Web. Font files were not reachable (site blocked)."
+      ],
+      "voice": "Quiet confidence of a 170-year-old maison: short, declarative, evocative lines that let product and craft speak; never shouts, never discounts, never uses urgency. (from brand knowledge); adjectives: assured, understated, heritage-proud, poetic, travel-minded; person: third person about the Maison ('the Maison', 'Louis Vuitton'); second person only in invitations ('Discover'); casing: Title Case for product and collection names; sentence case for body copy; uppercase for the wordmark and some nav labels; examples: \"L'Art du Voyage\" / \"Core Values\" / \"Where will life take you?\" / \"Discover the Collection\" / \"Shop Now\"",
+      "visual_signatures": [
+        "Editorial luxury: high-production campaign photography and film, clean studio still lifes of leather goods, and heritage trunk imagery. (from brand knowledge)",
+        "Natural or soft studio light, rich warm tones (canvas brown, cognac leather, brass), generous negative space, products shown as objects of desire, often full-bleed with a small centred wordmark.",
+        "(from brand knowledge) Square corners on buttons, tiles and inputs.",
+        "Primary button: solid #19110B with white uppercase-ish label; secondary: 1px outline in foreground.",
+        "Header: centred wordmark, minimal icons left/right, white background, hairline divider.",
+        "Full-bleed campaign media with a single short headline and one CTA; product grids on #F6F5F3 tiles with no shadows.",
+        "Lots of white space; low density; one idea per screen.",
+        "Brown Monogram canvas (#5A3E2B) with its exact motifs: LV initials, four-petal flower, four-pointed star, flower in circle",
+        "Damier checkerboard canvas",
+        "Polished brass corners, locks, padlocks and studs catching a highlight",
+        "Flat heritage trunk silhouette, the trunk lid opening to reveal fitted compartments",
+        "Macro of hand-stitching on cognac leather that patinas with use",
+        "Generous white or warm off-white (#F6F5F3) negative space, one object per frame",
+        "Warm brown-black (#19110B) end card with a small centred white LOUIS VUITTON wordmark in a light, wide-tracked geometric sans",
+        "Flagship architecture: the Paris trunk-wrapped facade, Paris stone boutique, Singapore Island Maison at blue hour",
+        "Occasional saffron-orange gift box as an object in frame",
+        "Natural light, slow push-ins and long crossfades"
+      ],
+      "sonic_signatures": [
+        "Close-miked foley of the brass trunk lock: the turn of a key and a soft metallic click",
+        "The lid of a trunk opening, wood and canvas creaking gently",
+        "Leather creak and the slow pull of a brass zip",
+        "Needle and waxed thread passing through leather in a quiet atelier",
+        "Distant travel ambience: a train platform, wind on water, footsteps on Paris stone",
+        "Sparse, elegant score: solo piano or strings, slow tempo, lots of air, building gently to the end card",
+        "Silence or near-silence under the end card; no voiceover shouting, at most one softly spoken French or English line"
+      ],
+      "dos": [
+        "Open on heritage (a trunk, its brass lock) and resolve on a contemporary bag to bridge 1854 and today",
+        "Let the product be the hero: macro craft details, canvas texture, stitching, brass hardware",
+        "Keep backgrounds white, warm off-white or LV brown-black; let products carry the colour",
+        "Use slow, cinematic motion: push-ins, long crossfades, natural light, no fast cuts",
+        "Limit on-screen copy to one short poetic line, e.g. 'The Art of Travel' or 'L'Art du Voyage', plus an optional 'Discover the Collection'",
+        "End on the #19110B card with the small centred wordmark in solid white and ample clear space",
+        "Use Title Case for product names (Monogram, Speedy, Neverfull, Keepall)",
+        "Reproduce the Monogram motifs accurately, or use plain canvas brown if unsure"
+      ],
+      "donts": [
+        "sale",
+        "deal",
+        "cheap",
+        "hurry",
+        "limited time",
+        "must-have",
+        "exclamation marks",
+        "slang",
+        "emoji",
+        "busy collage",
+        "discount badges",
+        "neon or saturated gradients",
+        "cartoon/3D-blob illustration",
+        "logo repeated as wallpaper over people",
+        "fake monogram patterns with wrong motifs",
+        "Don't use sales language, prices, urgency, exclamation marks or emoji",
+        "Don't use gradients, neon, glassmorphism, drop shadows or rounded UI elements in titles",
+        "Don't recolour, outline, animate with bouncy easing, rotate or tile the logo; never brown or gold",
+        "Don't invent or distort Monogram patterns or wallpaper the monogram over people",
+        "Don't set ochre/brass or saffron text on white",
+        "Don't use busy collages, fast montage cutting or springy motion",
+        "Don't explain the basics of the brand; the audience already knows the codes",
+        "Don't use bold display type; keep titles light to regular weight"
+      ]
+    },
+    "products": [
+      {
+        "name": "Heritage trunks (hard-sided luggage)",
+        "description": "The founding craft of the Maison: rigid travel trunks in canvas with wooden slats, lozine trim and brass hardware. Some are fitted inside for a specific purpose, such as shoe trunks and secretary desk trunks.",
+        "key_features": [
+          "Flat, stackable trunk silhouette with brass corners, studs and central lock",
+          "Monogram or striped canvas over a rigid frame with wooden slats",
+          "Fitted interiors revealed on opening: compartments, drawers, a writing surface",
+          "Hand-finished details: lock plate, handles, riveted edges"
+        ],
+        "asset_ids": [
+          "trunk-trianon-antique",
+          "trunk-shoe-1920s",
+          "trunk-desk",
+          "storefront-paris-trunk",
+          "ad-1898"
+        ]
+      },
+      {
+        "name": "Monogram canvas travel bags (e.g. Keepall)",
+        "description": "Soft luggage in the signature Monogram canvas for modern travel, carrying the trunk-maker heritage into everyday journeys.",
+        "key_features": [
+          "Brown Monogram canvas with LV initials, four-petal flower, four-pointed star and flower-in-circle motifs",
+          "Natural cognac leather handles and trim",
+          "Brass zip pulls and padlock",
+          "Hand-stitched seams visible in macro"
+        ],
+        "asset_ids": []
+      },
+      {
+        "name": "Handbags (e.g. Speedy, Neverfull)",
+        "description": "Iconic everyday bags in Monogram and Damier canvas, the most recognised entry into the Maison.",
+        "key_features": [
+          "Monogram and Damier canvas patterns",
+          "Cognac leather straps that patina with use",
+          "Brass hardware and padlock",
+          "Soft, structured silhouettes shot as still-life objects"
+        ],
+        "asset_ids": []
+      },
+      {
+        "name": "Ready-to-wear, shoes and accessories",
+        "description": "Clothing, footwear and small leather goods that extend the Maison's codes beyond luggage.",
+        "key_features": [
+          "Restrained black and white tailoring as seen in boutique displays",
+          "Small leather goods in canvas and leather",
+          "Saffron-orange gift boxes and ribbon as packaging cue"
+        ],
+        "asset_ids": [
+          "store-brisbane-interior"
+        ]
+      }
+    ],
+    "product_truth": "A Louis Vuitton piece is built to travel and to last. Since 1854 the Maison has made objects that are packed, carried, opened and handed on, so the same canvas, brass and stitching can accompany a life's journeys.",
+    "objective": "Brand film: reaffirm Louis Vuitton as the maison of the Art of Travel. Link the 1854 trunk-making heritage to today's bags in one continuous, filmable story of craft and journey, and drive viewers to discover the collection, without any sales push.",
+    "audience": "Affluent, style-literate adults worldwide who already know the Maison's codes and value longevity, craft and story. Secondarily, aspirational buyers who might enter through small leather goods or a first bag.",
+    "assets": [
+      {
+        "id": "logo-primary",
+        "kind": "logo",
+        "uri": "https://upload.wikimedia.org/wikipedia/commons/7/76/Louis_Vuitton_logo_and_wordmark.svg",
+        "description": "Louis Vuitton logo lockup: interlocking serif LV monogram above the geometric sans LOUIS VUITTON wordmark, solid black on transparent",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": null,
+        "fal_url": null,
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "logo-primary-png",
+        "kind": "logo",
+        "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Louis_Vuitton_logo_and_wordmark.svg/1920px-Louis_Vuitton_logo_and_wordmark.svg.png",
+        "description": "Primary logo. (from brand knowledge) The LV monogram (interlocking serif L and V) and the all-caps geometric sans wordmark LOUIS VUITTON. On the website the wordmark alone, black #19110B on white, sits centred in the header. Use solid black or solid white only; never recolour, gradient, outline, rotate or add effects. Clear space at least the height of the 'L' of the wordmark on all sides. Minimum wordmark width ~80px on screen. No mark-only file was registered: crop the monogram from logo-primary if needed. Louis Vuitton LV monogram and wordmark lockup, black, 1920px PNG raster of the SVG",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5ffpkregja86bhpl5g",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bfd/gvxYX68N1ruLi5uNOvLTT_1920px-Louis_Vuitton_logo_and_wordmark.svg.png",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "storefront-paris-trunk",
+        "kind": "lifestyle_image",
+        "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Louis_Vuitton_%40_Paris_%2825741164594%29.jpg/1920px-Louis_Vuitton_%40_Paris_%2825741164594%29.jpg",
+        "description": "Paris building wrapped as a giant Louis Vuitton trunk: white striped canvas, black studded lozine trim, brass corners and lock, against a blue sky between Haussmann facades",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5ffrcregj9fc3hpo0g",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bfd/9FNE2D9IfP2k7raxn-1zk_1920px-Louis_Vuitton_%2540_Paris_%252825741164594%2529.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "trunk-trianon-antique",
+        "kind": "product_image",
+        "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg/1920px-Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg",
+        "description": "Antique Louis Vuitton Trianon canvas trunk with wooden slats and brass hardware, museum display",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5ffssregj9fc3hpqd0",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bfe/JZuGr1c-cE3d6FbFqgQOV_1920px-Antique_Louis_Vuitton_Trianon_Luggage%252C_Madrid%252C_Spain%252C_2016.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "trunk-shoe-1920s",
+        "kind": "product_image",
+        "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg/1920px-1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg",
+        "description": "1920s Louis Vuitton monogram canvas shoe trunk, open, with fitted compartments, heritage craftsmanship",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5ffu4regj62dbhptg0",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bff/Eem4VoYU_Z-1DMqP-dBzL_1920px-1920s_Louis_Vuitton_Shoe_Trunk_%25285774633834%2529.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "trunk-desk",
+        "kind": "product_image",
+        "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baul_escritorio_Louis_Vuitton.jpg/1920px-Baul_escritorio_Louis_Vuitton.jpg",
+        "description": "Louis Vuitton secretary desk trunk opened to reveal drawers and writing surface, monogram canvas and brass",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5ffvsregj9fc3hq0l0",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bff/xbYoCXSOWQnWMOSV4kE1B_1920px-Baul_escritorio_Louis_Vuitton.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "ad-1898",
+        "kind": "lifestyle_image",
+        "uri": "https://upload.wikimedia.org/wikipedia/commons/8/89/Advertisement_for_Louis_Vuitton_July_1898.jpg",
+        "description": "Louis Vuitton print advertisement from July 1898, engraved trunk illustrations and period typography",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fg1kregj62dbhq400",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44c00/xUK8utDR_s_9EZQQx_6u6_Advertisement_for_Louis_Vuitton_July_1898.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "store-brisbane-interior",
+        "kind": "lifestyle_image",
+        "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg/1920px-Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg",
+        "description": "Louis Vuitton Brisbane boutique interior: white columns, marble checkerboard floor, mannequins in black and white, holiday display with gift boxes and a vintage delivery car",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fg2sregja86bhqdp0",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44c01/KbSvma63JSYU7GRZIInKZ_1920px-Louis_Vuitton_Brisbane_shop%252C_2023%252C_01.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "store-singapore-marina-bay",
+        "kind": "lifestyle_image",
+        "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg/1920px-Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg",
+        "description": "Louis Vuitton Island Maison in Singapore, illuminated glass polyhedral pavilion on the water at blue hour with pink clouds",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fg44regj9fc3hqgjg",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44c01/7qaeMgy3sS2UAp-a0RQxm_1920px-Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "store-paris-facade",
+        "kind": "lifestyle_image",
+        "uri": "https://upload.wikimedia.org/wikipedia/commons/8/86/Tienda_Louis_Vuitton_Par%C3%ADs.jpg",
+        "description": "Louis Vuitton boutique facade in Paris, stone architecture and window displays",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fg5sregja86bhqj4g",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44c02/ZzBsxaGBXPWqMJxMDzHhd_Tienda_Louis_Vuitton_Par%25C3%25ADs.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "fondation-foyer",
+        "kind": "lifestyle_image",
+        "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Louis_Vuitton_Foundation%2C_foyer.jpg/1920px-Louis_Vuitton_Foundation%2C_foyer.jpg",
+        "description": "Foyer of the Fondation Louis Vuitton in Paris (Frank Gehry), glass sails and timber, art-patronage context",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fg7cregja86bhqmh0",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44c02/zjuSDmVnmfIcd-fcldJ9Q_1920px-Louis_Vuitton_Foundation%252C_foyer.jpg",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      }
+    ],
+    "assumptions": [
+      "The website was blocked, so all colours, typography, voice, motion and layout come from the kit's brand-knowledge values, not measurement",
+      "The objective (brand film reaffirming the Art of Travel and inviting discovery) is inferred; the brief states no campaign goal",
+      "The audience is inferred from category and price positioning, consistent with the kit's inferred audience",
+      "Named products (Keepall, Speedy, Neverfull, Damier) and their features come from brand knowledge in the kit; no current product pages were captured",
+      "No registered assets show contemporary bags, so the handbag and travel-bag products have no asset_ids and would need new footage or generated imagery",
+      "Heritage trunk features are described from the Wikimedia Commons captions and images in the kit",
+      "All sonic signatures are inferred: no official video or audio was captured, and the kit does not specify a sonic identity",
+      "The product truth (built to travel and to last, handed on) is a creative inference from the 1854 trunk-maker heritage and the kit's 'longevity' audience need",
+      "The on-screen line suggestions reuse the kit's brand-knowledge tagline and CTA, not verified current copy",
+      "Leather patina and hand-stitching as filmable features are assumed from brand knowledge, not measured",
+      "kit gap: The site was blocked by Akamai, so there is no screenshot, CSS, computed styles, rendered HTML or font files.",
+      "kit gap: No videos were captured and none are registered.",
+      "kit gap: fal rejected the SVG logo with HTTP 400. Only its PNG version is registered.",
+      "kit gap: Creating the fal collection failed with HTTP 409 because a collection named 'hidden-01-louis-vuitton' already exists. The assets were registered without a collection, so fal_collection_id is null.",
+      "kit gap: There is no mark-only or white-logo file. The monogram has to be cropped from the lockup.",
+      "kit gap: The real font is proprietary. Jost is used as a stand-in.",
+      "kit gap: The saffron packaging hex is approximate.",
+      "kit gap: The voice examples are not verbatim copy from the live site."
+    ],
+    "brand_guide": "# Louis Vuitton brand guide\n> Source: https://www.louisvuitton.com/ · Captured: 2026-11-28 · Reference extraction; assets belong to their owners.\n\n> **Extraction status: blocked.** louisvuitton.com returned an Akamai \"Access denied\" page to both static fetch (HTTP 403) and the headless browser. Nothing was bypassed. Style values below are **(from brand knowledge)** unless marked inferred; imagery and logo are public Wikimedia Commons files with licences recorded in `brand.json`.\n\n## Overview\nLouis Vuitton is a French fashion house founded in Paris in 1854 as a trunk maker. Its collections include luggage, handbags, clothing, shoes and accessories (from the brief). It is the flagship maison of LVMH and positions itself on heritage travel craftsmanship (\"L'Art du Voyage\"), iconic canvases (Monogram, Damier) and cultural patronage (fashion shows, artist collaborations, Fondation Louis Vuitton) (from brand knowledge).\n\n## Brand vibe and audience\nAssured, understated, heritage-proud, cinematic and travel-minded: a maison that whispers rather than sells. It is deliberately *not* trendy-loud, discount-driven, playful-startup or tech-minimal; every surface feels like a gallery wall for one object. The audience (inferred from category and price points in the thousands) is affluent, style-literate adults worldwide plus aspirational buyers entering through small leather goods; they want status, longevity and the story of craft, and they already know the codes (Monogram, Speedy, Neverfull), so copy never explains the basics.\n\n## Visual theme\nBright white, airy and low-density: a centred black wordmark, full-bleed campaign photography or film, one short line and one call to action per screen. Warmth comes from the products themselves (Monogram brown canvas, cognac leather, brass hardware) rather than from UI colour. Corners are square, shadows absent, typography light and widely spaced (from brand knowledge).\n\n## Logo\n| Asset id | Source URL | Use | Background |\n|---|---|---|---|\n| `logo-primary-png` (primary, registered in fal) | https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Louis_Vuitton_logo_and_wordmark.svg/1920px-Louis_Vuitton_logo_and_wordmark.svg.png | LV monogram above LOUIS VUITTON wordmark, 1920px PNG | White / light |\n| `logo-primary` (alternate, SVG; fal Assets rejected it) | https://upload.wikimedia.org/wikipedia/commons/7/76/Louis_Vuitton_logo_and_wordmark.svg | Same lockup as vector | White / light, or knocked out to white on dark |\n\n- Website header uses the wordmark alone, centred, in #19110B (from brand knowledge). For a mark-only use, crop the interlocking serif LV from `logo-primary`.\n- Clear space: at least the cap height of the wordmark on every side. Minimum wordmark width ~80px.\n- Solid black or solid white only. Never recolour (no brown/gold logos), outline, gradient, rotate, stretch, add shadows, or tile the logo over imagery.\n\n## Color\n| Role | Name | Hex | oklch | Usage |\n|---|---|---|---|---|\n| background | White | #FFFFFF | oklch(100% 0 0) | Page/canvas |\n| surface | Warm off-white | #F6F5F3 | oklch(97.0% 0.003 85) | Product tiles, panels, footer |\n| foreground | LV black | #19110B | oklch(18.6% 0.018 58) | Text, wordmark, primary buttons |\n| muted | Warm grey | #6F6A64 | oklch(52.7% 0.011 73) | Secondary text (inferred) |\n| border | Hairline | #E1DFDB | oklch(90.4% 0.006 85) | 1px dividers (inferred) |\n| accent | Monogram brown | #5A3E2B | oklch(39.1% 0.050 55) | Brand accent from the canvas; sparing |\n| accent-secondary | Monogram ochre / brass | #B8915A | oklch(68.1% 0.086 75) | Motif/hardware details, on dark only |\n| accent-tertiary | Saffron packaging orange | #D9622B | oklch(63.5% 0.164 43) | Gift boxes and bags in imagery, never text |\n| error | Error red | #C1272D | oklch(52.9% 0.189 25) | Form errors (inferred) |\n\nDark mode (end cards, film titles): background #19110B, surface #2A221C, foreground #F6F5F3, muted #A39E97.\n\nContrast (WCAG): foreground/background 18.64 AA; foreground/surface 17.11 AA; muted/background 5.36 AA; accent/background 9.73 AA; accent-secondary/background **2.9 fails** (use on dark: 6.42 AA); accent-tertiary/background **3.66 fails** for text; dark muted/dark background 7.01 AA.\n\nGradients: none. The brand uses flat colour and photography.\n\n## Typography\n- **Display and body:** *Louis Vuitton Web* (proprietary house sans) (from brand knowledge). Stand-in: **Jost** (Google Fonts, Futura-like geometric, matches the wordmark's construction), then Futura, Helvetica Neue, Arial.\n- Weights: 300-400 for headlines, 400 body, 500 at most for small labels. Never bold display.\n- Scale (inferred): h1 32px/1.2 with +0.04em tracking, often uppercase; h2 24px/1.25; body 14px/1.5 +0.02em; captions 12px uppercase +0.06em.\n- Files: none captured (site blocked). Jost: https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap\n- Licence: the house face is proprietary to Louis Vuitton; do not imitate it with traced glyphs.\n\n## Voice and tone\n- Adjectives: assured, understated, heritage-proud, poetic, travel-minded.\n- Person: speaks of itself as \"the Maison\" / \"Louis Vuitton\"; addresses the reader only in invitations (\"Discover\").\n- Casing: Title Case for product and collection names (Monogram, Speedy, Neverfull, Keepall); sentence case body; uppercase nav labels and wordmark.\n- Short declarative lines, no exclamation marks, no urgency, no prices in hero copy.\n- Use: Maison, savoir-faire, the Art of Travel, Monogram canvas, craftsmanship, creations, discover, collection, since 1854.\n- Avoid: sale, deal, cheap, hurry, limited time, must-have, slang, emoji.\n- Examples (from brand knowledge, not captured from the live site): \"L'Art du Voyage\" · \"Core Values\" (campaign) · \"Where will life take you?\" · CTA \"Discover the Collection\" · CTA \"Shop Now\".\n\n## Imagery and video\nStyle: editorial luxury photography and cinematic film; heritage trunks; clean still lifes of leather goods; flagship architecture. Warm tones (canvas brown, cognac, brass), natural or soft studio light, generous negative space, product as hero.\n\nSample gallery (public Wikimedia Commons; licences in `brand.json`):\n- `storefront-paris-trunk`: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Louis_Vuitton_%40_Paris_%2825741164594%29.jpg/1920px-Louis_Vuitton_%40_Paris_%2825741164594%29.jpg (building wrapped as a giant trunk)\n- `trunk-trianon-antique`: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg/1920px-Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg\n- `trunk-shoe-1920s`: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg/1920px-1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg\n- `trunk-desk`: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baul_escritorio_Louis_Vuitton.jpg/1920px-Baul_escritorio_Louis_Vuitton.jpg\n- `ad-1898`: https://upload.wikimedia.org/wikipedia/commons/8/89/Advertisement_for_Louis_Vuitton_July_1898.jpg\n- `store-brisbane-interior`: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg/1920px-Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg\n- `store-singapore-marina-bay`: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg/1920px-Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg\n- `store-paris-facade`: https://upload.wikimedia.org/wikipedia/commons/8/86/Tienda_Louis_Vuitton_Par%C3%ADs.jpg\n- `fondation-foyer`: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Louis_Vuitton_Foundation%2C_foyer.jpg/1920px-Louis_Vuitton_Foundation%2C_foyer.jpg\n\nVideo: none captured (site blocked). Motion (from brand knowledge): slow crossfades, slow push-ins, natural light, travel and atelier close-ups; no bouncy easing.\n\n## Layout and components\n- Radius 0: square buttons, tiles, inputs.\n- Borders 1px hairline #E1DFDB; no drop shadows.\n- 8px spacing grid with very generous section padding; low density, one idea per screen.\n- Header: centred wordmark, sparse icons, white, hairline under it.\n- Primary button: solid #19110B, white label; secondary: 1px #19110B outline, transparent fill.\n- Product cards: image on #F6F5F3, name in Title Case below, price muted, no badges.\n\n## Dos and don'ts\n- Do keep the background white or LV black; let products and photography carry the colour.\n- Do use the logo in solid black or white only, centred, small, with ample clear space.\n- Do show craft: canvas texture, stitching, brass hardware, the trunk heritage.\n- Do keep copy to one short line plus one CTA; Title Case product names.\n- Do use slow, cinematic motion and natural light.\n- Don't use gradients, neon, glassmorphism, rounded pill buttons or drop shadows.\n- Don't invent Monogram patterns (the motif is LV initials, a four-petal flower, a four-pointed star and a flower in a circle); if unsure, use plain canvas brown.\n- Don't use sales language, prices in hero copy, exclamation marks or emoji.\n- Don't put ochre/brass or saffron text on white (fails contrast).\n- Don't recolour the logo brown or gold.\n\n## Agent prompt guide\nPaste-ready: \"Louis Vuitton, the Paris maison founded in 1854 as a trunk maker. Quiet, assured luxury: white or warm brown-black (#19110B) grounds, generous negative space, a small centred black LOUIS VUITTON wordmark in a light geometric sans with wide tracking. Warmth comes only from the products: Monogram canvas brown (#5A3E2B), cognac leather, polished brass hardware, the occasional saffron-orange gift box. Cinematic, natural light, slow camera moves, heritage trunks, travel and atelier craft close-ups. One short, poetic line; no sales language, no gradients, no rounded UI, no logo tiling.\"\n\n```css\n:root {\n  --lv-bg: #FFFFFF;\n  --lv-surface: #F6F5F3;\n  --lv-fg: #19110B;\n  --lv-muted: #6F6A64;\n  --lv-border: #E1DFDB;\n  --lv-accent: #5A3E2B;       /* Monogram brown */\n  --lv-accent-2: #B8915A;     /* ochre / brass, dark bg only */\n  --lv-accent-3: #D9622B;     /* saffron packaging, imagery only */\n  --lv-radius: 0px;\n  --lv-font: \"Louis Vuitton Web\", \"Jost\", \"Futura\", \"Helvetica Neue\", Arial, sans-serif;\n}\n```\n\nExample prompts:\n1. \"Slow push-in on a vintage Louis Vuitton Monogram canvas trunk on a stone floor in soft morning Paris light, brass corners catching a highlight, white negative space above, 35mm film look, no text.\"\n2. \"Macro shot of hand-stitching on cognac leather beside brown Monogram canvas in an atelier, warm natural window light, shallow depth of field, calm and precise.\"\n3. \"End card: warm brown-black #19110B background, small centred white LOUIS VUITTON wordmark, one line beneath in light wide-tracked sans: 'The Art of Travel'.\"\n\n## Provenance\n- **Measured:** nothing from louisvuitton.com (Akamai block: HTTP 403 static; \"Access denied\" page in headless browser, reference ID logged in session). Measured: logo and imagery URLs exist and render (fetched from Wikimedia Commons and viewed; inspection copies in `_evidence/inspect/`), their licences (Commons API), and the oklch/contrast maths for the palette.\n- **From brand knowledge:** all colours, typography, voice examples, layout and motion rules, tagline.\n- **Inferred:** muted, border, error and dark surface/muted colours; type scale; audience.\n- **fal registration:** 10 of 11 assets registered; the SVG logo was rejected (HTTP 400), its PNG raster is registered and is the primary logo. Collection creation returned 409 (a collection named `hidden-01-louis-vuitton` already exists), so assets were registered without a collection.\n- **Gaps:** no site screenshot, CSS, computed styles or font files; no official videos; no mark-only or white logo file; proprietary font (Jost is a stand-in); saffron packaging hex is approximate. Re-run extraction from an unblocked network or supplied HTML/screenshots to replace brand-knowledge values with measurements.\n",
+    "brandkit_dir": "/home/wachirandaiga/projects/hackathons/36labs/no-slop-superwrapped/outputs/hidden-01-louis-vuitton/brandkit"
+  },
+  "storyboards": [
+    {
+      "concept": {
+        "id": "c4",
+        "title": "Across the moments every family knows (the departure, the waiting, the clearing-out of a loved one's room), the people are only fading cream construction lines, but the Louis Vuitton trunk among them is solid, warm and real, because the people pass and the trunk is handed on.",
+        "logline": "A trunk-maker's drawing becomes a life: travellers sketched in line come and go, the drawing slowly fades, and the one thing that was never just a drawing is still there, opened by the next generation.",
+        "territory": {
+          "format": "blueprint_technical: Technical drawing / blueprint that becomes physical",
+          "tone": "melancholy",
+          "structure": "recognition_montage",
+          "emotional_arc": null
+        },
+        "hook": "Hook: a technical elevation drawing of a flat heritage trunk in fine cream ink lines on warm brown-black (#19110B) drafting paper. It has slats, corner pieces and dimension arrows with no numerals or lettering. In the centre of the drawing, only the brass lock plate is real polished metal catching a soft highlight. Within the first second, fresh construction lines extend outward from the lock across the paper, as if being drafted live. Render: i2v. Ref: trunk-shoe-1920s for lock and trunk proportions.",
+        "rationale": "Brand device: The brass lock is always the only physically real element in a world of cream line drawing. Its close-miked key-turn click is the sound that turns line into matter. It is heard at the open and again at the turn, when the whole world becomes real.",
+        "detail": {
+          "concept_id": "c4",
+          "constraints": {
+            "style": "blueprint_technical",
+            "emotion": "melancholy",
+            "narrative_shape": "recognition_montage"
+          },
+          "idea": "Across the moments every family knows (the departure, the waiting, the clearing-out of a loved one's room), the people are only fading cream construction lines, but the Louis Vuitton trunk among them is solid, warm and real, because the people pass and the trunk is handed on.",
+          "logline": "A trunk-maker's drawing becomes a life: travellers sketched in line come and go, the drawing slowly fades, and the one thing that was never just a drawing is still there, opened by the next generation.",
+          "brand_device": "The brass lock is always the only physically real element in a world of cream line drawing. Its close-miked key-turn click is the sound that turns line into matter. It is heard at the open and again at the turn, when the whole world becomes real.",
+          "beats": [
+            {
+              "t": "0-2.5s",
+              "visual": "Hook: a technical elevation drawing of a flat heritage trunk in fine cream ink lines on warm brown-black (#19110B) drafting paper. It has slats, corner pieces and dimension arrows with no numerals or lettering. In the centre of the drawing, only the brass lock plate is real polished metal catching a soft highlight. Within the first second, fresh construction lines extend outward from the lock across the paper, as if being drafted live. Render: i2v. Ref: trunk-shoe-1920s for lock and trunk proportions.",
+              "camera": "Locked-off frontal elevation, then a very slow push toward the lock.",
+              "sound": "Dry scratch of a drafting nib on paper, then the close-miked key turn and a soft metallic click as the push lands. The first note of a solo piano follows.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "2.5-6s",
+              "visual": "Recognition 1, the departure. A railway platform with an arched iron canopy and drifting steam, all drawn in cream line on brown-black. A traveller seen from behind, a line figure in a long coat and hat, stands beside a real Monogram canvas trunk with brass corners, warm and solid in the drawn world. The steam lines drift and the drawn train begins to slide out of frame. Render: i2v. Ref: trunk-shoe-1920s.",
+              "camera": "Wide, low, static, the trunk lower third, generous negative space above.",
+              "sound": "Distant train whistle and a slow carriage rumble, kept soft. The piano states a four-note falling motif.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "6-9s",
+              "visual": "Recognition 2, the waiting. A narrow hallway drawn in line, with a tall window and a drawn coat on a hook. An older line figure, seen in profile from a distance, sits on the same real trunk by the door. The window's drawn light-rays sweep slowly across the floor as the day passes, and the figure's lines are already a little fainter. Render: i2v. Ref: trunk-shoe-1920s.",
+              "camera": "Medium-wide, eye level, imperceptible drift right. The trunk keeps the same screen position as the previous shot, as a graphic rhyme.",
+              "sound": "A slow clock tick, the leather handle creaking once as the figure shifts. The piano motif repeats, one octave lower.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "9-12s",
+              "visual": "Recognition 3, the clearing-out. An attic room drawn in line: a sloped roof, drawn boxes, a dust-sheet over a chair. The real trunk sits under the eave. The line figure kneeling before it does not move. Its lines thin and erase stroke by stroke until only the trunk and the drawn room remain. Render: i2v. Ref: trunk-shoe-1920s.",
+              "camera": "Static wide, slightly high angle, the trunk centred alone in negative space by the end.",
+              "sound": "Faint wind against roof tiles. The piano thins to a single held note, and at 11.5s everything drops to silence for half a second.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "12-14.5s",
+              "visual": "The turn. In silence, the brass lock is turned by an unseen presence off frame, with no hands shown, and the lid lifts. Warm natural daylight pours from inside the trunk across the attic, and everywhere it touches, the line drawing becomes real: oak floorboards, plaster, dust in the air. The interior reveals real fitted compartments. Render: i2v. Ref: trunk-shoe-1920s (open interior), trunk-desk.",
+              "camera": "Slow push-in toward the opening lid, the light spilling toward camera.",
+              "sound": "The same key-turn click as the open, now in a real room's acoustic. Wood and canvas creak gently as the lid opens, and the piano returns with the motif resolved upward into a major chord, adding a single sustained cello.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "14.5-16.5s",
+              "visual": "The payoff. A fully real attic in morning light. The old Monogram trunk sits open, and beside it, packed and upright, is a contemporary Monogram canvas Keepall with cognac leather handles and a brass padlock. A faint cream line outline of the first traveller's coat lingers on the wall for a moment, then dissolves. Render: i2v. Ref: trunk-shoe-1920s; Keepall styled from the trunk's Monogram canvas.",
+              "camera": "Static, eye level, both objects in one composed frame, held as the money shot.",
+              "sound": "The slow pull of a brass zip closing on the Keepall, then footsteps on wooden stairs, leaving. The piano phrase completes.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "16.5-19s",
+              "visual": "End frame (finishing layer, code-built): a flat #19110B card.",
+              "camera": "Locked, held for 2.5s.",
+              "sound": "Near-silence: the piano's last note decays, and a distant platform ambience fades out.",
+              "type": "finishing: logo-primary-png knocked out to solid white, small and centred, with one line beneath in Jost Light, wide-tracked, sentence case: \"L'Art du Voyage\". Long crossfade in, no motion on the logo.",
+              "needs_product_ref": false
+            }
+          ],
+          "sound_plan": "Melodic and sparse. A solo piano carries a four-note falling minor motif that returns three times (departure, waiting, attic), each time lower and thinner. It is joined by a single cello at the turn, where the motif resolves upward into a major chord, so the melancholy turns to quiet continuity rather than grief. The brand motif is the close-miked brass key-turn click: heard at 2s on paper, and again at 12s in a real room's acoustic. Foley does the physical work: nib on paper, train, clock tick, handle creak, lid creak, zip pull and footsteps. A half-second of total silence at 11.5-12s sits before the reveal. No voiceover. Cuts land on piano note onsets, and the edit uses slow crossfades rather than hard cuts until the turn.",
+          "end_frame": "Flat warm brown-black #19110B card with the solid white LOUIS VUITTON lockup (logo-primary-png, knocked out to white in post), small and centred with ample clear space. One line beneath in a light, wide-tracked geometric sans (Jost Light stand-in): \"L'Art du Voyage\". Held 2.5s over the decaying final piano note. No CTA.",
+          "risks": [
+            "Mixed media per frame (photoreal trunk inside a line-drawn world) may render all-drawn or all-photoreal. Fallback: generate the line-drawn environment and the photoreal trunk as separate keyframe attempts, prompting 'only the trunk is real, everything else is fine cream ink line drawing on dark brown-black paper', and pick the strongest; or accept a sepia-toned trunk with real brass.",
+            "Monogram fidelity: the model may invent wrong motifs. Always condition on trunk-shoe-1920s. If motifs drift, prompt plain Monogram-brown canvas with brass corners rather than a fake pattern.",
+            "There is no reference image for the contemporary Keepall, so product fidelity is at risk in beat 6. Fallback: replace the Keepall with a second, smaller heritage piece from trunk-desk, or frame the Keepall partially (handles and padlock in plain brown canvas) so the pattern is not legible.",
+            "Drafting lines may sprout numerals or garbled lettering, which reads as slop. Prompt 'dimension arrows only, no numbers, no letters, no text'. Reject any keyframe with marks resembling writing.",
+            "Line figures are risky as people (uncanny or morphing). Keep them small, wide, seen from behind or in profile, and with no faces or hands. Fallback: imply them with drawn coats, hats and footprints only.",
+            "The line-to-real transition in beat 5 is hard to achieve in one i2v clip. Fallback: render two clips (drawn attic with the lid opening; real attic with light) and join them on the light flare with a long crossfade timed to the click.",
+            "The style constraint does not clash with the brand: the trunk-maker's elevation drawing is native to an 1854 trunk atelier, and cream line on #19110B keeps to the brand's grounds. Avoid a saturated cyan 'blueprint' blue, which would break the no-neon/gradient rule."
+          ]
+        },
+        "critique": {
+          "stage": "concept",
+          "item_id": "c4",
+          "scores": {
+            "idea": 4,
+            "originality": 4,
+            "emotion": 4,
+            "right_brain": 4,
+            "hook": 4,
+            "structure": 4,
+            "format_and_style_fit": 3,
+            "brand_authorship": 4
+          },
+          "evidence": {
+            "idea": "'People are fading lines, the trunk is the only real thing because it's handed on' is retellable and expressed purely visually through the figure erasing stroke by stroke at 9-12s.",
+            "originality": "A trunk-maker's elevation drawing becoming a life, with only brass and canvas solid, is a fresh, brand-native conceit unlike any category default.",
+            "emotion": "Melancholy deepens each recognition beat (the motif drops an octave and thins), then turns to continuity on the major resolve at 12s.",
+            "right_brain": "There are platform, hallway and attic places, an unfolding life, and implicit meaning about inheritance, with no voiceover or text in frame.",
+            "hook": "Construction lines drafting outward from a real brass lock on #19110B paper in the first second is a surprising opening that could belong only to a trunk atelier.",
+            "structure": "Three recognition beats escalate in loss, half a second of silence lands at 11.5s, and the line-to-real turn at 12s (~63%) pays off on an image.",
+            "format_and_style_fit": "Faceless line figures avoid the uncanny, but a photoreal trunk inside a drawn world, the line-to-real transition, and drafting marks sprouting numerals are all hard to generate.",
+            "brand_authorship": "The atelier drawing, brand ground colour and the brass click as the agent that turns line into matter make the brand the film's author."
+          },
+          "hard_fails": [],
+          "soft_penalties": [
+            "Slow push toward the lock in both the opening and the turn edges toward the default push-in."
+          ],
+          "top_fix": "The payoff hinges on a Keepall with no reference asset. Replace it with the trunk-desk piece (or a pre-approved reference still), and make the 'next generation' visible through a fresh faint line figure beginning to draw itself beside the open trunk. That keeps product fidelity and completes the idea in the image.",
+          "weighted_total": 72.5,
+          "pass_threshold": 65,
+          "verdict": "pass"
+        }
+      },
+      "aspect_ratio": "16:9",
+      "music_brief": "Sparse, melodic neo-classical score. Solo felt piano, about 60 BPM (one beat per second), with plenty of air and a close-miked room. A four-note falling A-minor motif (E-D-C-A) carries the film. It is stated at 2.5s on the departure, repeats an octave lower at 6s on the waiting, and thins at 9s on the attic to a single held A that cuts to total silence at 11.5-12s. At 12s, landing exactly on the brass key-turn click, the piano returns with the motif resolved upward (A-C-D-E onto a C-major chord) and a single sustained cello enters underneath. The phrase completes at about 16.5s and its last note decays under the end card to near-silence by 19s. Cuts and crossfades land on piano note onsets. Long crossfades are used until the turn, a hard cut out of the silence into the turn, and a light-flare crossfade into the payoff. No drums, no beat bed, no voiceover.",
+      "shots": [
+        {
+          "id": "c4-s1",
+          "duration_s": 2.5,
+          "purpose": "hook",
+          "render": "i2v",
+          "keyframe_prompt": "Frontal technical elevation drawing of a flat heritage travel trunk, rendered as fine cream ink line drawing on warm brown-black drafting paper. Precise cream lines show wooden slats, riveted edges, corner pieces, two side handles and dimension arrows with tick marks only. Everything is line except one element: in the exact centre of the drawn trunk, only the polished brass lock plate is real, solid, three-dimensional metal with a soft warm highlight on the brass, casting a tiny real shadow onto the paper. Visible paper grain, faint construction guidelines extending past the trunk outline. Palette of cream #F6F5F3 and pale grey #E1DFDB lines on #19110B ground, brass #B8915A. Soft single raking light from upper left. 50mm lens, perfectly frontal, trunk centred with generous dark negative space, 16:9. Draughtsmanship like a 19th-century trunk-maker's atelier plate. No text, no numbers, no letters.",
+          "motion_prompt": "Within the first second, new fine cream construction lines draw themselves outward from the brass lock plate across the dark paper, extending smoothly like live drafting. The highlight on the brass slides gently across the metal. The camera holds frontal for a beat, then makes a very slow push-in toward the lock plate. No other movement.",
+          "framing": "Frontal elevation, trunk centred, wide negative space; ends slightly tighter on the lock",
+          "camera": "Locked-off, then a very slow push-in toward the lock",
+          "lighting": "Single soft raking light from upper left; warm highlight only on the brass",
+          "palette": [
+            "#19110B",
+            "#F6F5F3",
+            "#E1DFDB",
+            "#B8915A"
+          ],
+          "reference_asset_ids": [
+            "trunk-shoe-1920s"
+          ],
+          "overlay_text": null,
+          "finishing": null,
+          "audio": "Dry, close scratch of a steel drafting nib on paper as the lines extend (0-1.8s). Then the close-miked brass key turn and a soft metallic click as the push settles (about 2.0s), the brand motif. The first piano note (E) sounds at 2.4s, carrying over the transition.",
+          "transition_out": "slow crossfade on the first piano note",
+          "continuity_anchors": [
+            "fine cream ink line drawing on warm brown-black drafting paper",
+            "soft warm highlight on the brass",
+            "no text, no numbers, no letters"
+          ]
+        },
+        {
+          "id": "c4-s2",
+          "duration_s": 3.5,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "A 19th-century railway platform under an arched iron-and-glass canopy, drawn entirely as fine cream ink line drawing on warm brown-black drafting paper: drawn iron arches, drawn steam curls, the drawn side of a departing carriage at frame right. Standing at lower centre-left, seen from behind, is a faint cream line figure, no face, no hands, in a long coat and a hat, small in the frame. Beside the figure on the platform stands a real Monogram canvas trunk with polished brass corners and central brass lock plate, solid, warm and photographic, with a soft warm highlight on the brass and a real contact shadow on the drawn platform. It is the only real object in the drawn world. Palette of cream #F6F5F3 and grey #E1DFDB lines on #19110B ground, canvas brown #5A3E2B, brass #B8915A. Soft diffuse light. 35mm lens, wide, low camera height, trunk in the lower third, generous dark negative space above under the arches, 16:9. No text, no numbers, no letters.",
+          "motion_prompt": "The drawn steam lines curl and drift slowly upward. The drawn carriage at frame right slides gently out of frame to the right. The line figure stays still, only the hem of its drawn coat lifting slightly. The real trunk does not move. The camera is static.",
+          "framing": "Wide, low; trunk lower third, figure from behind, open space above",
+          "camera": "Static",
+          "lighting": "Soft diffuse light; warm highlight on the trunk's brass",
+          "palette": [
+            "#19110B",
+            "#F6F5F3",
+            "#E1DFDB",
+            "#5A3E2B",
+            "#B8915A"
+          ],
+          "reference_asset_ids": [
+            "trunk-shoe-1920s"
+          ],
+          "overlay_text": null,
+          "finishing": null,
+          "audio": "Distant train whistle, soft and far, then a slow carriage rumble receding. The piano states the four-note falling motif (E-D-C-A), one note roughly every 0.8s.",
+          "transition_out": "slow crossfade on the next motif onset",
+          "continuity_anchors": [
+            "fine cream ink line drawing on warm brown-black drafting paper",
+            "real Monogram canvas trunk with polished brass corners and central brass lock plate",
+            "faint cream line figure, no face, no hands",
+            "soft warm highlight on the brass",
+            "no text, no numbers, no letters"
+          ]
+        },
+        {
+          "id": "c4-s3",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "A narrow domestic hallway drawn entirely as fine cream ink line drawing on warm brown-black drafting paper: a tall drawn window at frame left, drawn floorboards, a drawn coat hanging on a hook, a drawn front door at frame right. Seated by the door in profile, seen from a distance, is an older faint cream line figure, no face, no hands, its lines slightly thinner and paler. It sits on a real Monogram canvas trunk with polished brass corners and central brass lock plate, solid, warm and photographic, with a soft warm highlight on the brass. The trunk sits in the lower centre-left of the frame, the only real object. Drawn light rays fall from the window across the floor. Palette of cream #F6F5F3 and grey #E1DFDB lines on #19110B ground, canvas brown #5A3E2B, brass #B8915A. Soft side light from the window. 40mm lens, medium-wide, eye level, generous negative space, 16:9. No text, no numbers, no letters.",
+          "motion_prompt": "The drawn light rays from the window sweep slowly across the drawn floor and up the wall, as if a whole day passes. The line figure's strokes grow very slightly fainter. The figure shifts its weight almost imperceptibly. The camera drifts very slowly to the right.",
+          "framing": "Medium-wide; trunk held in the same lower centre-left screen position as the platform shot for a graphic rhyme",
+          "camera": "Imperceptible drift right, eye level",
+          "lighting": "Soft side light from the window; warm highlight on the brass",
+          "palette": [
+            "#19110B",
+            "#F6F5F3",
+            "#E1DFDB",
+            "#5A3E2B",
+            "#B8915A"
+          ],
+          "reference_asset_ids": [
+            "trunk-shoe-1920s"
+          ],
+          "overlay_text": null,
+          "finishing": null,
+          "audio": "A slow clock tick in a quiet room, and one creak of the leather handle as the figure shifts (about 7.5s). The piano repeats the falling motif one octave lower.",
+          "transition_out": "slow crossfade on the motif onset",
+          "continuity_anchors": [
+            "fine cream ink line drawing on warm brown-black drafting paper",
+            "real Monogram canvas trunk with polished brass corners and central brass lock plate",
+            "faint cream line figure, no face, no hands",
+            "soft warm highlight on the brass",
+            "no text, no numbers, no letters"
+          ]
+        },
+        {
+          "id": "c4-s4",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "An attic room drawn entirely as fine cream ink line drawing on warm brown-black drafting paper: a sloped drawn roof with exposed rafters, a small drawn skylight, drawn stacked boxes, a drawn dust sheet over a chair. Under the eave at the centre of the frame sits a real Monogram canvas trunk with polished brass corners and central brass lock plate, closed, solid, warm and photographic, with a soft warm highlight on the brass. Kneeling before it, seen from behind, is a faint cream line figure, no face, no hands, motionless, its lines thin and pale. Palette of cream #F6F5F3 and grey #E1DFDB lines on #19110B ground, canvas brown #5A3E2B, brass #B8915A. Soft dim top light from the skylight. 35mm lens, static wide, slightly high angle, trunk centred with wide dark negative space, 16:9. No text, no numbers, no letters.",
+          "motion_prompt": "The kneeling line figure does not move. Its cream strokes thin and erase one by one, from the head downward, until the figure is gone and only the drawn attic and the real trunk remain. A few drawn dust motes drift. The camera is static.",
+          "framing": "Static wide, slightly high; trunk centred, alone in negative space by the end",
+          "camera": "Static",
+          "lighting": "Dim soft top light from the skylight; warm highlight on the brass",
+          "palette": [
+            "#19110B",
+            "#F6F5F3",
+            "#E1DFDB",
+            "#5A3E2B",
+            "#B8915A"
+          ],
+          "reference_asset_ids": [
+            "trunk-shoe-1920s"
+          ],
+          "overlay_text": null,
+          "finishing": null,
+          "audio": "Faint wind against roof tiles. The piano thins to a single held low A. At 11.5s everything cuts to total silence for half a second before the cut.",
+          "transition_out": "hard cut out of the silence",
+          "continuity_anchors": [
+            "fine cream ink line drawing on warm brown-black drafting paper",
+            "real Monogram canvas trunk with polished brass corners and central brass lock plate",
+            "faint cream line figure, no face, no hands",
+            "soft warm highlight on the brass",
+            "no text, no numbers, no letters"
+          ]
+        },
+        {
+          "id": "c4-s5",
+          "duration_s": 2.5,
+          "purpose": "product",
+          "render": "i2v",
+          "keyframe_prompt": "Closer view of an attic drawn as fine cream ink line drawing on warm brown-black drafting paper: drawn rafters and drawn floorboards. At the centre is a real Monogram canvas trunk with polished brass corners and central brass lock plate, solid, warm and photographic, its lid just beginning to lift open. Warm golden natural daylight spills out of the opening gap, and where the light falls on the drawn floor and wall nearby, the line drawing has turned into real oak floorboards, real plaster and floating dust in the air. Inside the gap, real fitted compartments are glimpsed. Soft warm highlight on the brass. Palette of #19110B ground, cream #F6F5F3 lines, canvas brown #5A3E2B, brass #B8915A, warm daylight. 50mm lens, low eye level, trunk centred, light spilling toward camera, 16:9. No people, no hands. No text, no numbers, no letters.",
+          "motion_prompt": "The trunk lid lifts slowly and steadily open on its own. Warm daylight pours out of the trunk and spreads across the attic. Everywhere the light touches, cream line drawing transforms into real oak floorboards, plaster and floating dust, spreading outward from the trunk. The fitted compartments inside are revealed. The camera makes a slow push-in toward the opening lid.",
+          "framing": "Trunk centred, lid opening toward camera",
+          "camera": "Slow push-in",
+          "lighting": "Warm natural daylight emanating from inside the trunk, spreading outward",
+          "palette": [
+            "#19110B",
+            "#F6F5F3",
+            "#5A3E2B",
+            "#B8915A"
+          ],
+          "reference_asset_ids": [
+            "trunk-shoe-1920s"
+          ],
+          "overlay_text": null,
+          "finishing": "If the line-to-real transformation fails in one clip, render a second clip of the real lit attic and join it with a long crossfade on the light flare, timed just after the click.",
+          "audio": "Out of silence at 12.0s: the same close-miked brass key turn and soft metallic click as the opening, now in a real wooden room's acoustic. Then wood and canvas creak gently as the lid lifts. The piano returns with the motif resolved upward onto a C-major chord, and a single sustained cello enters.",
+          "transition_out": "crossfade on the light flare",
+          "continuity_anchors": [
+            "fine cream ink line drawing on warm brown-black drafting paper",
+            "real Monogram canvas trunk with polished brass corners and central brass lock plate",
+            "soft warm highlight on the brass",
+            "no text, no numbers, no letters"
+          ]
+        },
+        {
+          "id": "c4-s6",
+          "duration_s": 4.5,
+          "purpose": "payoff",
+          "render": "i2v",
+          "keyframe_prompt": "A fully real attic in soft morning light: oak floorboards, white plaster, sloped timber rafters, dust motes floating in a beam from a small skylight. At centre-left sits a real Monogram canvas trunk with polished brass corners and central brass lock plate, lid open, revealing real fitted compartments. Beside it at centre-right stands a real secretary desk trunk in Monogram canvas with brass hardware, open to show its drawers and writing surface, with a soft warm highlight on the brass. Kneeling beside the open trunk, seen from behind, is a small, young, faint cream line figure, no face, no hands. It is only partly drawn, its outline incomplete, the only line drawing left in the real room. Palette of warm oak, plaster off-white #F6F5F3, canvas brown #5A3E2B, brass #B8915A, shadows toward #19110B. Natural soft daylight from the skylight. 40mm lens, static, eye level, both trunks composed in one balanced frame with generous negative space above, 16:9. No text, no numbers, no letters.",
+          "motion_prompt": "The young cream line figure slowly draws itself into being, its strokes extending and completing its outline as it kneels beside the open trunk, reaching toward it. Dust motes drift through the light beam. The trunks stay perfectly still. The camera is static and holds.",
+          "framing": "Static eye level; both trunks in one composed frame, line figure small beside the open trunk",
+          "camera": "Static hold, the money shot",
+          "lighting": "Soft natural morning light from the skylight",
+          "palette": [
+            "#F6F5F3",
+            "#5A3E2B",
+            "#B8915A",
+            "#19110B",
+            "#E1DFDB"
+          ],
+          "reference_asset_ids": [
+            "trunk-shoe-1920s",
+            "trunk-desk"
+          ],
+          "overlay_text": "L'Art du Voyage",
+          "finishing": "From 16.5s (2.0s into the shot), make a long crossfade to the end frame: a flat #19110B card with the logo-primary-png lockup knocked out to solid white, small and centred with clear space at least the height of the wordmark's 'L'. Beneath it, one line, \"L'Art du Voyage\", set in Jost Light, wide-tracked, white, sentence case. No motion on the logo or type, no effects. Hold the card for 2.5s to 19.0s. Overlay text appears only on the end card.",
+          "audio": "The piano phrase completes over the cello. There is a faint, delicate pencil-on-paper whisper as the young figure draws itself, then soft footsteps on wooden stairs. Under the end card the last piano note decays to near-silence, with a distant platform ambience fading out by 19s.",
+          "transition_out": "long crossfade to end card, then fade out",
+          "continuity_anchors": [
+            "real Monogram canvas trunk with polished brass corners and central brass lock plate",
+            "faint cream line figure, no face, no hands",
+            "soft warm highlight on the brass",
+            "no text, no numbers, no letters"
+          ]
+        }
+      ],
+      "scores": {
+        "concept": 72.5
+      },
+      "critique_notes": [
+        "concept verdict: pass",
+        "top fix: The payoff hinges on a Keepall with no reference asset. Replace it with the trunk-desk piece (or a pre-approved reference still), and make the 'next generation' visible through a fresh faint line figure beginning to draw itself beside the open trunk. That keeps product fidelity and completes the idea in the image."
+      ]
+    },
+    {
+      "concept": {
+        "id": "c1",
+        "title": "A Louis Vuitton trunk opens like a theatre, and inside a hand-built puppet world shows a tiny trunk travelling from 1854 Paris to today's Singapore. Then the camera pulls back and the whole world fits inside the lid.",
+        "logline": "Every journey it has ever made, it still carries: a trunk opens on a practical puppet stage where its own miniature crosses oceans, rails and skies, arrives somewhere very new, and the lid closes on all of it with one brass click.",
+        "territory": {
+          "format": "puppetry: Rod or felt puppets on a practical set, visible craft",
+          "tone": "awe",
+          "structure": "sustained_visual_metaphor",
+          "emotional_arc": null
+        },
+        "hook": "Extreme macro of the polished brass lock plate and riveted lozine edge of a real heritage trunk (generated from trunk-trianon-antique). A brass key already sits in the lock and turns a quarter-turn within the first second. Warm brown-black surround, a single highlight travels across the brass. No hands in frame: the key turns on its own, as in a puppet theatre.",
+        "rationale": "Brand device: The brass trunk lock as overture and curtain: a close-miked key-turn and soft metallic click opens the film (the curtain rises) and the same click closes it (the curtain falls), framing the journey like a theatre bell.",
+        "detail": {
+          "concept_id": "c1",
+          "constraints": {
+            "style": "puppetry",
+            "emotion": "awe",
+            "narrative_shape": "sustained_visual_metaphor"
+          },
+          "idea": "A Louis Vuitton trunk opens like a theatre, and inside a hand-built puppet world shows a tiny trunk travelling from 1854 Paris to today's Singapore. Then the camera pulls back and the whole world fits inside the lid.",
+          "logline": "Every journey it has ever made, it still carries: a trunk opens on a practical puppet stage where its own miniature crosses oceans, rails and skies, arrives somewhere very new, and the lid closes on all of it with one brass click.",
+          "brand_device": "The brass trunk lock as overture and curtain: a close-miked key-turn and soft metallic click opens the film (the curtain rises) and the same click closes it (the curtain falls), framing the journey like a theatre bell.",
+          "beats": [
+            {
+              "t": "0-2s",
+              "visual": "Extreme macro of the polished brass lock plate and riveted lozine edge of a real heritage trunk (generated from trunk-trianon-antique). A brass key already sits in the lock and turns a quarter-turn within the first second. Warm brown-black surround, a single highlight travels across the brass. No hands in frame: the key turns on its own, as in a puppet theatre.",
+              "camera": "Locked-off macro at lock height, very shallow depth of field. A gentle 5% drift settles as the key completes its turn. Render i2v.",
+              "sound": "Close-miked key turn: two notched metallic ticks, then a soft deep click. A half-beat of near-silence holds after it, room tone only.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "2-5s",
+              "visual": "Wider: the trunk lid rises slowly like a stage curtain, and warm tungsten 'footlight' glow spills from inside. Revealed within is a practical puppet set built into the trunk: a miniature 1854 Paris quay of cut card and painted stone flats, layered like theatre wings. On a brass rod stands the protagonist, a palm-sized puppet trunk in plain brown canvas with tiny brass corners, the house's flat stackable silhouette in miniature. The rod is visible and the craft is honest.",
+              "camera": "High three-quarter angle, then a slow descending push over the lip of the trunk into the set, so the miniature begins to fill the frame. Render i2v. Lid exterior conditioned on trunk-trianon-antique; interior layout informed by trunk-shoe-1920s fitted compartments.",
+              "sound": "Lid opens with a gentle creak of wood and canvas. The first notes of solo piano enter, sparse and in a major key, with lots of air. A faint card-and-paper rustle of the set settling.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "5-9s",
+              "visual": "The puppet trunk travels left to right across rolling painted-wave flats cranked on wooden rollers, carried on a cut-card steamship with a felt funnel. Cotton-wool smoke is wired in place. The scenery moves while the trunk holds the centre: clearly a stage mechanism, not water physics.",
+              "camera": "Side-on, proscenium framing, slow lateral track matching the ship's left-to-right movement. That motion direction carries into the next cut. Render i2v.",
+              "sound": "Theatrical foley rather than realistic: wooden crank ratchet, dried peas rolled in a drum for the sea hush, a soft low wooden ship's horn on a piano accent. A cello joins the piano.",
+              "type": "none",
+              "needs_product_ref": false
+            },
+            {
+              "t": "9-12s",
+              "visual": "Match cut on the same left-to-right motion: the trunk now rides a cut-tin railway carriage across a paper viaduct over a painted valley. The flats behind rise and grow taller and the world seems to expand. A paper-cut aeroplane on a visible wire sweeps overhead and the trunk is lifted up with it into a painted dusk sky. Scale and wonder escalate.",
+              "camera": "Starts side-on, then cranes up with the trunk as it lifts. The proscenium edges fall out of frame so the miniature feels limitless. Render i2v.",
+              "sound": "Rhythmic clack of a wooden toy-rail and the creak of the wire pulley. Strings swell under the piano melody, building but never loud.",
+              "type": "none",
+              "needs_product_ref": false
+            },
+            {
+              "t": "12-15s",
+              "visual": "The turn (about 65%). A painted cloud flat slides aside to reveal a luminous paper-lantern pavilion floating on painted blue-hour water, the Island Maison of Singapore rendered as a lit glass-paper polyhedron (conditioned on store-singapore-marina-bay). The puppet trunk settles on the pavilion's tiny jetty. Then, in one continuous move, the camera pulls all the way back: the entire glowing world, Paris quay to Singapore, sits inside the open trunk, resting alone on a pale Paris stone floor in soft morning window light. One object, generous off-white space.",
+              "camera": "Brief hold on the pavilion, then a slow, steady pull-back and up to a wide frontal composition with the trunk small, centred and low in frame. This is the money shot, held. Render i2v; first frame conditioned on store-singapore-marina-bay, end composition on trunk-shoe-1920s / trunk-trianon-antique.",
+              "sound": "Music drops out for half a second as the cloud flat slides: silence, a single paper whisper. Then the melody returns, resolved, with one sustained string chord as the pull-back reveals the whole trunk. Distant soft footsteps on Paris stone, off-screen.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "15-16.5s",
+              "visual": "The lid lowers slowly over the lit world. The last warm glow narrows to a sliver along the seam and disappears. The trunk sits closed in morning light, brass corners catching a highlight: the same object, carrying all of it.",
+              "camera": "Locked wide frontal. A very slight push-in as the lid meets the frame. Render i2v.",
+              "sound": "Soft creak of the lid closing, then the brass click from the opening, repeated exactly: the motif returns as the curtain falls. Piano holds a final note.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "16.5-19s",
+              "visual": "Hard cut to the end card, built entirely in post: flat #19110B ground, small centred white LOUIS VUITTON lockup, with one line beneath.",
+              "camera": "Static. Built in the finishing layer, not generated.",
+              "sound": "The piano note decays into near-silence. No voiceover.",
+              "type": "End card: logo-primary-png knocked out to solid white, small, centred, ample clear space; beneath it 'L'Art du Voyage' in Jost Light, uppercase, wide tracking (+0.08em), white on #19110B; simple 12-frame fade-in, no easing bounce; hold 2.5s",
+              "needs_product_ref": false
+            }
+          ],
+          "sound_plan": "Melodic and sparse: a solo piano theme in a slow major key enters with the lid and is joined by cello, then strings, building gently to the pavilion reveal. Foley is designed with the storyboard and is deliberately theatrical, so the puppetry feels physical. The bookend motif is the close-miked brass key turn and click: it opens the film and repeats identically when the lid closes. Silence is used twice: a held breath after the opening click, and a half-second drop as the cloud flat slides to reveal the turn. Music cuts land on the match cut (9s) and the pull-back (13s). Near-silence under the end card.",
+          "end_frame": "Flat #19110B card, small centred white Louis Vuitton lockup (logo-primary-png knocked out to white, never brown or gold), one line 'L'Art du Voyage' in light wide-tracked Jost beneath, held 2.5s in near-silence after the closing brass click.",
+          "risks": [
+            "Puppetry is medium AI risk: rods and wires may flicker, bend or detach between frames. Fallback: keep rods short, rigid and brass-coloured in every keyframe prompt, keep puppet motion slow and mostly carried by moving scenery rather than the puppet, and regenerate any clip where the rod morphs.",
+            "Monogram infidelity: the model may invent wrong motifs on the miniature or real trunk. Fallback: the miniature puppet trunk uses plain brown canvas with brass corners and no motifs (brand guide allows plain canvas when unsure); the full-size trunk is always conditioned on trunk-trianon-antique / trunk-shoe-1920s, and the motif area is kept soft-focus or angled if detail drifts.",
+            "Assumption: there are no reference assets for contemporary bags (Keepall, Speedy, Neverfull), so the bridge from 1854 to today is carried by the journey's destination (the Singapore Island Maison, from a real asset) rather than by an invented modern bag. That keeps product fidelity at the cost of the brief's 'resolve on a contemporary bag' suggestion.",
+            "The continuous pull-back from miniature to full trunk (12-15s) is the hardest shot: a single generated clip may lose scale logic. Fallback: split it into a pavilion clip and a wide trunk-in-room clip joined by a match cut on the lit glow at frame centre. If the wide still drifts, render it as the film's one image_kenburns beat with a slow pull-out.",
+            "Physics: waves, smoke and flight are explicitly stage mechanisms (cranked flats, cotton wool, wire), so stylised motion is intended. The prompts must say 'practical theatre set, painted flats, visible mechanism' to stop the model drifting into photoreal water.",
+            "Opening key turning without a hand may read as uncanny or the key may morph. Fallback: start the clip on the key mid-turn and cut on the click, or replace it with the lock hasp springing open, which still gives the same sound device.",
+            "Generated frames must contain no readable text: the miniature Paris quay flats are plain painted stone and the card set has no signage. All type lives in the end card in post.",
+            "Continuity: footlight-warm interior versus cool morning room light must stay consistent across shots 2, 6 and 7. Fallback: lock the grade in post, with warm interior glow and neutral daylight exterior, and avoid orange-teal."
+          ]
+        },
+        "critique": {
+          "stage": "concept",
+          "item_id": "c1",
+          "scores": {
+            "idea": 4,
+            "originality": 4,
+            "emotion": 4,
+            "right_brain": 4,
+            "hook": 3,
+            "structure": 3,
+            "format_and_style_fit": 3,
+            "brand_authorship": 4
+          },
+          "evidence": {
+            "idea": "'A trunk that carries every journey it has made' is retellable in one sentence and expressed as a single image: the world fitting inside the lid at 12-15s.",
+            "originality": "A practical puppet stage with cranked wave flats and wired paper plane (5-12s) avoids the luxury-luggage cliche and echoes the in-camera craft rewarded at Cannes 2026 (rule 31).",
+            "emotion": "Awe builds steadily: the flats rise and the proscenium falls away at 9-12s, then the music drops and resolves into a sustained string chord on the pull-back.",
+            "right_brain": "There are clear places (1854 quay, viaduct, Singapore pavilion), a miniature trunk with agency on an unfolding journey, a melodic piano theme, and no words until the end card.",
+            "hook": "The self-turning key and click at 0-2s give suspense and change in the first second, but a brass-lock macro opens c3, c4 and c5 too, so it is not uniquely ownable.",
+            "structure": "Escalation and the 65% pull-back are well placed, but beat 2 already shows that the world is built inside the trunk, so the turn re-reveals what the viewer knows rather than flipping it.",
+            "format_and_style_fit": "Puppetry sidesteps faces and physics through visible stage mechanisms, but rods and wires flickering and the continuous miniature-to-room pull-back at 12-15s are acknowledged high-risk shots.",
+            "brand_authorship": "The trunk is literally the theatre and the narrator, the brass click bookends it as curtain, and the 'L'Art du Voyage' truth is shown rather than stated."
+          },
+          "hard_fails": [],
+          "soft_penalties": [],
+          "top_fix": "Cut the lid-rising wide in beat 2. Go from the opening click straight into the miniature Paris quay, so the audience doesn't know the world is inside a trunk until the 13s pull-back, which makes the turn a genuine reveal.",
+          "weighted_total": 67.5,
+          "pass_threshold": 65,
+          "verdict": "pass"
+        }
+      },
+      "aspect_ratio": "16:9",
+      "music_brief": "Sparse, melodic chamber score at about 66 BPM in a slow major key (D major), with lots of air. 0-2s: no music, only close-miked brass foley, then a half-beat of room tone after the click. 2s: solo piano theme enters on the cut into the puppet world. 4.5s: a low cello line joins under the piano as the steamship leaves the quay. 6s: on the match cut to the railway, soft strings enter and swell gently through the aeroplane lift, building but never loud. ~10.3s: all music drops out for half a second as the cloud flat slides (silence plus a single paper whisper). ~10.8s: the piano returns, resolving the theme on the pavilion. 12s: a sustained string chord blooms exactly on the cut to the wide pull-back (the turn, ~65%). ~15.3s: music thins to one held piano note under the closing brass click, which repeats the opening click identically. 16-18.5s: the note decays into near-silence under the end card. No voiceover, no beat bed, no whooshes.",
+      "shots": [
+        {
+          "id": "c1-s1",
+          "duration_s": 2.0,
+          "purpose": "hook",
+          "render": "i2v",
+          "keyframe_prompt": "Extreme macro photograph of the polished brass lock plate of an antique Louis Vuitton Trianon canvas trunk with wooden slats and riveted dark lozine trim, matching the reference trunk exactly. A slender brass key already sits in the keyhole, angled a few degrees mid-turn. No hands, no people. Warm brown-black surround falling off into shadow (#19110B), aged brass tones (#B8915A), worn canvas texture at the frame edge. A single soft key light grazes from upper left, so one narrow specular highlight sits on the brass edge. Shot at lock height on a 100mm macro lens with very shallow depth of field; only the keyhole and key are crisp and the rivets dissolve into bokeh. Composition: lock plate slightly right of centre, generous dark negative space on the left. Tactile, quiet, heritage still-life craft photography with a subtle film grain. No readable text, no engraving legible, no logos.",
+          "motion_prompt": "The brass key slowly completes a quarter-turn clockwise on its own and stops firmly; the lock plate stays perfectly rigid and does not deform. The single highlight glides slowly across the brass as the key turns. Camera is locked off with a barely perceptible drift that settles to stillness as the turn completes. No hands appear and nothing else moves.",
+          "framing": "Extreme macro, lock plate right of centre, dark negative space left",
+          "camera": "Locked-off macro at lock height, 100mm, shallow depth of field, tiny settling drift",
+          "lighting": "Single grazing key light from upper left, deep brown-black falloff, one travelling highlight on brass",
+          "palette": [
+            "#19110B",
+            "#B8915A",
+            "#5A3E2B",
+            "#6F6A64"
+          ],
+          "reference_asset_ids": [
+            "trunk-trianon-antique"
+          ],
+          "overlay_text": null,
+          "finishing": null,
+          "audio": "Close-miked key turn: two small notched metallic ticks, then one soft, deep brass click landing at ~1.4s. Then a half-beat of near-silence with only room tone. No music yet.",
+          "transition_out": "hard cut on the click's decay, straight into the puppet world with no lid opening shown",
+          "continuity_anchors": [
+            "polished brass lock plate",
+            "antique Louis Vuitton Trianon canvas trunk with wooden slats and riveted dark lozine trim"
+          ]
+        },
+        {
+          "id": "c1-s2",
+          "duration_s": 4.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Practical puppet theatre photograph: a hand-built miniature 1850s Paris riverside quay made as a practical theatre set of painted card flats and visible mechanism. Layered cut-card flats of pale Paris stone buildings with Haussmann-like rooflines stand at staggered depths like theatre wings, with no signage and no lettering. In the foreground, rows of painted wave flats sit on visible wooden rollers. Moored at the quay is a cut-card steamship with a felt funnel and a wired puff of cotton-wool smoke. On its deck stands a palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod, in a flat stackable heritage trunk silhouette with no pattern and no monogram. Lighting is warm tungsten footlight glow from below and front, with soft shadows of the cut card visible on the painted sky flat behind. Palette: warm browns (#5A3E2B), brass (#B8915A), off-white card (#F6F5F3), deep brown-black shadows (#19110B), and a hint of muted grey-blue in the painted water. Side-on proscenium view on a 50mm lens at stage height, medium depth of field showing paper fibre and brushstroke texture. The ship sits left of centre with open space on the right for travel. Honest handmade craft, magical and quiet. No people, no hands, no readable text.",
+          "motion_prompt": "The painted wave flats roll slowly on their wooden rollers in a gentle stage-crank rhythm. The cut-card steamship glides left to right away from the quay, carried by the stage mechanism, while the puppet trunk on its rigid brass rod stays steady on deck. The cotton-wool smoke sways very slightly on its wire. The camera tracks slowly left to right, matching the ship, keeping it near frame centre as the quay flats slide out of frame on the left. All motion is slow, mechanical and theatrical, with no realistic water.",
+          "framing": "Side-on proscenium wide of the miniature, ship near centre, quay exiting left",
+          "camera": "Slow lateral track left to right at stage height, 50mm",
+          "lighting": "Warm tungsten footlight glow, card shadows cast on the painted sky flat",
+          "palette": [
+            "#5A3E2B",
+            "#B8915A",
+            "#F6F5F3",
+            "#19110B",
+            "#6F6A64"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": null,
+          "audio": "Solo piano theme enters on the cut, sparse and in a major key. Theatrical foley: the ratchet of a wooden crank, dried peas rolled in a drum for the sea hush, faint card rustle. On a piano accent at ~4s, a soft low wooden ship's horn. A cello joins at ~4.5s.",
+          "transition_out": "match cut on the left-to-right motion",
+          "continuity_anchors": [
+            "palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod",
+            "practical theatre set of painted card flats and visible mechanism",
+            "warm tungsten footlight glow"
+          ]
+        },
+        {
+          "id": "c1-s3",
+          "duration_s": 3.5,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Practical puppet theatre photograph: a miniature landscape built as a practical theatre set of painted card flats and visible mechanism. A small cut-tin railway carriage in muted brown and brass crosses a paper viaduct of off-white arches over a painted valley of layered card hills. On the carriage's open flatbed rides a palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod, with no pattern and no monogram. Above, a small paper-cut biplane hangs on a single visible thin wire against a painted dusk sky flat in soft apricot and dusty rose fading to deep brown. Lighting is warm tungsten footlight glow from below, with gentle shadows of the arches on the hills. Palette: browns (#5A3E2B), brass (#B8915A), off-white paper (#F6F5F3, #E1DFDB), a touch of saffron warmth (#D9622B) in the sky, and shadow (#19110B). Side-on view on a 50mm lens at stage height, medium depth of field with visible paper fibre and brushstrokes. The carriage sits left of centre, moving right. Handmade, magical, quiet. No people, no hands, no readable text.",
+          "motion_prompt": "The tin carriage rolls slowly left to right across the paper viaduct while the painted hill flats behind rise upward on their mechanism, making the world feel taller. The paper biplane swoops gently down on its visible wire; the puppet trunk on its rigid brass rod is lifted smoothly up from the carriage and rises with the plane into the dusk sky. The camera starts side-on, tracking left to right, then cranes slowly upward with the rising trunk so the viaduct falls away below. Slow, graceful stage-mechanism motion.",
+          "framing": "Side-on wide, then craning up into painted sky, trunk near centre",
+          "camera": "Lateral track left to right, then a slow crane up following the trunk",
+          "lighting": "Warm tungsten footlight glow against a painted dusk sky",
+          "palette": [
+            "#5A3E2B",
+            "#B8915A",
+            "#F6F5F3",
+            "#E1DFDB",
+            "#D9622B",
+            "#19110B"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": null,
+          "audio": "Rhythmic clack of a wooden toy rail, then the soft creak of a wire pulley as the trunk lifts. Strings swell under the piano melody, building gently and never loud.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod",
+            "practical theatre set of painted card flats and visible mechanism",
+            "warm tungsten footlight glow"
+          ]
+        },
+        {
+          "id": "c1-s4",
+          "duration_s": 2.5,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Practical puppet theatre photograph: a miniature blue-hour harbour built as a practical theatre set of painted card flats and visible mechanism. At centre floats a luminous paper-lantern polyhedral pavilion, a faceted glass-like structure made of translucent glowing paper panels on thin dark frames, matching the silhouette of the reference Island Maison, resting on painted deep-blue water flats with dusty pink painted clouds behind. A thick painted cloud flat partly covers the right third of the frame. On the pavilion's tiny card jetty stands a palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod, with no pattern and no monogram. Lighting: warm glow from inside the paper pavilion plus warm tungsten footlight glow from below, against cool painted blue. Palette: deep blue-hour painted water, warm paper glow (#F6F5F3), brass (#B8915A), brown (#5A3E2B), shadow (#19110B). Frontal proscenium view on a 50mm lens with medium depth of field, the pavilion glow placed exactly at frame centre. Handmade, hushed and magical. No people, no hands, no readable text.",
+          "motion_prompt": "The painted cloud flat slides slowly off to the right on its track, fully revealing the glowing paper pavilion. The pavilion's inner glow brightens softly as if lit from within. The puppet trunk on its rigid brass rod settles gently down onto the jetty and comes to rest. The camera holds nearly still with a very slight push toward the glow at frame centre. Calm, deliberate, theatrical.",
+          "framing": "Frontal proscenium, pavilion glow dead centre",
+          "camera": "Near-static with a very slight push toward centre, 50mm",
+          "lighting": "Inner paper-lantern glow plus warm footlights against a cool painted blue hour",
+          "palette": [
+            "#19110B",
+            "#F6F5F3",
+            "#B8915A",
+            "#5A3E2B",
+            "#E1DFDB"
+          ],
+          "reference_asset_ids": [
+            "store-singapore-marina-bay"
+          ],
+          "overlay_text": null,
+          "finishing": null,
+          "audio": "All music drops out for half a second as the cloud flat slides: silence and a single paper whisper. Then the piano returns and resolves the theme as the trunk settles on the jetty.",
+          "transition_out": "match cut on the lit glow at frame centre",
+          "continuity_anchors": [
+            "palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod",
+            "practical theatre set of painted card flats and visible mechanism",
+            "warm tungsten footlight glow",
+            "luminous paper-lantern polyhedral pavilion"
+          ]
+        },
+        {
+          "id": "c1-s5",
+          "duration_s": 4.0,
+          "purpose": "payoff",
+          "render": "i2v",
+          "keyframe_prompt": "Wide frontal still-life photograph: a single antique Louis Vuitton Trianon canvas trunk with wooden slats and riveted dark lozine trim, matching the reference trunk exactly, rests alone on a pale Paris stone floor in soft morning window light. Its polished brass lock plate and brass corners catch a soft highlight. The lid stands fully open, and inside the trunk glows a tiny hand-built puppet world, a practical theatre set of painted card flats and visible mechanism: layered paper Paris rooftops at one end, painted waves and a viaduct in the middle, and at the centre a small luminous paper-lantern polyhedral pavilion emitting a warm tungsten footlight glow that spills softly over the trunk's rim. The trunk is small, centred and low in frame, with generous warm off-white negative space of stone floor and a plain pale wall above. Palette: off-white (#F6F5F3, #E1DFDB), warm grey (#6F6A64), brass (#B8915A), brown (#5A3E2B), deep shadow inside the lid (#19110B). Cool neutral daylight from a tall window at left, contrasted with warm interior glow, no orange-teal grade. 35mm lens at waist height, deep depth of field, quiet editorial luxury still life. No people, no readable text, no logos rendered.",
+          "motion_prompt": "The camera continues a slow, steady pull-back and slight rise for the first half, letting the open trunk shrink a little within the stone room while the inner glow stays at frame centre. The camera then settles still, and the trunk lid lowers slowly and smoothly on its hinges, closing over the glowing miniature world. The warm light narrows to a thin sliver along the seam and disappears just as the lid meets the body. The trunk stays rigid and keeps its shape; the brass corners catch the window light at the end. Nothing else moves.",
+          "framing": "Wide frontal, trunk small, centred and low, abundant off-white space",
+          "camera": "Slow pull-back and rise, settling locked-off before the lid closes, 35mm",
+          "lighting": "Soft neutral morning window light from left, warm inner glow that fades out as the lid closes",
+          "palette": [
+            "#F6F5F3",
+            "#E1DFDB",
+            "#6F6A64",
+            "#B8915A",
+            "#5A3E2B",
+            "#19110B"
+          ],
+          "reference_asset_ids": [
+            "trunk-trianon-antique"
+          ],
+          "overlay_text": null,
+          "finishing": "Lock the grade across s2-s5: warm tungsten interior glow, neutral daylight exterior, no orange-teal. If the pull-back loses scale logic, keep the match cut on the centred glow from s4 and trim to the steady section.",
+          "audio": "On the cut, one sustained string chord blooms under the resolved piano melody: the turn. Distant soft footsteps on Paris stone, off-screen. At ~3s, the soft creak of the wood-and-canvas lid lowering, then the brass click, an exact repeat of the s1 click, landing as the lid seals. The piano holds a final note.",
+          "transition_out": "hard cut",
+          "continuity_anchors": [
+            "antique Louis Vuitton Trianon canvas trunk with wooden slats and riveted dark lozine trim",
+            "polished brass lock plate",
+            "pale Paris stone floor in soft morning window light",
+            "practical theatre set of painted card flats and visible mechanism",
+            "warm tungsten footlight glow",
+            "luminous paper-lantern polyhedral pavilion"
+          ]
+        },
+        {
+          "id": "c1-s6",
+          "duration_s": 2.5,
+          "purpose": "endcard",
+          "render": "image_kenburns",
+          "keyframe_prompt": "A completely flat, even, matte warm brown-black field of solid colour #19110B filling the full 16:9 frame, with no texture, no gradient, no vignette, no objects, no text and no logos. Clean, calm, luxurious emptiness.",
+          "motion_prompt": "Fully static. No camera movement and no change.",
+          "framing": "Full-frame flat colour ground",
+          "camera": "Static",
+          "lighting": "None, flat colour",
+          "palette": [
+            "#19110B",
+            "#FFFFFF"
+          ],
+          "reference_asset_ids": [
+            "logo-primary-png"
+          ],
+          "overlay_text": "L'Art du Voyage",
+          "finishing": "Build the end card in post on the #19110B ground. Use logo-primary-png knocked out to solid white (never brown or gold), small and centred, with clear space at least the height of the wordmark 'L' on all sides. Beneath it, 'L'Art du Voyage' in Jost Light, uppercase, tracking +0.08em, white, small. Simple 12-frame linear fade-in with no bounce, then hold for the rest of the 2.5s.",
+          "audio": "The final piano note decays into near-silence with faint room tone. No voiceover.",
+          "transition_out": "end",
+          "continuity_anchors": []
+        }
+      ],
+      "scores": {
+        "concept": 67.5
+      },
+      "critique_notes": [
+        "concept verdict: pass",
+        "top fix: Cut the lid-rising wide in beat 2. Go from the opening click straight into the miniature Paris quay, so the audience doesn't know the world is inside a trunk until the 13s pull-back, which makes the turn a genuine reveal."
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "c2",
+      "title": "Left alone in a vast, dripping concrete hall, a Louis Vuitton trunk keeps fastidiously relocating itself away from each new piece of grime, one brass click at a time, until it finds a clean shaft of daylight and a Keepall takes its old spot under the drip.",
+      "logline": "Built to travel. Even across a room it finds distasteful.",
+      "territory": {
+        "format": "brutalist_architecture: Concrete spaces, monumental scale, small objects in vast places",
+        "tone": "disgust_played_for_comedy",
+        "structure": "loop",
+        "emotional_arc": null
+      },
+      "hook": "HOOK (suspense + disgust). Extreme close-up of a fat, grey, slightly cloudy drip slowly swelling from a stained, board-marked concrete ceiling. Far below and out of focus, a warm brass lock and Monogram canvas edge glow: the only warm thing in a cold grey world. keyframe_prompt: macro of a heavy water drip hanging from rough board-marked raw concrete ceiling with dark damp stains, deep focus falloff, far below a blurred warm brown canvas trunk with a brass lock catching soft light, cold diffuse daylight, desaturated grey palette with one warm accent, 35mm film grain, no text. motion_prompt: the drip slowly swells and elongates, trembling, about to fall; camera locked off; nothing else moves. render: i2v. reference_asset_ids: trunk-shoe-1920s (for canvas/brass colour only).",
+      "rationale": "Brand device: The trunk's brass lock click: a single dry, close-miked metallic click heard on every cut where the trunk has 'moved'. It works as a prim little flinch of disgust. It returns as the last sound before the end card and becomes the film's ownable sonic mark.",
+      "detail": {
+        "concept_id": "c2",
+        "constraints": {
+          "style": "brutalist_architecture",
+          "emotion": "disgust_played_for_comedy",
+          "narrative_shape": "loop"
+        },
+        "idea": "Left alone in a vast, dripping concrete hall, a Louis Vuitton trunk keeps fastidiously relocating itself away from each new piece of grime, one brass click at a time, until it finds a clean shaft of daylight and a Keepall takes its old spot under the drip.",
+        "logline": "Built to travel. Even across a room it finds distasteful.",
+        "brand_device": "The trunk's brass lock click: a single dry, close-miked metallic click heard on every cut where the trunk has 'moved'. It works as a prim little flinch of disgust. It returns as the last sound before the end card and becomes the film's ownable sonic mark.",
+        "beats": [
+          {
+            "t": "0-2s",
+            "visual": "HOOK (suspense + disgust). Extreme close-up of a fat, grey, slightly cloudy drip slowly swelling from a stained, board-marked concrete ceiling. Far below and out of focus, a warm brass lock and Monogram canvas edge glow: the only warm thing in a cold grey world. keyframe_prompt: macro of a heavy water drip hanging from rough board-marked raw concrete ceiling with dark damp stains, deep focus falloff, far below a blurred warm brown canvas trunk with a brass lock catching soft light, cold diffuse daylight, desaturated grey palette with one warm accent, 35mm film grain, no text. motion_prompt: the drip slowly swells and elongates, trembling, about to fall; camera locked off; nothing else moves. render: i2v. reference_asset_ids: trunk-shoe-1920s (for canvas/brass colour only).",
+            "camera": "Locked-off macro from below the drip, very shallow depth of field, trunk soft in the background. The frame changes in the first second as the drip stretches.",
+            "sound": "Huge cavernous room tone with a long concrete reverb. A wet, stretching micro-creak as the drip swells. Silence for half a beat, then a single prim piano note.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "2-5s",
+            "visual": "Reveal of scale and the rule. A monumental brutalist hall: raw concrete columns, coffered ceiling, a tiny Monogram trunk on the bare floor. The drip lands with a splat on empty concrete, and the trunk now sits exactly one metre to the left of where the drip was aimed, untouched and pristine. keyframe_prompt: vast empty brutalist concrete hall, monumental raw concrete columns and coffered ceiling, cold soft daylight from high slot windows, a single small closed vintage brown monogram canvas trunk with brass corners and lock sitting on the polished grey concrete floor, a small fresh grimy splash mark on the floor one metre to its right, enormous negative space, off-centre composition, muted grey palette, no people, no text. motion_prompt: a single water drip falls from the ceiling and splashes on the bare concrete beside the trunk; the trunk stays completely still; very slow lateral drift of camera. render: i2v. reference_asset_ids: trunk-shoe-1920s.",
+            "camera": "High, wide, off-centre: the trunk is a speck in the lower third. Slow lateral drift, not a push-in.",
+            "sound": "The brass CLICK lands just before the cut in (the trunk has 'just moved'), then a fat, gloopy SPLAT on concrete with a long echo. The piano answers with a two-note prim phrase, like a raised eyebrow.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "5-8s",
+            "visual": "Escalation 1. Floor level: the trunk now sits near a wide, still puddle of grey water with an oily rainbow sheen and a floating cigarette-brown leaf. A slow ripple spreads toward the canvas. keyframe_prompt: floor-level view across polished concrete, a wide shallow murky grey puddle with an oily sheen and a soggy brown leaf in the foreground, a small closed vintage brown monogram canvas trunk with brass corners beyond it at the puddle's edge, brutalist concrete columns receding into cold haze, low angle, shallow depth of field, no text. motion_prompt: a gentle ripple spreads slowly across the oily puddle toward the trunk; the leaf bobs slightly; the trunk does not move; camera slides slowly sideways at floor level. render: i2v. reference_asset_ids: trunk-shoe-1920s.",
+            "camera": "Ground-level lateral slide, the puddle filling the foreground. Hard cut on the click as the ripple nears the trunk.",
+            "sound": "A thick, low squelch-lap of the puddle, close-miked and slightly too wet. A pizzicato string 'ugh' figure. CLICK on the cut.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "8-11s",
+            "visual": "Escalation 2, faster and smaller in frame. The trunk now perches on a concrete stair landing high in the hall. Beside it a rust-streaked wall weeps brown water down its board-marks, and a ventilation grille exhales a slow grey puff of dust. keyframe_prompt: monumental brutalist concrete staircase landing, a small closed vintage brown monogram canvas trunk with brass corners on the landing, the wall beside it streaked with dark rust stains and a thin trickle of brown water running down the concrete board-marks, a square ventilation grille in the wall, cold daylight, vast scale, no text. motion_prompt: a thin trickle of brown water creeps slowly down the stained wall toward the landing; a faint puff of grey dust breathes out of the grille; trunk perfectly still; slow tilt down. render: i2v. reference_asset_ids: trunk-shoe-1920s.",
+            "camera": "Slow tilt down the weeping wall, ending on the trunk small in frame. The cut comes earlier than expected, so the rhythm quickens.",
+            "sound": "A wet trickle and a wheezy, phlegmy exhale from the grille that is mismatched and comic. CLICK. Then the room tone drops away entirely: half a second of true silence.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "11-14s",
+            "visual": "TURN (~63%). A single blade of warm daylight cuts through a slot in the concrete roof. The trunk sits squarely in it, lid open, its fitted interior revealed clean and warm: compartments, cognac leather, brass. It is the only warm, clean square metre in the building. Dust motes hang still in the beam. keyframe_prompt: inside a vast brutalist concrete hall, a single sharp shaft of warm golden daylight falling through a narrow roof slot onto the floor, an open vintage brown monogram canvas shoe trunk with fitted compartments sitting exactly in the pool of light, pristine and glowing, everything around it cold grey concrete in shadow, high contrast, no text. motion_prompt: the shaft of light slowly widens and warms as clouds clear outside; faint dust motes drift in the beam; camera static. render: i2v. reference_asset_ids: trunk-shoe-1920s.",
+            "camera": "Locked-off, symmetrical only here as the punchline of order, from mid-height. This is the held money shot.",
+            "sound": "Out of the silence, the full melodic piano theme finally plays warmly with soft strings under it, the only moment the score fully blooms. A faint creak of canvas and wood.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "14-16.5s",
+            "visual": "LOOP. Exact rhyme of the opening frame: the same swelling drip on the same stained ceiling. Below, out of focus, a Monogram Keepall now sits in the trunk's original spot, the next generation inheriting the grime. The drip trembles... keyframe_prompt: macro of a heavy water drip hanging from rough board-marked raw concrete ceiling with dark damp stains, identical framing to the opening, far below a blurred soft brown monogram canvas travel duffel bag with cognac leather handles, cold diffuse daylight, desaturated grey palette with one warm accent, 35mm grain, no text. motion_prompt: the drip swells and is just about to fall; camera locked off. render: i2v. reference_asset_ids: trunk-shoe-1920s (canvas colour), see risks for Keepall.",
+            "camera": "Identical locked-off macro to beat 1 so the loop reads instantly.",
+            "sound": "The same wet stretching creak and room tone as the opening. The piano repeats the opening's single prim note. On the cut: CLICK.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "16.5-19s",
+            "visual": "End frame (finishing layer only, not generated): flat #19110B card, small centred white LOUIS VUITTON wordmark from logo-primary-png knocked out to solid white, one light wide-tracked line beneath. Held 2.5s.",
+            "camera": "Static. A single clean cut in from the drip on the click, with no crossfade so the gag lands.",
+            "sound": "The click rings into near-silence, a last soft piano note decays, and offscreen one distant, faint PLIP lands on bare concrete, completing the loop.",
+            "type": "L'Art du Voyage (Jost Light, uppercase-free sentence form, +0.06em tracking, white on #19110B, below the wordmark)",
+            "needs_product_ref": false
+          }
+        ],
+        "sound_plan": "Music: a sparse, melodic solo-piano theme with a fastidious, slightly prim character (think a short Satie-like phrase). Its first notes are withheld and answered only by single notes and a two-note 'raised eyebrow' figure. A pizzicato string 'ugh' marks each disgust escalation. The theme blooms fully, with soft strings, only in the beam of light at the turn, then shrinks back to one note at the loop. Foley carries the comedy and is deliberately too close and too wet against the vast concrete reverb: a stretching drip, a fat splat, the lap of an oily puddle, a wet trickle and a wheezy, phlegmy vent exhale. Brand device: the dry, close-miked brass lock CLICK on every relocation cut. The edit cuts on the click, so sound and edit are one decision, and the click is the last sound before the end card. Silence: half a second of total dropout right before the turn, and near-silence under the end card with one distant drip to close the loop. No voiceover.",
+        "end_frame": "Finishing layer (code): solid #19110B full frame; logo-primary-png wordmark knocked out to solid white, small and centred with clear space at least its cap height; beneath it one line, 'L'Art du Voyage', in Jost Light (stand-in for Louis Vuitton Web), white, wide tracking, no animation beyond a single cut-in on the click. Hold 2.5s. No CTA, no URL, no bouncy easing, no gradient.",
+        "risks": [
+          "Constraint fit: 'disgust played for comedy' is risky for a quiet luxury maison, so it is played as the trunk's prim fastidiousness. The disgust is aimed at grime and never at people, products or the audience, and the gross-out stays mild (drips, puddle, rust). Brutalist scale suits the brand's 'one object, vast negative space' code. The set was not rejected.",
+          "Product fidelity: the only Monogram trunk reference (trunk-shoe-1920s) shows it open. Closed-trunk shots ask the model to infer the lid and lock. Fallback: keep the trunk small in frame (the brutalist style helps), and if the closed form drifts, generate it open in every shot so the gag becomes 'an open trunk that keeps tidying itself away'. Alternatively, condition on trunk-trianon-antique for closed geometry with plain brown canvas.",
+          "Monogram motif accuracy: generated canvas may produce fake motifs, which is a hard brand don't. Fallback: keep the canvas out of focus or small, and per brand guidance render plain Monogram brown with brass if motifs garble.",
+          "Keepall has no reference asset (brief assumption), and rule 17 forbids inventing the product. Fallback: the loop bag stays fully out of focus as a warm brown silhouette with cognac handles. If it still reads as invented, replace it with a second, smaller trunk from trunk-desk in the same spot, so the loop becomes trunk → another trunk.",
+          "Continuity across independent shots: the hall must read as one building. Mitigation: repeat identical style phrases (raw board-marked concrete, cold diffuse daylight, desaturated grey with one warm accent, 35mm grain) in every keyframe_prompt, and reuse beat 1's keyframe as the reference for beat 6 to lock the loop rhyme.",
+          "Physics: the drip splash, oily ripple and wall trickle are liquid motion. Mitigation: they are slow and small, and the gag works through the edit (the trunk relocates between cuts), so no shot depends on the liquid being accurate. If a splash looks wrong, cut before impact and let the SPLAT foley carry it.",
+          "The trunk must not move within a shot (morphing or sliding would read as slop). Motion prompts lock it still, and the relocation happens only on the cut.",
+          "Turn shot: a warm light shaft plus dust motes can drift into a generic 'floating particles, golden hour' look. Keep the beam hard-edged and architectural and the motes sparse, with the rest of the frame cold and shadowed.",
+          "Assumption: no humans appear anywhere, which avoids uncanny faces and hands. The comedy is entirely visible in the storyboard (jump-cut relocations plus mismatched wet foley) and needs no performance."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c2",
+        "scores": {
+          "idea": 4,
+          "originality": 4,
+          "emotion": 4,
+          "right_brain": 4,
+          "hook": 3,
+          "structure": 3,
+          "format_and_style_fit": 3,
+          "brand_authorship": 3
+        },
+        "evidence": {
+          "idea": "'A fastidious trunk keeps relocating away from grime' is retellable, and the joke lives in the edit: the trunk moves only between cuts, marked by the click, with mismatched wet foley (beats 2-4).",
+          "originality": "Prim disgust in a dripping brutalist hall is far from the category cliche and from the other four concepts' heritage-journey register.",
+          "emotion": "Comic disgust is committed and escalates (splat, oily puddle, phlegmy vent at 8-11s) before relief blooms in the light shaft.",
+          "right_brain": "One specific place, an object with clear agency and wants, a deadpan sound-led gag, and implicit meaning with no explaining text.",
+          "hook": "The swelling drip at 0-2s is a deliberate suspense hook with motion in the first second, but the blurred warm accent alone doesn't make the opening belong to LV.",
+          "structure": "Escalation tightens and the 63% beam turn is well placed, but the loop payoff puts a Keepall under the drip, muddying the resolution instead of landing the joke.",
+          "format_and_style_fit": "Brutalist negative space suits the brand and liquids are kept small, but closed-trunk shots must be inferred from an open-only reference, and the Keepall has no reference at all.",
+          "brand_authorship": "The click device is strong, but a maison bag left 'inheriting the grime' in the final image (14-16.5s) is an off-brand note."
+        },
+        "hard_fails": [],
+        "soft_penalties": [
+          "Turn shot's dust motes in a golden beam sit close to the 'floating particles, golden hour' look."
+        ],
+        "top_fix": "Replace the Keepall-under-drip loop. Rhyme the opening drip frame exactly, but the drip falls, CLICK, and splats on empty concrete because the trunk has relocated out of frame entirely. That keeps the loop and the gag, removes the uninvented-product risk, and stops the brand's bag from being shown sitting in grime.",
+        "weighted_total": 66.2,
+        "pass_threshold": 65,
+        "verdict": "pass"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "A Louis Vuitton trunk stands alone at the end of an Atlantic jetty while rain, gale, snow and fog take turns at it; when the weather finally gives up, the brass lock clicks open and everything inside is perfectly dry.",
+      "logline": "Four kinds of weather against one trunk. The trunk doesn't move. The open lid is the proof.",
+      "territory": {
+        "format": "weather_elements: Wind, rain, fog and snow as the main performers",
+        "tone": "defiance",
+        "structure": "demo_as_punchline",
+        "emotional_arc": null
+      },
+      "hook": "Macro of the polished brass lock plate and a brass corner on Monogram canvas. Rain sheets across the frame sideways, beads race off the brass and a drip falls from the corner. Background is a soft grey Atlantic blur. Hook type: sensory pleasure plus suspense (whose trunk, and why is it out here?).",
+      "rationale": "Brand device: The brass trunk lock as the film's stubborn heartbeat. It appears in the first frame streaming with rain, and in the turn it gives one close-miked metallic click. That click is the only sharp sound in the film, the trunk's 'answer' to the storm, and it cuts straight to the dry interior.",
+      "detail": {
+        "concept_id": "c3",
+        "constraints": {
+          "style": "weather_elements",
+          "emotion": "defiance",
+          "narrative_shape": "demo_as_punchline"
+        },
+        "idea": "A Louis Vuitton trunk stands alone at the end of an Atlantic jetty while rain, gale, snow and fog take turns at it; when the weather finally gives up, the brass lock clicks open and everything inside is perfectly dry.",
+        "logline": "Four kinds of weather against one trunk. The trunk doesn't move. The open lid is the proof.",
+        "brand_device": "The brass trunk lock as the film's stubborn heartbeat. It appears in the first frame streaming with rain, and in the turn it gives one close-miked metallic click. That click is the only sharp sound in the film, the trunk's 'answer' to the storm, and it cuts straight to the dry interior.",
+        "beats": [
+          {
+            "t": "0-2s",
+            "visual": "Macro of the polished brass lock plate and a brass corner on Monogram canvas. Rain sheets across the frame sideways, beads race off the brass and a drip falls from the corner. Background is a soft grey Atlantic blur. Hook type: sensory pleasure plus suspense (whose trunk, and why is it out here?).",
+            "camera": "Locked-off macro, 100mm feel, shallow depth of field. A gust in the first 0.5s throws a sheet of rain across the lens plane. Render: i2v, keyframe conditioned on trunk-shoe-1920s and trunk-trianon-antique for lock and corner shape.",
+            "sound": "Hard rain drumming on canvas and pinging off brass, close-miked. A low wind moan underneath. A single held cello note enters at 1.5s.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "2-5s",
+            "visual": "Extreme wide: a weathered granite jetty in Brittany running out into a grey, heaving Atlantic. At its very end sits the closed Monogram trunk, small, square and upright. A wave breaks against the jetty wall beside it and spray falls short. No people anywhere. This establishes the place and the rule: the weather attacks, the trunk stays.",
+            "camera": "Static wide on a long lens, the horizon low and the trunk on the right third with lots of negative sky. Render: i2v, motion is only sea, spray and rain; the trunk stays rigid.",
+            "sound": "Surf boom on the wave hit. A solo piano begins a slow, stubborn four-note motif in a minor key, played deliberately, almost proud.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "5-8s",
+            "visual": "Low angle, ground level on the wet granite. A gale tears across: sea foam and torn kelp skid past the trunk. The cognac leather side handle lifts in the wind and drops back, the only part of it that moves. The trunk does not slide an inch. This is the deadpan beat: the weather is performing, and the trunk ignores it.",
+            "camera": "Low, side-on medium, trunk filling the left half, foam streaking right to left (direction carried into the next cut). Render: i2v.",
+            "sound": "A rising wind howl and the flap of the leather handle settling with a soft creak. The piano motif repeats a step higher, with strings joining.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "8-11s",
+            "visual": "Same framing as the wide, but now it is snow. Heavy flakes drift right to left, the jetty is whitening and a clean layer of snow builds on the trunk lid. Frost blooms on the brass corners. The sea behind is calm and slate-coloured. The weather has changed tactics, and the trunk is still there.",
+            "camera": "Match cut on position from beat 2's wide, slightly closer, with a very slow push-in (the only push-in in the film). Render: i2v.",
+            "sound": "The wind drops away to the muffled hush of falling snow. The piano plays the motif sparse and quiet, a breath held.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "11-12.5s",
+            "visual": "A dense sea fog rolls in off the water and swallows the trunk completely. The frame goes to soft grey-white. The weather's last move is to erase it.",
+            "camera": "Same wide framing held static so the fog does all the movement. Render: i2v.",
+            "sound": "Everything cuts out. Half a second of near-silence, just a faint far-off foghorn.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "12.5-14s",
+            "visual": "THE TURN (about 67%). The fog thins to clear morning light. Macro on the same brass lock as the opening, now dry, with a little meltwater on the canvas and pale sun catching the brass. The lock clasp releases.",
+            "camera": "Locked-off macro, rhyming exactly with the first frame (rain then, calm light now). Render: i2v, with minimal motion of the clasp dropping and light shifting.",
+            "sound": "THE CLICK: one close-miked, perfectly crafted brass lock turn and click, alone in silence.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "14-16.5s",
+            "visual": "THE PUNCHLINE IS THE DEMO. A top-down view into the trunk, lid already open, its fitted interior lined and immaculate. It holds a crisp folded white shirt, a saffron-orange gift box and the cognac leather handles of a Monogram travel bag nested in a compartment. All of it is bone dry. A few snowflakes melt on the outer rim, framing the dry interior. The granite jetty is visible at the frame edges.",
+            "camera": "Overhead, centred, static, with very gentle drift as a last flake falls onto the rim. Render: i2v. The keyframe is built from trunk-shoe-1920s for the fitted-interior construction, so the lid never animates open on camera.",
+            "sound": "The piano resolves the motif to a major chord, warm and unhurried, with strings swelling softly. A distant gull and calm water lapping.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "16.5-19s",
+            "visual": "End card: flat warm brown-black #19110B with a small centred white LOUIS VUITTON wordmark and one line beneath. Built entirely in the finishing layer.",
+            "camera": "Crossfade from the interior shot over 0.5s, then a static hold of at least 2s. Finishing layer only, not generated.",
+            "sound": "The last piano note decays into near-silence. Underneath, a faint echo of the lock click's metallic ring fades out.",
+            "type": "End frame (post, finishing): logo-primary-png wordmark knocked out to solid white, small and centred, with generous clear space. One line beneath in Jost Light, uppercase, +0.1em tracking, #F6F5F3: \"L'ART DU VOYAGE\". No CTA, no URL.",
+            "needs_product_ref": false
+          }
+        ],
+        "sound_plan": "The music is a melodic solo piano motif of four stubborn notes in a minor key. It repeats and climbs as the weather escalates, strings join in the gale, it thins to sparse notes in the snow, cuts dead in the fog and resolves to major on the dry interior. Edits land on motif accents. Key foley is close-miked: rain on canvas and on brass, a wave boom, the leather handle creaking, the hush of snow, a distant foghorn, the brass lock click (the brand device), then gull and lapping water. The deliberate silence is the 0.5s of near-nothing in the fog before the click, and the near-silence under the end card. There is no voiceover. The sound is designed with the storyboard: each weather 'performer' has its own sonic signature, and the click is the trunk's single line of dialogue.",
+        "end_frame": "Flat #19110B card, composited in post. It shows the logo-primary-png wordmark recoloured to solid white (permitted: solid white only), small and centred, with clear space of at least its cap height. Beneath it is one line in Jost Light uppercase, wide-tracked, #F6F5F3: \"L'ART DU VOYAGE\". It is held for at least 2s. Total runtime is about 19s, 16:9, 1080p.",
+        "risks": [
+          "Monogram fidelity: wet or snow-covered canvas may push the model to invent wrong motifs. Mitigation: condition every trunk keyframe on trunk-shoe-1920s (Monogram) and trunk-trianon-antique (slats and brass), and keep the canvas partly rain-glazed or snow-covered so the pattern reads softly. Fallback, per brand rule: plain Monogram-brown canvas with brass and slats, no motif.",
+          "Trunk drifting between shots (proportions, corner count, handle position): this is the main continuity risk across beats 1-4 and 6-7. Mitigation: use the same reference ids and the same descriptive trunk text in every keyframe prompt, and keep framing repeated (match-cut wides). Fallback: reorder so the macro shots carry more time and the wides stay small in frame.",
+          "Weather physics (rain direction, wave spray, snow accumulation) may read as fake. Mitigation: the style is stylised, cinematic weather with consistent right-to-left motion; spray never touches the trunk on camera, and snow is pre-built in the keyframe and only falls lightly in motion. Fallback for beat 3: replace the gale with driving horizontal rain only.",
+          "Lid-opening physics and hinge morphing: avoided by design. The lid is never animated opening. The click (beat 6) cuts straight to the already-open interior (beat 7), and the sound bridges the cut.",
+          "The contemporary bag has no reference asset_ids, so a generated Keepall risks a fake Monogram. Mitigation: show only its cognac leather handles and brass pull nested in the compartment. Fallback: drop the bag and keep the shirt and saffron gift box, so the dry interior still proves the claim.",
+          "Readable text or logos in frame: keyframe and motion prompts must specify no text, no logos and no signage. The lock plate is engraved-looking but not legible. All type and the wordmark are added only in the finishing layer.",
+          "AI-slop proximity: the slow push-in is used once only (beat 4), the grade is cool natural Atlantic grey to pale morning, never orange-teal or golden hour, and there are no particles. Humour is deadpan and visible in the storyboard (weather tries harder each shot, the trunk does nothing), so it doesn't depend on performance.",
+          "Brand-palette check: the sample does not clash. Storm greys and snow whites sit within the brand's white and off-white grounds, and warmth comes only from canvas, cognac and brass, as the kit demands."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c3",
+        "scores": {
+          "idea": 4,
+          "originality": 2,
+          "emotion": 4,
+          "right_brain": 4,
+          "hook": 3,
+          "structure": 3,
+          "format_and_style_fit": 3,
+          "brand_authorship": 4
+        },
+        "evidence": {
+          "idea": "'Weather throws everything at a trunk, the click opens on a dry interior' is a one-sentence demo-as-punchline expressing the canvas trunk's real product truth.",
+          "originality": "Luggage enduring the elements is a well-worn category trope, and the Brittany jetty and storm grey (beats 2-5) don't push it anywhere unexpected.",
+          "emotion": "Defiance is committed through the stubborn minor piano motif climbing with each attack and the deadpan stillness of the trunk at 5-8s.",
+          "right_brain": "There is a strong sense of place, the weather and trunk act as opposing characters, the humour is deadpan, there are no words, and the open dry interior lets viewers conclude for themselves.",
+          "hook": "The rain sheeting off the brass lock at 0-2s is a deliberate sensory-plus-suspense hook, but the lock macro is shared with c1, c4 and c5.",
+          "structure": "The turn at 67% and the dry-interior payoff are well placed, but snow at 8-11s is gentler than the gale before it, so the escalation dips instead of building.",
+          "format_and_style_fit": "There are no people, but breaking waves, gale-blown kelp, snow accumulation and rolling fog stack exactly the complex physics AI handles poorly.",
+          "brand_authorship": "The waterproof flat-top trunk truth drives the whole film, and the click is the trunk's 'single line of dialogue' leading into the reveal."
+        },
+        "hard_fails": [],
+        "soft_penalties": [],
+        "top_fix": "Reorder the attacks so they climb in violence: snow, then rain, then gale, then one wave breaking clean over the trunk (cut on impact and let the boom carry it) before the fog silence. That turns a dipping sequence into true escalation, so the dry interior lands as a punchline.",
+        "weighted_total": 60.0,
+        "pass_threshold": 65,
+        "verdict": "revise"
+      }
+    },
+    {
+      "id": "c5",
+      "title": "A century of journeys painted in gouache, each one framed so the same trunk's brass lock sits dead centre while the world around it changes, until the trunk is opened in an attic and its little padlock clicks shut on a Keepall leaving for a new journey.",
+      "logline": "One brass lock holds still at the centre of every painted frame while carriages, steamers, sleeper trains, coast roads and propeller planes pass around it. The journeys end in a dusty attic, the lid opens, and the click that started the film sends the same lock travelling again.",
+      "territory": {
+        "format": "gouache_illustration: Painted gouache frames with visible brush texture, gentle motion",
+        "tone": "nostalgia",
+        "structure": "montage_on_a_rule",
+        "emotional_arc": null
+      },
+      "hook": "HOOK. Painted gouache macro of a polished brass trunk lock plate set dead centre on brown canvas and wooden slat. Visible brush texture and warm off-white paper grain at the frame edges. A brass key turns a quarter in the lock. Keyframe conditioned on trunk-shoe-1920s and trunk-trianon-antique. No hands: the key is already in the lock. No text, no logo, no monogram detail; the canvas is plain warm brown with painterly ochre flecks.",
+      "rationale": "Brand device: The brass click as metronome. A close-miked click of the trunk lock lands on every cut and keeps the rule audible. It falls silent once, for half a second before the turn, then returns as the padlock snaps onto the Keepall: the same sound across 1890 to today.",
+      "detail": {
+        "concept_id": "c5",
+        "constraints": {
+          "style": "gouache_illustration",
+          "emotion": "nostalgia",
+          "narrative_shape": "montage_on_a_rule"
+        },
+        "idea": "A century of journeys painted in gouache, each one framed so the same trunk's brass lock sits dead centre while the world around it changes, until the trunk is opened in an attic and its little padlock clicks shut on a Keepall leaving for a new journey.",
+        "logline": "One brass lock holds still at the centre of every painted frame while carriages, steamers, sleeper trains, coast roads and propeller planes pass around it. The journeys end in a dusty attic, the lid opens, and the click that started the film sends the same lock travelling again.",
+        "brand_device": "The brass click as metronome. A close-miked click of the trunk lock lands on every cut and keeps the rule audible. It falls silent once, for half a second before the turn, then returns as the padlock snaps onto the Keepall: the same sound across 1890 to today.",
+        "beats": [
+          {
+            "t": "0-1.5s",
+            "visual": "HOOK. Painted gouache macro of a polished brass trunk lock plate set dead centre on brown canvas and wooden slat. Visible brush texture and warm off-white paper grain at the frame edges. A brass key turns a quarter in the lock. Keyframe conditioned on trunk-shoe-1920s and trunk-trianon-antique. No hands: the key is already in the lock. No text, no logo, no monogram detail; the canvas is plain warm brown with painterly ochre flecks.",
+            "camera": "Locked-off macro. Render i2v. Motion: the key rotates slowly, a soft highlight slides across the brass, and paint strokes shimmer slightly as if still wet.",
+            "sound": "Silence, then a close-miked key turn and a soft metallic CLICK on the cut. The first note of an upright piano waltz in 3/4 answers it: slightly worn, warm, melodic.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "1.5-2.8s",
+            "visual": "Paris, 1890s, painted. The trunk is strapped to the roof of a horse-drawn carriage on a wet Haussmann stone street, the brass lock in exactly the same centre position. Grey-blue gouache rain, gas lamps, a distant horse seen in silhouette only. Conditioned on trunk-trianon-antique and store-paris-facade for the stone.",
+            "camera": "Locked frame, lock centred. Render i2v. Motion: the carriage sways gently, rain streaks fall and lamp light flickers; the trunk stays fixed relative to frame.",
+            "sound": "CLICK on the cut. Faint hooves on cobbles and rain. Piano melody continues.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "2.8-4.1s",
+            "visual": "Steamer deck, 1900s, painted. The trunk is lashed beside a coil of rope, the lock centred. A sea of thick turquoise and white gouache strokes and a funnel plume behind. No people.",
+            "camera": "Locked frame, lock centred. Render i2v. Motion: the horizon tilts slowly with the swell, spray flicks across and smoke drifts.",
+            "sound": "CLICK on the cut. Gulls and low waves. The piano phrase rises.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "4.1-5.4s",
+            "visual": "Sleeper train luggage rack, 1920s, painted. The trunk sits on a brass rack above a velvet seat, the lock centred. Through the window, lavender fields at dusk are rendered in loose strokes. Luggage labels are flat colour shapes only, with no lettering.",
+            "camera": "Locked frame, lock centred. Render i2v. Motion: the landscape streams past the window, a gentle rhythmic rock and lamp glow pulsing.",
+            "sound": "CLICK on the cut, which falls on the downbeat of the train clack. Rails clacking under the piano.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "5.4-6.7s",
+            "visual": "Coast road, 1950s, painted. The trunk is strapped to the rack of an open cream touring car, the lock centred, with the Mediterranean and umbrella pines behind in saturated-but-chalky gouache. The driver is not visible.",
+            "camera": "Locked frame, lock centred. Render i2v. Motion: the coastline slides past, pine shadows ripple over the canvas and strap leather flutters.",
+            "sound": "CLICK on the cut. A soft engine purr and wind. The piano reaches its warmest phrase.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "6.7-8.0s",
+            "visual": "Airfield tarmac, 1960s, painted. The trunk sits on a baggage cart, the lock centred, a silver propeller airliner behind under a pale sky. Ground crew are small, distant painted silhouettes.",
+            "camera": "Locked frame, lock centred. Render i2v. Motion: the propeller spins up into a painted blur, heat shimmer rises and the cart nudges forward.",
+            "sound": "CLICK on the cut. A distant propeller drone swells. The piano holds a suspended chord.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "8.0-10.0s",
+            "visual": "Attic, the journeys over. The same trunk rests under a sloped beam, the lock still centred, but the brass is dulled and dust lies on the canvas. A single shaft of window light in soft ochre gouache. The paint is quieter here, with more visible paper texture.",
+            "camera": "Image_kenburns: the one near-static beat. A very slow push towards the lock. This is the held money shot after the quick montage.",
+            "sound": "No click: the rhythm breaks. The piano thins to single sparse notes, with dust-quiet room tone and a far-off clock tick.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "10.0-12.0s",
+            "visual": "The lid lifts open, the first time the rule bends because the lock rises out of centre. Inside, a fitted tray in cream fabric with compartments, conditioned on trunk-shoe-1920s and trunk-desk for the fitted interior. In the centre compartment lies a small brass padlock with its key. Light falls into the trunk.",
+            "camera": "Low frontal angle. Render i2v. Motion: the lid opens slowly on its hinges, dust lifts into the light shaft and the camera eases down into the tray until the padlock is centred.",
+            "sound": "Wood and canvas creak as the lid opens. The piano rests. A 0.5s total silence lands as the padlock arrives at centre.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "12.0-13.5s",
+            "visual": "TURN, a match cut. The same small brass padlock, the same size and centre position, now hangs from the cognac leather handle of a brown canvas Keepall. A bright, modern painted station platform: clean lines, morning light, still gouache. The canvas is plain warm brown with suggested ochre flecks, not a drawn monogram.",
+            "camera": "Locked frame, padlock centred. Render i2v. Motion: the padlock snaps shut, swings once and settles, while morning light ripples across the leather.",
+            "sound": "The CLICK returns, crisper and closer: the motif from the opening, now completed. The piano re-enters on the home chord, played fuller with a cello line added beneath.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "13.5-16.5s",
+            "visual": "PAYOFF. The camera finally lets go of the centre. The Keepall is carried away down the sunlit platform on the shoulder of a figure seen from behind at mid-distance, with no face and no hands in detail. A modern train waits ahead and the long platform recedes. The padlock catches one bright highlight as the figure walks.",
+            "camera": "Slow pull-back and tilt up from the bag, a long held shot. Render i2v. Motion: steady footsteps away from camera, painted light flaring softly on the brass and the train doors opening.",
+            "sound": "Footsteps on stone, light platform ambience and a train chime as a soft tone with no voice. The waltz melody resolves.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "16.5-19.0s",
+            "visual": "End card built in the finishing layer, not generated: a flat #19110B field with the small centred LOUIS VUITTON wordmark in solid white, produced by knocking out logo-primary-png to white and cropping to the wordmark. One line beneath in Jost Light, wide-tracked, #F6F5F3. A long 0.8s crossfade from the platform frame.",
+            "camera": "Static. Code and composite only, no generation.",
+            "sound": "The last piano note decays into near-silence. One faint final brass click as the wordmark settles, then air.",
+            "type": "Finishing: wordmark from asset logo-primary-png (solid white); line \"L'Art du Voyage\" in Jost 300, uppercase-free sentence form, +0.06em tracking; hold 2.5s.",
+            "needs_product_ref": false
+          }
+        ],
+        "sound_plan": "A melodic upright-piano waltz in 3/4, slightly worn and intimate, like a family piano. The melody rises across the montage, thins to single notes in the attic, rests in silence, then returns fuller with a cello at the turn and resolves under the payoff. The brass lock click is the metronome: one close-miked click lands on every montage cut (6 cuts) and is withheld in the attic. A 0.5s total silence falls before the padlock is centred, and the click returns as the Keepall padlock snaps shut, so the opening sound completes at the payoff. Era ambiences sit low under each shot to give a sense of place without clutter: hooves and rain, gulls and waves, rail clack, engine and wind, propeller drone, attic clock, modern platform. There is no voiceover. The end card sits on near-silence with one final click.",
+        "end_frame": "Flat #19110B card, small centred solid-white LOUIS VUITTON wordmark (logo-primary-png knocked out to white), one line beneath in light wide-tracked Jost: \"L'Art du Voyage\". Held 2.5s after a slow crossfade from the painted platform. No CTA, no URL.",
+        "risks": [
+          "Lock continuity across independently generated shots: the rule only works if the brass lock sits in the same size and position every time. Fallback: generate every montage keyframe from the same base composition (lock centred, same scale), conditioned on the same trunk refs. In post, align and scale each clip so the lock registers on the cut, then use 2-3 frame dissolves to hide any drift.",
+          "Monogram infidelity: gouache models may paint fake LV motifs. Fallback: prompt for plain warm brown canvas with loose ochre flecks and no letters or patterns. Reject any keyframe with drawn initials or wrong motifs, per the brand's 'use plain canvas brown if unsure' rule.",
+          "Keepall has no reference asset: product invention risk. Fallback: generate and approve one painted Keepall reference still first (silhouette, cognac handles, brass padlock, plain brown canvas), then condition the final two shots on it. Keep it painterly and mid-distance so detail errors read as brushwork.",
+          "Key turn and lid opening physics could morph. Fallback: keep motions minimal (a quarter turn, a slow single-axis hinge). If the lid render fails, cut from the attic hold straight to a top-down shot of the open tray with only dust motion.",
+          "Faces and hands: all figures are distant silhouettes or seen from behind. The carrier at the payoff is mid-distance with the bag on the shoulder, so no hand grip is needed.",
+          "Readable text: luggage labels, station signs and train livery are prompted as flat colour shapes with no lettering. Any garbled text is painted out in post or the keyframe is regenerated.",
+          "Pacing vs brand 'no fast montage': montage cuts are about 1.3s each, softened by short dissolves and locked frames on a centred lock, then broken by a 2s attic hold and a 3s payoff. Quick, hold, quick, which keeps it calm rather than frenetic.",
+          "Gouache could read as 'cartoon' (a brand don't). Fallback: prompt for fine-art gouache travel-poster painting with paper grain, restrained palette and naturalistic proportions, never flat vector or 3D.",
+          "Assumption: gouache style chosen against the brand's photographic norm is accepted as an authored, heritage-poster register echoing ad-1898. No clash with the brand assets, so the set was not rejected."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c5",
+        "scores": {
+          "idea": 3,
+          "originality": 3,
+          "emotion": 3,
+          "right_brain": 3,
+          "hook": 3,
+          "structure": 4,
+          "format_and_style_fit": 3,
+          "brand_authorship": 4
+        },
+        "evidence": {
+          "idea": "'The same brass lock centred through a century of journeys' is retellable, but the attic-to-Keepall padlock handoff adds a second idea that blurs the single sentence.",
+          "originality": "A heritage travel-through-the-eras montage is a common luxury trope, though the lock-registered gouache poster register (echoing ad-1898) gives it some authorship.",
+          "emotion": "The worn 3/4 waltz and dusty attic hold set nostalgia, but the five 1.3s era shots are parallel postcards that don't deepen the feeling.",
+          "right_brain": "There is a strong sense of place in every era and the story is told without words, but the trunk is passive cargo with no agency until the payoff.",
+          "hook": "The painted key turn and click at 0-1.5s is deliberate, but it is near-identical to c1's opening and not uniquely ownable.",
+          "structure": "Quick montage, then a 2s attic hold, then the padlock match cut at 12s (63%) and a 3s held payoff follow rule 18's quick-hold-quick rhythm.",
+          "format_and_style_fit": "Gouache suits the poster heritage and softens detail errors, but registering the lock across six independent clips and inventing a Keepall without reference are real risks.",
+          "brand_authorship": "The click-as-metronome on every cut and the same lock carried from 1890 to today make the product the spine of the film."
+        },
+        "hard_fails": [],
+        "soft_penalties": [],
+        "top_fix": "Make the montage accumulate: each era adds visible painted wear to the trunk (label shapes, scuffs, dulling brass) while the frame stays locked on the lock, so the six cuts build toward the dusty attic instead of reading as interchangeable postcards.",
+        "weighted_total": 53.8,
+        "pass_threshold": 65,
+        "verdict": "revise"
+      }
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "storyboard": {
+    "concept": {
+      "id": "c1",
+      "title": "A Louis Vuitton trunk opens like a theatre, and inside a hand-built puppet world shows a tiny trunk travelling from 1854 Paris to today's Singapore. Then the camera pulls back and the whole world fits inside the lid.",
+      "logline": "Every journey it has ever made, it still carries: a trunk opens on a practical puppet stage where its own miniature crosses oceans, rails and skies, arrives somewhere very new, and the lid closes on all of it with one brass click.",
+      "territory": {
+        "format": "puppetry: Rod or felt puppets on a practical set, visible craft",
+        "tone": "awe",
+        "structure": "sustained_visual_metaphor",
+        "emotional_arc": null
+      },
+      "hook": "Extreme macro of the polished brass lock plate and riveted lozine edge of a real heritage trunk (generated from trunk-trianon-antique). A brass key already sits in the lock and turns a quarter-turn within the first second. Warm brown-black surround, a single highlight travels across the brass. No hands in frame: the key turns on its own, as in a puppet theatre.",
+      "rationale": "Brand device: The brass trunk lock as overture and curtain: a close-miked key-turn and soft metallic click opens the film (the curtain rises) and the same click closes it (the curtain falls), framing the journey like a theatre bell.",
+      "detail": {
+        "concept_id": "c1",
+        "constraints": {
+          "style": "puppetry",
+          "emotion": "awe",
+          "narrative_shape": "sustained_visual_metaphor"
+        },
+        "idea": "A Louis Vuitton trunk opens like a theatre, and inside a hand-built puppet world shows a tiny trunk travelling from 1854 Paris to today's Singapore. Then the camera pulls back and the whole world fits inside the lid.",
+        "logline": "Every journey it has ever made, it still carries: a trunk opens on a practical puppet stage where its own miniature crosses oceans, rails and skies, arrives somewhere very new, and the lid closes on all of it with one brass click.",
+        "brand_device": "The brass trunk lock as overture and curtain: a close-miked key-turn and soft metallic click opens the film (the curtain rises) and the same click closes it (the curtain falls), framing the journey like a theatre bell.",
+        "beats": [
+          {
+            "t": "0-2s",
+            "visual": "Extreme macro of the polished brass lock plate and riveted lozine edge of a real heritage trunk (generated from trunk-trianon-antique). A brass key already sits in the lock and turns a quarter-turn within the first second. Warm brown-black surround, a single highlight travels across the brass. No hands in frame: the key turns on its own, as in a puppet theatre.",
+            "camera": "Locked-off macro at lock height, very shallow depth of field. A gentle 5% drift settles as the key completes its turn. Render i2v.",
+            "sound": "Close-miked key turn: two notched metallic ticks, then a soft deep click. A half-beat of near-silence holds after it, room tone only.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "2-5s",
+            "visual": "Wider: the trunk lid rises slowly like a stage curtain, and warm tungsten 'footlight' glow spills from inside. Revealed within is a practical puppet set built into the trunk: a miniature 1854 Paris quay of cut card and painted stone flats, layered like theatre wings. On a brass rod stands the protagonist, a palm-sized puppet trunk in plain brown canvas with tiny brass corners, the house's flat stackable silhouette in miniature. The rod is visible and the craft is honest.",
+            "camera": "High three-quarter angle, then a slow descending push over the lip of the trunk into the set, so the miniature begins to fill the frame. Render i2v. Lid exterior conditioned on trunk-trianon-antique; interior layout informed by trunk-shoe-1920s fitted compartments.",
+            "sound": "Lid opens with a gentle creak of wood and canvas. The first notes of solo piano enter, sparse and in a major key, with lots of air. A faint card-and-paper rustle of the set settling.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "5-9s",
+            "visual": "The puppet trunk travels left to right across rolling painted-wave flats cranked on wooden rollers, carried on a cut-card steamship with a felt funnel. Cotton-wool smoke is wired in place. The scenery moves while the trunk holds the centre: clearly a stage mechanism, not water physics.",
+            "camera": "Side-on, proscenium framing, slow lateral track matching the ship's left-to-right movement. That motion direction carries into the next cut. Render i2v.",
+            "sound": "Theatrical foley rather than realistic: wooden crank ratchet, dried peas rolled in a drum for the sea hush, a soft low wooden ship's horn on a piano accent. A cello joins the piano.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "9-12s",
+            "visual": "Match cut on the same left-to-right motion: the trunk now rides a cut-tin railway carriage across a paper viaduct over a painted valley. The flats behind rise and grow taller and the world seems to expand. A paper-cut aeroplane on a visible wire sweeps overhead and the trunk is lifted up with it into a painted dusk sky. Scale and wonder escalate.",
+            "camera": "Starts side-on, then cranes up with the trunk as it lifts. The proscenium edges fall out of frame so the miniature feels limitless. Render i2v.",
+            "sound": "Rhythmic clack of a wooden toy-rail and the creak of the wire pulley. Strings swell under the piano melody, building but never loud.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "12-15s",
+            "visual": "The turn (about 65%). A painted cloud flat slides aside to reveal a luminous paper-lantern pavilion floating on painted blue-hour water, the Island Maison of Singapore rendered as a lit glass-paper polyhedron (conditioned on store-singapore-marina-bay). The puppet trunk settles on the pavilion's tiny jetty. Then, in one continuous move, the camera pulls all the way back: the entire glowing world, Paris quay to Singapore, sits inside the open trunk, resting alone on a pale Paris stone floor in soft morning window light. One object, generous off-white space.",
+            "camera": "Brief hold on the pavilion, then a slow, steady pull-back and up to a wide frontal composition with the trunk small, centred and low in frame. This is the money shot, held. Render i2v; first frame conditioned on store-singapore-marina-bay, end composition on trunk-shoe-1920s / trunk-trianon-antique.",
+            "sound": "Music drops out for half a second as the cloud flat slides: silence, a single paper whisper. Then the melody returns, resolved, with one sustained string chord as the pull-back reveals the whole trunk. Distant soft footsteps on Paris stone, off-screen.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "15-16.5s",
+            "visual": "The lid lowers slowly over the lit world. The last warm glow narrows to a sliver along the seam and disappears. The trunk sits closed in morning light, brass corners catching a highlight: the same object, carrying all of it.",
+            "camera": "Locked wide frontal. A very slight push-in as the lid meets the frame. Render i2v.",
+            "sound": "Soft creak of the lid closing, then the brass click from the opening, repeated exactly: the motif returns as the curtain falls. Piano holds a final note.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "16.5-19s",
+            "visual": "Hard cut to the end card, built entirely in post: flat #19110B ground, small centred white LOUIS VUITTON lockup, with one line beneath.",
+            "camera": "Static. Built in the finishing layer, not generated.",
+            "sound": "The piano note decays into near-silence. No voiceover.",
+            "type": "End card: logo-primary-png knocked out to solid white, small, centred, ample clear space; beneath it 'L'Art du Voyage' in Jost Light, uppercase, wide tracking (+0.08em), white on #19110B; simple 12-frame fade-in, no easing bounce; hold 2.5s",
+            "needs_product_ref": false
+          }
+        ],
+        "sound_plan": "Melodic and sparse: a solo piano theme in a slow major key enters with the lid and is joined by cello, then strings, building gently to the pavilion reveal. Foley is designed with the storyboard and is deliberately theatrical, so the puppetry feels physical. The bookend motif is the close-miked brass key turn and click: it opens the film and repeats identically when the lid closes. Silence is used twice: a held breath after the opening click, and a half-second drop as the cloud flat slides to reveal the turn. Music cuts land on the match cut (9s) and the pull-back (13s). Near-silence under the end card.",
+        "end_frame": "Flat #19110B card, small centred white Louis Vuitton lockup (logo-primary-png knocked out to white, never brown or gold), one line 'L'Art du Voyage' in light wide-tracked Jost beneath, held 2.5s in near-silence after the closing brass click.",
+        "risks": [
+          "Puppetry is medium AI risk: rods and wires may flicker, bend or detach between frames. Fallback: keep rods short, rigid and brass-coloured in every keyframe prompt, keep puppet motion slow and mostly carried by moving scenery rather than the puppet, and regenerate any clip where the rod morphs.",
+          "Monogram infidelity: the model may invent wrong motifs on the miniature or real trunk. Fallback: the miniature puppet trunk uses plain brown canvas with brass corners and no motifs (brand guide allows plain canvas when unsure); the full-size trunk is always conditioned on trunk-trianon-antique / trunk-shoe-1920s, and the motif area is kept soft-focus or angled if detail drifts.",
+          "Assumption: there are no reference assets for contemporary bags (Keepall, Speedy, Neverfull), so the bridge from 1854 to today is carried by the journey's destination (the Singapore Island Maison, from a real asset) rather than by an invented modern bag. That keeps product fidelity at the cost of the brief's 'resolve on a contemporary bag' suggestion.",
+          "The continuous pull-back from miniature to full trunk (12-15s) is the hardest shot: a single generated clip may lose scale logic. Fallback: split it into a pavilion clip and a wide trunk-in-room clip joined by a match cut on the lit glow at frame centre. If the wide still drifts, render it as the film's one image_kenburns beat with a slow pull-out.",
+          "Physics: waves, smoke and flight are explicitly stage mechanisms (cranked flats, cotton wool, wire), so stylised motion is intended. The prompts must say 'practical theatre set, painted flats, visible mechanism' to stop the model drifting into photoreal water.",
+          "Opening key turning without a hand may read as uncanny or the key may morph. Fallback: start the clip on the key mid-turn and cut on the click, or replace it with the lock hasp springing open, which still gives the same sound device.",
+          "Generated frames must contain no readable text: the miniature Paris quay flats are plain painted stone and the card set has no signage. All type lives in the end card in post.",
+          "Continuity: footlight-warm interior versus cool morning room light must stay consistent across shots 2, 6 and 7. Fallback: lock the grade in post, with warm interior glow and neutral daylight exterior, and avoid orange-teal."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c1",
+        "scores": {
+          "idea": 4,
+          "originality": 4,
+          "emotion": 4,
+          "right_brain": 4,
+          "hook": 3,
+          "structure": 3,
+          "format_and_style_fit": 3,
+          "brand_authorship": 4
+        },
+        "evidence": {
+          "idea": "'A trunk that carries every journey it has made' is retellable in one sentence and expressed as a single image: the world fitting inside the lid at 12-15s.",
+          "originality": "A practical puppet stage with cranked wave flats and wired paper plane (5-12s) avoids the luxury-luggage cliche and echoes the in-camera craft rewarded at Cannes 2026 (rule 31).",
+          "emotion": "Awe builds steadily: the flats rise and the proscenium falls away at 9-12s, then the music drops and resolves into a sustained string chord on the pull-back.",
+          "right_brain": "There are clear places (1854 quay, viaduct, Singapore pavilion), a miniature trunk with agency on an unfolding journey, a melodic piano theme, and no words until the end card.",
+          "hook": "The self-turning key and click at 0-2s give suspense and change in the first second, but a brass-lock macro opens c3, c4 and c5 too, so it is not uniquely ownable.",
+          "structure": "Escalation and the 65% pull-back are well placed, but beat 2 already shows that the world is built inside the trunk, so the turn re-reveals what the viewer knows rather than flipping it.",
+          "format_and_style_fit": "Puppetry sidesteps faces and physics through visible stage mechanisms, but rods and wires flickering and the continuous miniature-to-room pull-back at 12-15s are acknowledged high-risk shots.",
+          "brand_authorship": "The trunk is literally the theatre and the narrator, the brass click bookends it as curtain, and the 'L'Art du Voyage' truth is shown rather than stated."
+        },
+        "hard_fails": [],
+        "soft_penalties": [],
+        "top_fix": "Cut the lid-rising wide in beat 2. Go from the opening click straight into the miniature Paris quay, so the audience doesn't know the world is inside a trunk until the 13s pull-back, which makes the turn a genuine reveal.",
+        "weighted_total": 67.5,
+        "pass_threshold": 65,
+        "verdict": "pass"
+      }
+    },
+    "aspect_ratio": "16:9",
+    "music_brief": "Sparse, melodic chamber score at about 66 BPM in a slow major key (D major), with lots of air. 0-2s: no music, only close-miked brass foley, then a half-beat of room tone after the click. 2s: solo piano theme enters on the cut into the puppet world. 4.5s: a low cello line joins under the piano as the steamship leaves the quay. 6s: on the match cut to the railway, soft strings enter and swell gently through the aeroplane lift, building but never loud. ~10.3s: all music drops out for half a second as the cloud flat slides (silence plus a single paper whisper). ~10.8s: the piano returns, resolving the theme on the pavilion. 12s: a sustained string chord blooms exactly on the cut to the wide pull-back (the turn, ~65%). ~15.3s: music thins to one held piano note under the closing brass click, which repeats the opening click identically. 16-18.5s: the note decays into near-silence under the end card. No voiceover, no beat bed, no whooshes.",
+    "shots": [
+      {
+        "id": "c1-s1",
+        "duration_s": 2.0,
+        "purpose": "hook",
+        "render": "i2v",
+        "keyframe_prompt": "Extreme macro photograph of the polished brass lock plate of an antique Louis Vuitton Trianon canvas trunk with wooden slats and riveted dark lozine trim, matching the reference trunk exactly. A slender brass key already sits in the keyhole, angled a few degrees mid-turn. No hands, no people. Warm brown-black surround falling off into shadow (#19110B), aged brass tones (#B8915A), worn canvas texture at the frame edge. A single soft key light grazes from upper left, so one narrow specular highlight sits on the brass edge. Shot at lock height on a 100mm macro lens with very shallow depth of field; only the keyhole and key are crisp and the rivets dissolve into bokeh. Composition: lock plate slightly right of centre, generous dark negative space on the left. Tactile, quiet, heritage still-life craft photography with a subtle film grain. No readable text, no engraving legible, no logos.",
+        "motion_prompt": "The brass key slowly completes a quarter-turn clockwise on its own and stops firmly; the lock plate stays perfectly rigid and does not deform. The single highlight glides slowly across the brass as the key turns. Camera is locked off with a barely perceptible drift that settles to stillness as the turn completes. No hands appear and nothing else moves.",
+        "framing": "Extreme macro, lock plate right of centre, dark negative space left",
+        "camera": "Locked-off macro at lock height, 100mm, shallow depth of field, tiny settling drift",
+        "lighting": "Single grazing key light from upper left, deep brown-black falloff, one travelling highlight on brass",
+        "palette": [
+          "#19110B",
+          "#B8915A",
+          "#5A3E2B",
+          "#6F6A64"
+        ],
+        "reference_asset_ids": [
+          "trunk-trianon-antique"
+        ],
+        "overlay_text": null,
+        "finishing": null,
+        "audio": "Close-miked key turn: two small notched metallic ticks, then one soft, deep brass click landing at ~1.4s. Then a half-beat of near-silence with only room tone. No music yet.",
+        "transition_out": "hard cut on the click's decay, straight into the puppet world with no lid opening shown",
+        "continuity_anchors": [
+          "polished brass lock plate",
+          "antique Louis Vuitton Trianon canvas trunk with wooden slats and riveted dark lozine trim"
+        ]
+      },
+      {
+        "id": "c1-s2",
+        "duration_s": 4.0,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Practical puppet theatre photograph: a hand-built miniature 1850s Paris riverside quay made as a practical theatre set of painted card flats and visible mechanism. Layered cut-card flats of pale Paris stone buildings with Haussmann-like rooflines stand at staggered depths like theatre wings, with no signage and no lettering. In the foreground, rows of painted wave flats sit on visible wooden rollers. Moored at the quay is a cut-card steamship with a felt funnel and a wired puff of cotton-wool smoke. On its deck stands a palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod, in a flat stackable heritage trunk silhouette with no pattern and no monogram. Lighting is warm tungsten footlight glow from below and front, with soft shadows of the cut card visible on the painted sky flat behind. Palette: warm browns (#5A3E2B), brass (#B8915A), off-white card (#F6F5F3), deep brown-black shadows (#19110B), and a hint of muted grey-blue in the painted water. Side-on proscenium view on a 50mm lens at stage height, medium depth of field showing paper fibre and brushstroke texture. The ship sits left of centre with open space on the right for travel. Honest handmade craft, magical and quiet. No people, no hands, no readable text.",
+        "motion_prompt": "The painted wave flats roll slowly on their wooden rollers in a gentle stage-crank rhythm. The cut-card steamship glides left to right away from the quay, carried by the stage mechanism, while the puppet trunk on its rigid brass rod stays steady on deck. The cotton-wool smoke sways very slightly on its wire. The camera tracks slowly left to right, matching the ship, keeping it near frame centre as the quay flats slide out of frame on the left. All motion is slow, mechanical and theatrical, with no realistic water.",
+        "framing": "Side-on proscenium wide of the miniature, ship near centre, quay exiting left",
+        "camera": "Slow lateral track left to right at stage height, 50mm",
+        "lighting": "Warm tungsten footlight glow, card shadows cast on the painted sky flat",
+        "palette": [
+          "#5A3E2B",
+          "#B8915A",
+          "#F6F5F3",
+          "#19110B",
+          "#6F6A64"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": null,
+        "finishing": null,
+        "audio": "Solo piano theme enters on the cut, sparse and in a major key. Theatrical foley: the ratchet of a wooden crank, dried peas rolled in a drum for the sea hush, faint card rustle. On a piano accent at ~4s, a soft low wooden ship's horn. A cello joins at ~4.5s.",
+        "transition_out": "match cut on the left-to-right motion",
+        "continuity_anchors": [
+          "palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod",
+          "practical theatre set of painted card flats and visible mechanism",
+          "warm tungsten footlight glow"
+        ]
+      },
+      {
+        "id": "c1-s3",
+        "duration_s": 3.5,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Practical puppet theatre photograph: a miniature landscape built as a practical theatre set of painted card flats and visible mechanism. A small cut-tin railway carriage in muted brown and brass crosses a paper viaduct of off-white arches over a painted valley of layered card hills. On the carriage's open flatbed rides a palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod, with no pattern and no monogram. Above, a small paper-cut biplane hangs on a single visible thin wire against a painted dusk sky flat in soft apricot and dusty rose fading to deep brown. Lighting is warm tungsten footlight glow from below, with gentle shadows of the arches on the hills. Palette: browns (#5A3E2B), brass (#B8915A), off-white paper (#F6F5F3, #E1DFDB), a touch of saffron warmth (#D9622B) in the sky, and shadow (#19110B). Side-on view on a 50mm lens at stage height, medium depth of field with visible paper fibre and brushstrokes. The carriage sits left of centre, moving right. Handmade, magical, quiet. No people, no hands, no readable text.",
+        "motion_prompt": "The tin carriage rolls slowly left to right across the paper viaduct while the painted hill flats behind rise upward on their mechanism, making the world feel taller. The paper biplane swoops gently down on its visible wire; the puppet trunk on its rigid brass rod is lifted smoothly up from the carriage and rises with the plane into the dusk sky. The camera starts side-on, tracking left to right, then cranes slowly upward with the rising trunk so the viaduct falls away below. Slow, graceful stage-mechanism motion.",
+        "framing": "Side-on wide, then craning up into painted sky, trunk near centre",
+        "camera": "Lateral track left to right, then a slow crane up following the trunk",
+        "lighting": "Warm tungsten footlight glow against a painted dusk sky",
+        "palette": [
+          "#5A3E2B",
+          "#B8915A",
+          "#F6F5F3",
+          "#E1DFDB",
+          "#D9622B",
+          "#19110B"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": null,
+        "finishing": null,
+        "audio": "Rhythmic clack of a wooden toy rail, then the soft creak of a wire pulley as the trunk lifts. Strings swell under the piano melody, building gently and never loud.",
+        "transition_out": "cut",
+        "continuity_anchors": [
+          "palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod",
+          "practical theatre set of painted card flats and visible mechanism",
+          "warm tungsten footlight glow"
+        ]
+      },
+      {
+        "id": "c1-s4",
+        "duration_s": 2.5,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Practical puppet theatre photograph: a miniature blue-hour harbour built as a practical theatre set of painted card flats and visible mechanism. At centre floats a luminous paper-lantern polyhedral pavilion, a faceted glass-like structure made of translucent glowing paper panels on thin dark frames, matching the silhouette of the reference Island Maison, resting on painted deep-blue water flats with dusty pink painted clouds behind. A thick painted cloud flat partly covers the right third of the frame. On the pavilion's tiny card jetty stands a palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod, with no pattern and no monogram. Lighting: warm glow from inside the paper pavilion plus warm tungsten footlight glow from below, against cool painted blue. Palette: deep blue-hour painted water, warm paper glow (#F6F5F3), brass (#B8915A), brown (#5A3E2B), shadow (#19110B). Frontal proscenium view on a 50mm lens with medium depth of field, the pavilion glow placed exactly at frame centre. Handmade, hushed and magical. No people, no hands, no readable text.",
+        "motion_prompt": "The painted cloud flat slides slowly off to the right on its track, fully revealing the glowing paper pavilion. The pavilion's inner glow brightens softly as if lit from within. The puppet trunk on its rigid brass rod settles gently down onto the jetty and comes to rest. The camera holds nearly still with a very slight push toward the glow at frame centre. Calm, deliberate, theatrical.",
+        "framing": "Frontal proscenium, pavilion glow dead centre",
+        "camera": "Near-static with a very slight push toward centre, 50mm",
+        "lighting": "Inner paper-lantern glow plus warm footlights against a cool painted blue hour",
+        "palette": [
+          "#19110B",
+          "#F6F5F3",
+          "#B8915A",
+          "#5A3E2B",
+          "#E1DFDB"
+        ],
+        "reference_asset_ids": [
+          "store-singapore-marina-bay"
+        ],
+        "overlay_text": null,
+        "finishing": null,
+        "audio": "All music drops out for half a second as the cloud flat slides: silence and a single paper whisper. Then the piano returns and resolves the theme as the trunk settles on the jetty.",
+        "transition_out": "match cut on the lit glow at frame centre",
+        "continuity_anchors": [
+          "palm-sized puppet trunk in plain brown canvas with tiny polished brass corners, held on a short rigid brass rod",
+          "practical theatre set of painted card flats and visible mechanism",
+          "warm tungsten footlight glow",
+          "luminous paper-lantern polyhedral pavilion"
+        ]
+      },
+      {
+        "id": "c1-s5",
+        "duration_s": 4.0,
+        "purpose": "payoff",
+        "render": "i2v",
+        "keyframe_prompt": "Wide frontal still-life photograph: a single antique Louis Vuitton Trianon canvas trunk with wooden slats and riveted dark lozine trim, matching the reference trunk exactly, rests alone on a pale Paris stone floor in soft morning window light. Its polished brass lock plate and brass corners catch a soft highlight. The lid stands fully open, and inside the trunk glows a tiny hand-built puppet world, a practical theatre set of painted card flats and visible mechanism: layered paper Paris rooftops at one end, painted waves and a viaduct in the middle, and at the centre a small luminous paper-lantern polyhedral pavilion emitting a warm tungsten footlight glow that spills softly over the trunk's rim. The trunk is small, centred and low in frame, with generous warm off-white negative space of stone floor and a plain pale wall above. Palette: off-white (#F6F5F3, #E1DFDB), warm grey (#6F6A64), brass (#B8915A), brown (#5A3E2B), deep shadow inside the lid (#19110B). Cool neutral daylight from a tall window at left, contrasted with warm interior glow, no orange-teal grade. 35mm lens at waist height, deep depth of field, quiet editorial luxury still life. No people, no readable text, no logos rendered.",
+        "motion_prompt": "The camera continues a slow, steady pull-back and slight rise for the first half, letting the open trunk shrink a little within the stone room while the inner glow stays at frame centre. The camera then settles still, and the trunk lid lowers slowly and smoothly on its hinges, closing over the glowing miniature world. The warm light narrows to a thin sliver along the seam and disappears just as the lid meets the body. The trunk stays rigid and keeps its shape; the brass corners catch the window light at the end. Nothing else moves.",
+        "framing": "Wide frontal, trunk small, centred and low, abundant off-white space",
+        "camera": "Slow pull-back and rise, settling locked-off before the lid closes, 35mm",
+        "lighting": "Soft neutral morning window light from left, warm inner glow that fades out as the lid closes",
+        "palette": [
+          "#F6F5F3",
+          "#E1DFDB",
+          "#6F6A64",
+          "#B8915A",
+          "#5A3E2B",
+          "#19110B"
+        ],
+        "reference_asset_ids": [
+          "trunk-trianon-antique"
+        ],
+        "overlay_text": null,
+        "finishing": "Lock the grade across s2-s5: warm tungsten interior glow, neutral daylight exterior, no orange-teal. If the pull-back loses scale logic, keep the match cut on the centred glow from s4 and trim to the steady section.",
+        "audio": "On the cut, one sustained string chord blooms under the resolved piano melody: the turn. Distant soft footsteps on Paris stone, off-screen. At ~3s, the soft creak of the wood-and-canvas lid lowering, then the brass click, an exact repeat of the s1 click, landing as the lid seals. The piano holds a final note.",
+        "transition_out": "hard cut",
+        "continuity_anchors": [
+          "antique Louis Vuitton Trianon canvas trunk with wooden slats and riveted dark lozine trim",
+          "polished brass lock plate",
+          "pale Paris stone floor in soft morning window light",
+          "practical theatre set of painted card flats and visible mechanism",
+          "warm tungsten footlight glow",
+          "luminous paper-lantern polyhedral pavilion"
+        ]
+      },
+      {
+        "id": "c1-s6",
+        "duration_s": 2.5,
+        "purpose": "endcard",
+        "render": "image_kenburns",
+        "keyframe_prompt": "A completely flat, even, matte warm brown-black field of solid colour #19110B filling the full 16:9 frame, with no texture, no gradient, no vignette, no objects, no text and no logos. Clean, calm, luxurious emptiness.",
+        "motion_prompt": "Fully static. No camera movement and no change.",
+        "framing": "Full-frame flat colour ground",
+        "camera": "Static",
+        "lighting": "None, flat colour",
+        "palette": [
+          "#19110B",
+          "#FFFFFF"
+        ],
+        "reference_asset_ids": [
+          "logo-primary-png"
+        ],
+        "overlay_text": "L'Art du Voyage",
+        "finishing": "Build the end card in post on the #19110B ground. Use logo-primary-png knocked out to solid white (never brown or gold), small and centred, with clear space at least the height of the wordmark 'L' on all sides. Beneath it, 'L'Art du Voyage' in Jost Light, uppercase, tracking +0.08em, white, small. Simple 12-frame linear fade-in with no bounce, then hold for the rest of the 2.5s.",
+        "audio": "The final piano note decays into near-silence with faint room tone. No voiceover.",
+        "transition_out": "end",
+        "continuity_anchors": []
+      }
+    ],
+    "scores": {
+      "concept": 67.5,
+      "keyframes": 40.0
+    },
+    "critique_notes": [
+      "concept verdict: pass",
+      "top fix: Cut the lid-rising wide in beat 2. Go from the opening click straight into the miniature Paris quay, so the audience doesn't know the world is inside a trunk until the 13s pull-back, which makes the turn a genuine reveal.",
+      "keyframes verdict: reject",
+      "keyframes top fix: Lock continuity before rendering. Regenerate s5 using the trunk-trianon-antique reference plus the actual s2 quay flats and the s4 glass pavilion keyframe as image references, so the same trunk and lock plate seen in s1 holds the same Paris quay, wave flats, viaduct and pavilion at its centre. Frame the trunk small and low in a wide stone room. Then regenerate the puppet trunk in s3 and s4 using the s2 puppet trunk as the image reference, with its short brass rod attached."
+    ]
+  },
+  "clips": [
+    {
+      "shot_id": "c1-s1",
+      "uri": "outputs/hidden-01-louis-vuitton/20261128-154304/clips/c1-s1.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-01-louis-vuitton/20261128-154304/keyframes/c1-s1.jpg",
+      "duration_s": 2.0
+    },
+    {
+      "shot_id": "c1-s2",
+      "uri": "outputs/hidden-01-louis-vuitton/20261128-154304/clips/c1-s2.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-01-louis-vuitton/20261128-154304/keyframes/c1-s2.jpg",
+      "duration_s": 4.0
+    },
+    {
+      "shot_id": "c1-s3",
+      "uri": "outputs/hidden-01-louis-vuitton/20261128-154304/clips/c1-s3.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-01-louis-vuitton/20261128-154304/keyframes/c1-s3.jpg",
+      "duration_s": 3.5
+    },
+    {
+      "shot_id": "c1-s4",
+      "uri": "outputs/hidden-01-louis-vuitton/20261128-154304/clips/c1-s4.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-01-louis-vuitton/20261128-154304/keyframes/c1-s4.jpg",
+      "duration_s": 2.5
+    },
+    {
+      "shot_id": "c1-s5",
+      "uri": "outputs/hidden-01-louis-vuitton/20261128-154304/clips/c1-s5.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-01-louis-vuitton/20261128-154304/keyframes/c1-s5.jpg",
+      "duration_s": 4.0
+    },
+    {
+      "shot_id": "c1-s6",
+      "uri": "outputs/hidden-01-louis-vuitton/20261128-154304/clips/c1-s6.mp4",
+      "model": "ffmpeg zoompan",
+      "keyframe_uri": "outputs/hidden-01-louis-vuitton/20261128-154304/keyframes/c1-s6.jpg",
+      "duration_s": 2.5
+    }
+  ]
+}

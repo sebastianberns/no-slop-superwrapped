@@ -1,0 +1,382 @@
+{
+  "storyboard": {
+    "concept": {
+      "id": "c3",
+      "title": "A red record starts playing in Drake's frozen house, and the snow, wind and fog dance to it room by room; then the needle lifts and the house freezes back exactly as it was.",
+      "logline": "Nobody's home, but the house is having the best night of the winter: the weather throws the party, then quietly puts everything back.",
+      "territory": {
+        "format": "weather_elements: Wind, rain, fog and snow as the main performers",
+        "tone": "joy",
+        "structure": "loop",
+        "emotional_arc": null
+      },
+      "hook": "Shot 1 (i2v, ref room-front-frozen). This is the frozen mansion forecourt at dusk, seen in the site's high three-quarter dollhouse view: snow-covered G-Wagons and Rolls-Royce, icicles on the limestone facade, warm lantern glows. In the first second a small puff of powder hops off a G-Wagon roof, lands, then hops again. The snow is clearly keeping time with something inside. Motion prompt: powder snow lifts in short rhythmic puffs off car roofs, light snowfall, lanterns flicker softly, no people.",
+      "rationale": "Brand device: Snow that jumps on the beat. Each muffled kick bleeding through the walls lifts a puff of powder off a frozen surface, first on a G-Wagon roof and finally the same G-Wagon roof again. The one warm red in the film is the spinning $$$4U vinyl that causes it all.",
+      "detail": {
+        "concept_id": "c3",
+        "constraints": {
+          "style": "weather_elements",
+          "emotion": "joy",
+          "narrative_shape": "loop"
+        },
+        "idea": "A red record starts playing in Drake's frozen house, and the snow, wind and fog dance to it room by room; then the needle lifts and the house freezes back exactly as it was.",
+        "logline": "Nobody's home, but the house is having the best night of the winter: the weather throws the party, then quietly puts everything back.",
+        "brand_device": "Snow that jumps on the beat. Each muffled kick bleeding through the walls lifts a puff of powder off a frozen surface, first on a G-Wagon roof and finally the same G-Wagon roof again. The one warm red in the film is the spinning $$$4U vinyl that causes it all.",
+        "beats": [
+          {
+            "t": "0-2s",
+            "visual": "Shot 1 (i2v, ref room-front-frozen). This is the frozen mansion forecourt at dusk, seen in the site's high three-quarter dollhouse view: snow-covered G-Wagons and Rolls-Royce, icicles on the limestone facade, warm lantern glows. In the first second a small puff of powder hops off a G-Wagon roof, lands, then hops again. The snow is clearly keeping time with something inside. Motion prompt: powder snow lifts in short rhythmic puffs off car roofs, light snowfall, lanterns flicker softly, no people.",
+            "camera": "Slow lateral isometric drift left to right at a fixed high angle, with no push-in. The opening frame is locked as the loop target.",
+            "sound": "Low wind against glass. Muffled, low-passed kick and sub bass bleed from inside the house, and each snow puff lands exactly on a kick. Sync is set in the edit by retiming the clip to the beat.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "2-5s",
+            "visual": "Shot 2 (i2v, refs room-studio-frozen + product-sss4u-vinyl). The frozen studio, with frost-coated sectional, mixing desk and synths. In the centre, the opaque red $$$4U LP turns on a frosted turntable. It is the only ember-red #c8402f in a blue-grey frame, under one warm amber lamp. A ring of frost on the platter mat breathes off as vapour with each beat, and thin fog curls rise off the speaker cones in pulses. The label stays small and soft at isometric distance.",
+            "camera": "Continues the same left-to-right drift, as if the camera passed through the wall like a hotspot room change.",
+            "sound": "Dry interface tick on the cut. The music opens up from muffled to present: sparse warm Rhodes melody over sub bass and a soft vinyl crackle. Vapour hisses faintly on the beat.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "5-8s",
+            "visual": "Shot 3 (i2v, ref room-bedroom-frozen). The frozen bedroom. A warm draft from the corridor makes the icy curtains billow slowly and swing in time. The icicles along the canopy drip one by one, left to right, like a run on the keys. Snow dust lifts off the duvet and hangs in the lamplight.",
+            "camera": "Same isometric angle, same drift direction. The curtain movement carries the left-to-right motion across the cut.",
+            "sound": "Tick on the cut. The music muffles slightly, now heard through one wall. Icicle drips are pitched to the melody notes (tuned foley), and fabric swishes on the off-beats.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "8-11s",
+            "visual": "Shot 4 (i2v, ref room-pool-frozen). Overhead isometric view of the frozen pool, with pink striped floats locked in the ice and striped cabanas. Wind skates across the ice and spins up a small, loose snow devil that circles the pink floats like a slow dance, then drifts toward the centre.",
+            "camera": "Fixed high overhead three-quarter view with a gentle drift. The snow devil travels left to right to keep the graphic rhyme.",
+            "sound": "Tick on the cut. The music is now heard from outside the house: distant, warm, melodic. A soft wind whoosh circles in stereo with the snow devil. The ice creaks once under it.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "11-14s",
+            "visual": "Shot 5 (i2v, ref room-pool-frozen, tighter crop). This is the turn. The snow devil stops dead and the snow hangs for a beat. A hairline crack races across the ice. One pink float pops free and bobs up on a small round patch of open, steaming meltwater, rocking gently. It is the only thing in the house moving freely, and it is unmistakably happy about it.",
+            "camera": "Holds still. This is the one held money shot, with no drift during the hang.",
+            "sound": "Half a second of total silence: the music cuts and the wind stops. Then a crisp, glassy crack, a soft water plop, and the chorus melody returns full and unfiltered for the bob. It is the warmest moment of the mix.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "14-16.5s",
+            "visual": "Shot 6 (i2v, ref room-front-frozen, matched to shot 1's framing). Back on the forecourt, every window now glows amber and a gust lifts snow off every car roof at once like a crowd jumping. Then the gust drops, and soft snow settles back over the cars and the windows dim to the few original lantern points. The final frame matches the opening frame of shot 1.",
+            "camera": "The same lateral drift resolves to rest on the exact composition of the 0s frame, so the cut back to the start loops seamlessly.",
+            "sound": "Music peaks briefly, then a needle-lift scratch and crackle stop. Wind returns. The last sound is a single muffled kick from inside and one small puff of snow off the G-Wagon roof. It is the film's first gesture, so the film rhymes into itself.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "16.5-18.5s",
+            "visual": "End frame (finishing layer, no generation). The settled final frame of shot 6 is held, with the brand's blur-to-sharp treatment: it softens to about 24px blur, then resolves sharp. Site corner UI is composited in white Helvetica Neue (Inter Tight stand-in) 16px Bold/Semibold, placed only over dark areas of the render (roofline and night sky at top, shadowed hedge and drive at bottom).",
+            "camera": "Locked.",
+            "sound": "Wind, a faint lamp hum, and one dry interface tick as 'Explore' appears. Ends on near-silence so it can loop.",
+            "type": "Finishing layer: 'Drake Related' top-centre (Bold), 'Explore' bottom-left, '®' bottom-right (logo-primary circled-R, white, unaltered). No other copy, no URL.",
+            "needs_product_ref": true
+          }
+        ],
+        "sound_plan": "The music is one original track in Drake's moody R&B register (licence-dependent, see risks): a melodic sparse Rhodes and soft vocal-pad line over warm sub bass, at an unhurried tempo of about 80-85 BPM, with no drops. Its arc is spatial. It is muffled through walls outside, present and close in the studio, one wall away in the bedroom and far off at the pool, then full and unfiltered only at the float release. Key foley: rhythmic powder-snow puffs on kicks, frost vapour hiss, icicle drips tuned to the melody, curtain swish, circling wind, ice creak, a glassy crack, a meltwater plop, vinyl crackle and needle lift, lamp hum, and the site's dry tick on each room change. Silence: a half-second total drop at 11.5s before the crack, about 64% of the running time. The loop is built in sound as well as picture: the film starts and ends on the same muffled kick and snow puff.",
+        "end_frame": "The settled frozen forecourt, matched to the opening frame and held about 2s after a 24px blur-to-sharp resolve. White Helvetica Neue 16px sits over dark areas only: 'Drake Related' top-centre, 'Explore' bottom-left and the circled-R '®' bottom-right (logo-primary), mirroring the site's corner UI. Nothing else is on screen.",
+        "risks": [
+          "Constraint fit: weather_elements, joy and loop do not clash with the brand's assets. The frozen house is a weather world already. Joy is played the brand's way, deadpan and understated: the house enjoys itself with no people, hype or explanation, so the set is accepted.",
+          "Rhythmic snow puffs may come out continuous or random rather than on the beat. Fallback: generate a longer clip and retime and speed-ramp in the edit so the puffs land on kicks, letting the sound sync do the work.",
+          "The vinyl label or sleeve could render garbled text, or the record could warp or melt while spinning, which breaks product fidelity. Fallback: keep the disc at isometric distance with the label soft. If fidelity still fails, cut to a near-static 'image_kenburns' beat of the real product-sss4u-vinyl photo regraded into the cold studio light (the single allowed Ken Burns beat).",
+          "The ice crack and float pop involve physics (water, buoyancy) that may look wrong. Fallback: keep the open-water patch small and the float motion a gentle rock rather than a jump. Sell the moment with the silence, crack and plop sound design instead of large motion.",
+          "Curtain cloth simulation may look rubbery. Fallback: reduce it to a slow single sway and let tuned icicle drips carry the beat.",
+          "The loop match between shot 6's end and shot 1's start may drift in composition. Fallback: generate both from the same room-front-frozen keyframe, then trim and cross-dissolve the last 6 frames in post onto the exact opening still.",
+          "Each shot is generated independently, so grade and lens may differ between rooms (the stitched-clip tell). Fallback: condition every keyframe on the brand room renders, keep the same high three-quarter angle and left-to-right drift, and apply one unified frost-blue #8fa6c4 grade in finishing with amber lamps protected.",
+          "Licensed Drake audio may be unavailable. Assumption: an original track written in that style, with clearance flagged before release.",
+          "Image models may add people, text or signage to the renders. Prompts must state no people, no text, no signage, no logos."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c3",
+        "scores": {
+          "idea": 5,
+          "originality": 4,
+          "emotion": 4,
+          "right_brain": 5,
+          "hook": 4,
+          "structure": 4,
+          "format_and_style_fit": 3,
+          "brand_authorship": 4
+        },
+        "evidence": {
+          "idea": "'Nobody's home but the weather throws the party, then puts everything back' is instantly retellable, and the joke sits in the structure: snow puffs land on each kick in shot 1, and in shot 6 every roof lifts at once 'like a crowd jumping', then settles, with no performance needed.",
+          "originality": "Weather as the partygoers in an empty house is the freshest premise in the run and avoids the reveal-the-red-room cliché its siblings share, though the red vinyl as cause is still the common device.",
+          "emotion": "Joy is committed and escalates, from a single puff to vapour pulses, swinging curtains, a dancing snow devil, a float bobbing free on unfiltered chorus and a whole-forecourt gust, played deadpan with no hype drop.",
+          "right_brain": "Elements and objects have agency throughout (snow keeps time, the snow devil circles the floats, the float pops free), there is a strong sense of place room by room, the story unfolds over one night, the score is melodic and the meaning is left implicit.",
+          "hook": "A powder puff hops off a snow-covered G-Wagon roof in time with muffled kicks inside the house: a surprise plus sound-led hook that moves in the first second and belongs only to this frozen-house world.",
+          "structure": "Escalation runs room by room into the snow devil's hang, a total silence and a crack at ~11.5s of 18.5s (~62%), and a loop payoff where shot 6 settles onto shot 1's frame and the same kick and puff.",
+          "format_and_style_fit": "weather_elements loads the film with physics (rhythmic snow, curtain cloth sim in shot 3, a snow devil, ice crack, buoyant float in meltwater), all slop-prone, though each has a sound-led or retime fallback.",
+          "brand_authorship": "Snow that jumps on the beat is an ownable, repeatable device rooted in the brand's frozen-era rooms, and the spinning $$$4U vinyl is the in-story cause of everything rather than a sticker."
+        },
+        "hard_fails": [],
+        "soft_penalties": [
+          "Heavy physics load across five of six shots raises artefact risk"
+        ],
+        "top_fix": "Cut the physics load where it adds least. Replace the shot 3 curtain cloth sim with icicle drips only, pitched to the melody, and keep the float in shot 5 to a gentle rock on a small melt patch. That leaves the snow-on-the-beat gag and the crowd-jump gust as the only big motion, and both can be retimed to the kicks in the edit.",
+        "weighted_total": 81.2,
+        "pass_threshold": 65,
+        "verdict": "pass"
+      }
+    },
+    "aspect_ratio": "16:9",
+    "music_brief": "One original track in a moody, minimal R&B register: Drake-adjacent, but original composition because licensing is unconfirmed and must be cleared before release. 82 BPM, about 0.73s per beat. Instrumentation: a sparse warm Rhodes melody, a soft wordless vocal-pad line, warm sub bass, a muffled kick on every beat, and light vinyl surface crackle. No hype drops and no trailer hits. The arc is spatial, built by filtering, not by adding instruments. 0-2s: heavily low-passed kick and sub bleeding through walls, with wind on glass. 2-5s: opens to present and close in the studio, Rhodes melody in. 5-8s: one wall away, a mid low-pass. 8-11.5s: far off, heard from outside the house, distant and reverberant. 11.5-12s: half a second of total silence, music and wind both cut, at about 62% of the running time. 12s: glassy ice crack, then the chorus melody returns full and unfiltered, the warmest moment of the mix. 14-15.5s: brief peak, then a needle-lift scratch and the music stops. 15.5-18.5s: wind, faint lamp hum, one last muffled kick with a snow puff to rhyme with the opening, and one dry interface tick as 'Explore' appears. Ends on near-silence so the film loops. Snow puffs, drips and cuts are retimed in the edit to land on kicks. Each room change carries the site's small dry interface tick.",
+    "shots": [
+      {
+        "id": "c3-s1",
+        "duration_s": 2.0,
+        "purpose": "hook",
+        "render": "i2v",
+        "keyframe_prompt": "Photoreal isometric 3D render, high three-quarter dollhouse angle, of a French-style limestone mansion forecourt at dusk, completely frozen over. Long icicles hang from the cornices and window ledges. Snow-covered G-Wagons and Rolls-Royce are parked on the gravel drive, their roofs thick with soft powder snow. Frost glazes the clipped hedges. A few warm lanterns glow by the front door and two windows. Frost-blue #8fa6c4 grade with small warm amber lamp glows, cool blue-grey shadows, soft overcast dusk light, light snowfall. Long-lens orthographic feel, deep focus, full-bleed composition. The house fills the upper two-thirds and the cars sit in the lower-left third, with a dark night sky at the top and a shadowed drive at the bottom. No people, no text, no signage, no logos, no number plates.",
+        "motion_prompt": "A small puff of powder snow hops off the nearest G-Wagon roof, lands and hops again in a short steady rhythm, as if keeping time. Light snowfall drifts down. Lanterns flicker softly. The camera makes a slow lateral drift left to right at a fixed high angle, with no push-in and no zoom.",
+        "framing": "High three-quarter isometric wide of the forecourt, house upper two-thirds, G-Wagons lower-left. This frame is locked as the loop target.",
+        "camera": "Slow lateral drift left to right, fixed angle, no push-in.",
+        "lighting": "Cool overcast dusk, frost-blue ambient, a few small warm amber lantern points.",
+        "palette": [
+          "#8fa6c4",
+          "#ffffff",
+          "#000000",
+          "#5e5e5e",
+          "#9da3af",
+          "#d4d4d4"
+        ],
+        "reference_asset_ids": [
+          "room-front-frozen"
+        ],
+        "overlay_text": null,
+        "finishing": "Retime and speed-ramp so each snow puff lands exactly on a kick. Save the first frame as a still: it is the loop target for s6. Apply the unified frost-blue #8fa6c4 grade with amber lamps protected. Open with a short 24px blur-to-sharp resolve over the first 0.4s, echoing the site's room load.",
+        "audio": "Low wind against glass. A muffled, heavily low-passed kick and sub bass bleed from inside the house. Each snow puff lands on a kick with a soft powdery thump.",
+        "transition_out": "hard cut on the beat with a dry interface tick",
+        "continuity_anchors": [
+          "photoreal isometric 3D render, high three-quarter dollhouse angle",
+          "frost-blue #8fa6c4 grade with small warm amber lamp glows",
+          "snow-covered G-Wagons and Rolls-Royce",
+          "French-style limestone mansion forecourt at dusk, completely frozen over",
+          "no people, no text, no signage, no logos"
+        ]
+      },
+      {
+        "id": "c3-s2",
+        "duration_s": 3.0,
+        "purpose": "product",
+        "render": "i2v",
+        "keyframe_prompt": "Photoreal isometric 3D render, high three-quarter dollhouse angle, of a luxury home recording studio completely frozen in ice. A frost-coated sectional sofa, a mic stand, a mixing desk and synth keyboards are glazed in frost and hung with icicles. In the centre sits a frosted turntable playing an opaque red vinyl record, a solid ember red #c8402f disc with a small plain soft-focus centre label. It is the only red object in the frame. One warm amber desk lamp lights the turntable. Two studio speakers stand either side. Frost-blue #8fa6c4 grade with small warm amber lamp glows, cool blue-grey surroundings. Long-lens orthographic feel, deep focus, full-bleed. The turntable sits slightly right of centre at small isometric scale, so the record reads as a red disc, not a close-up. No people, no text, no signage, no logos, no readable label.",
+        "motion_prompt": "The opaque red vinyl record spins steadily and evenly on the turntable, keeping its shape. A thin ring of frost on the platter breathes off as faint vapour in pulses. Thin wisps of fog curl up from the speaker cones in rhythmic pulses. The warm lamp glows steadily. The camera continues a slow lateral drift left to right at a fixed high angle, with no push-in.",
+        "framing": "High three-quarter isometric wide of the studio. Turntable slightly right of centre, record small in frame, label soft.",
+        "camera": "Continues the left-to-right drift, as if passing through the wall like a hotspot room change.",
+        "lighting": "Cool frost-blue ambient, one warm amber lamp pooling on the red record.",
+        "palette": [
+          "#8fa6c4",
+          "#c8402f",
+          "#000000",
+          "#5e5e5e",
+          "#9da3af",
+          "#ffffff"
+        ],
+        "reference_asset_ids": [
+          "room-studio-frozen",
+          "product-sss4u-vinyl"
+        ],
+        "overlay_text": null,
+        "finishing": "Unified frost-blue grade with the ember red #c8402f and amber lamp protected. Retime so the vapour and speaker-fog pulses land on kicks. Fidelity fallback: if the disc warps or the label garbles, replace this shot with the real product-sss4u-vinyl photo regraded into cold studio light, as the single image_kenburns beat.",
+        "audio": "Dry interface tick on the cut. The music opens from muffled to present and close: sparse warm Rhodes melody over sub bass with soft vinyl crackle. A faint vapour hiss on each beat.",
+        "transition_out": "hard cut on the beat with a dry interface tick",
+        "continuity_anchors": [
+          "photoreal isometric 3D render, high three-quarter dollhouse angle",
+          "frost-blue #8fa6c4 grade with small warm amber lamp glows",
+          "opaque red vinyl record",
+          "no people, no text, no signage, no logos"
+        ]
+      },
+      {
+        "id": "c3-s3",
+        "duration_s": 3.0,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Photoreal isometric 3D render, high three-quarter dollhouse angle, of a luxury bedroom completely frozen over. A large upholstered bed under a frost-glazed duvet sits beneath a canopy rail. A row of long icicles hangs evenly along the canopy, left to right. A sofa and heavy curtains are stiff with frost and hang still. One warm bedside lamp glows. Frost-blue #8fa6c4 grade with small warm amber lamp glows, icy blue-grey palette. Long-lens orthographic feel, deep focus, full-bleed. The bed is centred, the icicle row runs across the upper third, and the lamp is lower right. No people, no text, no signage, no logos.",
+        "motion_prompt": "Single water drops fall from the tips of the icicles along the canopy one after another, travelling left to right like a run of notes, each drop catching the lamplight. A faint shimmer of snow dust lifts off the duvet and hangs in the lamplight. Curtains stay still. The camera makes a slow lateral drift left to right at a fixed high angle, with no push-in.",
+        "framing": "High three-quarter isometric wide of the bedroom. Icicle row across the upper third carries the left-to-right motion.",
+        "camera": "Same angle, same left-to-right drift.",
+        "lighting": "Cool frost-blue ambient, one warm amber bedside lamp.",
+        "palette": [
+          "#8fa6c4",
+          "#ffffff",
+          "#d4d4d4",
+          "#9da3af",
+          "#5e5e5e",
+          "#e2e0e1"
+        ],
+        "reference_asset_ids": [
+          "room-bedroom-frozen"
+        ],
+        "overlay_text": null,
+        "finishing": "Critic top fix applied: no curtain cloth simulation, icicle drips only. Retime the drips to land on the melody notes. Unified frost-blue grade with the amber lamp protected.",
+        "audio": "Tick on the cut. The music muffles slightly, now heard through one wall. Icicle drips are tuned foley pitched to the Rhodes melody notes, landing in a left-to-right run with stereo panning to match. The lamp hums softly.",
+        "transition_out": "hard cut on the beat with a dry interface tick",
+        "continuity_anchors": [
+          "photoreal isometric 3D render, high three-quarter dollhouse angle",
+          "frost-blue #8fa6c4 grade with small warm amber lamp glows",
+          "no people, no text, no signage, no logos"
+        ]
+      },
+      {
+        "id": "c3-s4",
+        "duration_s": 3.5,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Photoreal isometric 3D render, overhead high three-quarter dollhouse angle, of a frozen swimming pool at a luxury mansion. Pink striped pool floats are locked in ice across the pale blue frozen surface. Striped cabanas line one side, and the deck is snow-white with frosted loungers. Dusk light. Frost-blue #8fa6c4 grade with small warm amber lamp glows from two poolside lanterns. Long-lens orthographic feel, deep focus, full-bleed. The pool is centred, with the pink striped pool floats locked in ice clustered left of centre. No people, no text, no signage, no logos.",
+        "motion_prompt": "Wind skates across the frozen pool and spins up a small, loose, translucent swirl of snow that circles the pink floats slowly, like a slow dance, then drifts left to right toward the centre of the ice. Fine snow streams along the ice surface. The floats stay locked in place. The camera makes a gentle drift left to right at a fixed overhead angle.",
+        "framing": "Overhead three-quarter isometric of the pool. Floats left of centre, snow swirl travelling left to right.",
+        "camera": "Fixed high overhead angle, gentle left-to-right drift.",
+        "lighting": "Cool dusk frost-blue ambient, two small warm amber poolside lanterns.",
+        "palette": [
+          "#8fa6c4",
+          "#ffffff",
+          "#e2e0e1",
+          "#d4d4d4",
+          "#9da3af",
+          "#000000"
+        ],
+        "reference_asset_ids": [
+          "room-pool-frozen"
+        ],
+        "overlay_text": null,
+        "finishing": "Unified frost-blue grade with lanterns protected. Ease the snow swirl's circling to the beat via speed-ramp.",
+        "audio": "Tick on the cut. The music is now heard from outside the house: distant, warm, reverberant and melodic. A soft wind whoosh circles in stereo with the snow swirl. The ice creaks once under it.",
+        "transition_out": "hard cut into silence",
+        "continuity_anchors": [
+          "photoreal isometric 3D render, high three-quarter dollhouse angle",
+          "frost-blue #8fa6c4 grade with small warm amber lamp glows",
+          "pink striped pool floats locked in ice",
+          "no people, no text, no signage, no logos"
+        ]
+      },
+      {
+        "id": "c3-s5",
+        "duration_s": 2.5,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Photoreal isometric 3D render, overhead high three-quarter dollhouse angle, tighter view of a frozen swimming pool at a luxury mansion. Pink striped pool floats are locked in ice on a pale blue frozen surface, with snow-white deck edges and the corner of a striped cabana at the frame edge. At the centre, one pink striped float sits in a small round patch of open dark meltwater, with a thin wisp of steam rising and a hairline crack running across the ice to it. Frost-blue #8fa6c4 grade with small warm amber lamp glows from a poolside lantern. Long-lens orthographic feel, deep focus, full-bleed, with the free float centred. No people, no text, no signage, no logos.",
+        "motion_prompt": "Stillness for a moment. Then the single pink float in the small round patch of open water rocks gently side to side, small and calm, while a thin wisp of steam rises from the meltwater. Everything else in the frame stays frozen and still. The camera is locked, with no drift.",
+        "framing": "Tighter overhead three-quarter on the pool. Free float on the small melt patch dead centre. The held money shot.",
+        "camera": "Locked, no movement.",
+        "lighting": "Cool frost-blue ambient, one warm amber lantern glow catching the steam.",
+        "palette": [
+          "#8fa6c4",
+          "#ffffff",
+          "#e2e0e1",
+          "#d4d4d4",
+          "#000000"
+        ],
+        "reference_asset_ids": [
+          "room-pool-frozen"
+        ],
+        "overlay_text": null,
+        "finishing": "The turn at 11.5s, about 62% of the running time. Hold the first ~0.4s as a freeze, the hang, under total silence, then release the gentle rock. Critic top fix applied: small melt patch, gentle rock only, no jump. Unified grade.",
+        "audio": "Half a second of total silence: the music and wind cut. Then a crisp glassy ice crack, a soft water plop, and the chorus melody returns full and unfiltered for the rock, the warmest moment of the mix.",
+        "transition_out": "hard cut on the beat with a dry interface tick",
+        "continuity_anchors": [
+          "photoreal isometric 3D render, high three-quarter dollhouse angle",
+          "frost-blue #8fa6c4 grade with small warm amber lamp glows",
+          "pink striped pool floats locked in ice",
+          "no people, no text, no signage, no logos"
+        ]
+      },
+      {
+        "id": "c3-s6",
+        "duration_s": 4.5,
+        "purpose": "payoff",
+        "render": "i2v",
+        "keyframe_prompt": "Photoreal isometric 3D render, high three-quarter dollhouse angle, of a French-style limestone mansion forecourt at dusk, completely frozen over. Long icicles hang from the cornices and window ledges. Snow-covered G-Wagons and Rolls-Royce are parked on the gravel drive, their roofs thick with soft powder snow. Frost glazes the clipped hedges. Every window of the house glows warm amber. Frost-blue #8fa6c4 grade with small warm amber lamp glows, cool blue-grey shadows, soft overcast dusk light, light snowfall. Long-lens orthographic feel, deep focus, full-bleed composition. The house fills the upper two-thirds and the cars sit in the lower-left third, with a dark night sky at the top and a shadowed drive at the bottom. No people, no text, no signage, no logos, no number plates.",
+        "motion_prompt": "A gust lifts powder snow off every car roof at once in one bouncing burst, like a crowd jumping. Then the wind drops and soft snow settles back down over the cars. The warm glow in the windows dims until only a few lanterns remain lit. Light snowfall continues. The camera makes a slow lateral drift left to right and comes to rest, then holds still.",
+        "framing": "High three-quarter isometric wide of the forecourt. Resolves to the exact composition of the s1 opening frame.",
+        "camera": "Slow left-to-right drift that settles to a locked rest on the loop-target composition.",
+        "lighting": "Starts with every window glowing warm amber, then dims back to cool frost-blue dusk with a few small amber lantern points.",
+        "palette": [
+          "#8fa6c4",
+          "#ffffff",
+          "#000000",
+          "#5e5e5e",
+          "#9da3af",
+          "#d4d4d4"
+        ],
+        "reference_asset_ids": [
+          "room-front-frozen"
+        ],
+        "overlay_text": "Drake Related Explore ®",
+        "finishing": "0-2.5s: retime the gust so the roof-snow burst lands on the music peak. 2.5s onward: cross-dissolve the last 6 frames onto the s1 opening still for a seamless loop, then hold that frame as the end frame for about 2s. Apply the brand blur-to-sharp: soften to 24px blur, then resolve sharp. Composite white Helvetica Neue LT Pro (Inter Tight stand-in) at 16px over dark areas only: 'Drake Related' top-centre in Bold over the night sky, 'Explore' bottom-left in Semibold over the shadowed drive, and the circled-R '®' bottom-right from logo-primary, white and unaltered, over the dark hedge. 'Explore' appears on a dry tick. No other copy, no URL. Unified frost-blue grade with lamps protected. logo-primary is used in post only, not as a generation reference, so the image model cannot render a logo.",
+        "audio": "Music peaks briefly with the gust, then a needle-lift scratch and crackle stop the music. Wind returns with a faint lamp hum. The last sound is a single muffled kick from inside and one small snow puff off the G-Wagon roof, the film's first gesture. One dry interface tick as 'Explore' appears. Ends on near-silence to loop.",
+        "transition_out": "loop to s1",
+        "continuity_anchors": [
+          "photoreal isometric 3D render, high three-quarter dollhouse angle",
+          "frost-blue #8fa6c4 grade with small warm amber lamp glows",
+          "snow-covered G-Wagons and Rolls-Royce",
+          "French-style limestone mansion forecourt at dusk, completely frozen over",
+          "no people, no text, no signage, no logos"
+        ]
+      }
+    ],
+    "scores": {
+      "concept": 81.2,
+      "keyframes": 57.5
+    },
+    "critique_notes": [
+      "concept verdict: pass",
+      "top fix: Cut the physics load where it adds least. Replace the shot 3 curtain cloth sim with icicle drips only, pitched to the melody, and keep the float in shot 5 to a gentle rock on a small melt patch. That leaves the snow-on-the-beat gag and the crowd-jump gust as the only big motion, and both can be retimed to the kicks in the edit.",
+      "keyframes verdict: reject",
+      "keyframes top fix: Regenerate the s6 keyframe using the s1 frame itself as the init image, at low denoise, changing only the window glow to warm amber. That keeps the same two-storey hipped-roof house, the same three cars including the Rolls-Royce, no number plates and the exact s1 framing. The loop dissolve and the rhyming final puff then land on the identical house instead of morphing between two buildings."
+    ]
+  },
+  "clips": [
+    {
+      "shot_id": "c3-s1",
+      "uri": "outputs/hidden-03-drake/20261128-154304/clips/c3-s1.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-03-drake/20261128-154304/keyframes/c3-s1.jpg",
+      "duration_s": 2.0
+    },
+    {
+      "shot_id": "c3-s2",
+      "uri": "outputs/hidden-03-drake/20261128-154304/clips/c3-s2.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-03-drake/20261128-154304/keyframes/c3-s2.jpg",
+      "duration_s": 3.0
+    },
+    {
+      "shot_id": "c3-s3",
+      "uri": "outputs/hidden-03-drake/20261128-154304/clips/c3-s3.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-03-drake/20261128-154304/keyframes/c3-s3.jpg",
+      "duration_s": 3.0
+    },
+    {
+      "shot_id": "c3-s4",
+      "uri": "outputs/hidden-03-drake/20261128-154304/clips/c3-s4.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-03-drake/20261128-154304/keyframes/c3-s4.jpg",
+      "duration_s": 3.5
+    },
+    {
+      "shot_id": "c3-s5",
+      "uri": "outputs/hidden-03-drake/20261128-154304/clips/c3-s5.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-03-drake/20261128-154304/keyframes/c3-s5.jpg",
+      "duration_s": 2.5
+    },
+    {
+      "shot_id": "c3-s6",
+      "uri": "outputs/hidden-03-drake/20261128-154304/clips/c3-s6.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-03-drake/20261128-154304/keyframes/c3-s6.jpg",
+      "duration_s": 4.5
+    }
+  ]
+}
