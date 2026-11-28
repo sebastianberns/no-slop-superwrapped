@@ -4,6 +4,9 @@
      - shots with reference_asset_ids: FLUX 3 Klein edit, conditioned on the real brand
        images from enhancement (product fidelity, whats-good rule 17)
      - otherwise: FLUX 3 text-to-image
+     Shot 1 renders first; every later shot is then an edit of shot 1's keyframe (plus its
+     brand references), so world, style, grade and recurring subjects carry across the film.
+     Assets the finishing layer composites (a UI screenshot) are not sent to the image model.
   2. whats-good keyframe critique (vision, on fal) per storyboard → score.py → pick one
   3. video for the chosen storyboard only: Kling 4.0 Flash image-to-video per shot, or a
      slow ffmpeg zoom for "image_kenburns" shots
@@ -31,6 +34,11 @@ IMAGE_MODEL = os.environ.get("NOSLOP_IMAGE_MODEL", "blackforestlabs/flux-3/text-
 REF_IMAGE_MODEL = os.environ.get("NOSLOP_REF_IMAGE_MODEL", "blackforestlabs/flux-3/klein/edit-image")
 VIDEO_MODEL = os.environ.get("NOSLOP_VIDEO_MODEL", "kling/v4/flash/image-to-video")
 CANDIDATES = int(os.environ.get("NOSLOP_KEYFRAME_CANDIDATES", 2))
+CHAIN = os.environ.get("NOSLOP_CHAIN_KEYFRAMES", "1") != "0"
+CHAIN_NOTE = ("The first reference image is the opening frame of this same film. Keep its world "
+              "consistent: the same visual style, medium, palette, grade, grain, lighting direction, "
+              "set, props and recurring characters, drawn the same way. Framing, action and anything "
+              "new come from the description above.")
 VIDEO_MIN_S, VIDEO_MAX_S = 3, 20
 
 PLACEHOLDER_COLOURS = ["0x1d3557", "0xe63946", "0x2a9d8f", "0xf4a261", "0x264653"]
@@ -113,7 +121,7 @@ def _to_png(src: Path, dest: Path) -> Path | None:
 
 def run(boards: StoryboardSet, ctx: RunContext) -> ClipSet:
     if ctx.dry_run:
-        return _dummy(boards.chosen, ctx)
+        return _dummy(boards.chosen, ctx).model_copy(update={"enhanced": boards.enhanced})
 
     candidates = boards.storyboards[:CANDIDATES]
     keyframes = _keyframes(candidates, _RefUploads(boards.enhanced, ctx), ctx)
@@ -121,57 +129,85 @@ def run(boards: StoryboardSet, ctx: RunContext) -> ClipSet:
     board = _pick(candidates, keyframes, ctx)
     with ThreadPoolExecutor(max_workers=len(board.shots)) as pool:
         clips = list(pool.map(lambda s: _clip(s, board, keyframes[s.id], ctx), board.shots))
-    return ClipSet(storyboard=board, clips=clips)
+    return ClipSet(storyboard=board, clips=clips, enhanced=boards.enhanced)
 
 
 def _keyframes(boards: list[Storyboard], refs: _RefUploads, ctx: RunContext) -> dict[str, str]:
-    """Keyframe URL per shot id, rendering in parallel only what isn't cached already."""
-    jobs = [(b, s) for b in boards for s in b.shots]
-    cached = {s.id: u for b, s in jobs if (u := _cache_get(ctx, s, b))}
-    todo = [(b, s) for b, s in jobs if s.id not in cached]
-    if todo:
-        with ThreadPoolExecutor(max_workers=min(len(todo), 12)) as pool:
-            urls = list(pool.map(lambda bs: _keyframe(bs[1], bs[0], refs, ctx), todo))
-        cached.update({s.id: u for (_, s), u in zip(todo, urls)})
-    return cached
+    """Keyframe URL per shot id, rendering in parallel only what isn't cached already.
+    Two waves: every board's first shot, then the rest of each board chained from it."""
+    done: dict[str, str] = {}
+
+    def wave(jobs: list[tuple[Storyboard, Shot, str | None]]) -> None:
+        todo = []
+        for b, s, anchor in jobs:
+            if u := _cache_get(ctx, s, b, anchor):
+                done[s.id] = u
+            else:
+                todo.append((b, s, anchor))
+        if todo:
+            with ThreadPoolExecutor(max_workers=min(len(todo), 12)) as pool:
+                urls = list(pool.map(lambda j: _keyframe(j[1], j[0], refs, ctx, j[2]), todo))
+            done.update({s.id: u for (_, s, _), u in zip(todo, urls)})
+
+    if not CHAIN:
+        wave([(b, s, None) for b in boards for s in b.shots])
+        return done
+    wave([(b, b.shots[0], None) for b in boards])
+    wave([(b, s, done[b.shots[0].id]) for b in boards for s in b.shots[1:]])
+    return done
+
+
+def _composited(shot: Shot) -> set[str]:
+    """Asset ids the finishing layer composites into this shot (they aren't image references)."""
+    f = shot.finishing or ""
+    return {a for a in shot.reference_asset_ids if a in f} if "composit" in f.lower() else set()
 
 
 _cache_lock = threading.Lock()
 
 
-def _cache_key(shot: Shot, board: Storyboard) -> str:
+def _cache_key(shot: Shot, board: Storyboard, anchor: str | None = None) -> str:
     raw = json.dumps([shot.keyframe_prompt, shot.reference_asset_ids, board.aspect_ratio,
-                      IMAGE_MODEL, REF_IMAGE_MODEL])
+                      IMAGE_MODEL, REF_IMAGE_MODEL, anchor])
     return hashlib.sha256(raw.encode()).hexdigest()[:16]
 
 
-def _cache_get(ctx: RunContext, shot: Shot, board: Storyboard) -> str | None:
+def _cache_get(ctx: RunContext, shot: Shot, board: Storyboard, anchor: str | None = None) -> str | None:
     index = ctx.artifact("keyframes/index.json")
     with _cache_lock:
         data = json.loads(index.read_text()) if index.exists() else {}
     hit = data.get(shot.id)
-    if hit and hit["key"] == _cache_key(shot, board) and ctx.artifact(f"keyframes/{shot.id}.jpg").exists():
+    if hit and hit["key"] == _cache_key(shot, board, anchor) and ctx.artifact(f"keyframes/{shot.id}.jpg").exists():
         return hit["url"]
     return None
 
 
-def _cache_put(ctx: RunContext, shot: Shot, board: Storyboard, url: str) -> None:
+def _cache_put(ctx: RunContext, shot: Shot, board: Storyboard, url: str, anchor: str | None = None) -> None:
     index = ctx.artifact("keyframes/index.json")
     with _cache_lock:
         data = json.loads(index.read_text()) if index.exists() else {}
-        data[shot.id] = {"key": _cache_key(shot, board), "url": url}
+        data[shot.id] = {"key": _cache_key(shot, board, anchor), "url": url}
         index.parent.mkdir(parents=True, exist_ok=True)
         index.write_text(json.dumps(data, indent=2))
 
 
-def _keyframe(shot: Shot, board: Storyboard, refs: _RefUploads, ctx: RunContext) -> str:
-    with ctx.tracer.step("generate.keyframe", inputs={"shot": shot.id,
-                                                      "refs": shot.reference_asset_ids}) as step:
-        ref_urls = [u for a in shot.reference_asset_ids[:10] if (u := refs.url(a))]
+def _keyframe(shot: Shot, board: Storyboard, refs: _RefUploads, ctx: RunContext,
+              anchor: str | None = None) -> str:
+    skip = _composited(shot) | {a for a in shot.reference_asset_ids  # end-card logos go on in post
+                                if shot.purpose == "endcard" and getattr(refs.assets.get(a), "kind", "") == "logo"}
+    with ctx.tracer.step("generate.keyframe", inputs={"shot": shot.id, "refs": shot.reference_asset_ids,
+                                                      "chained_from": anchor,
+                                                      "composited_not_ref": sorted(skip)}) as step:
+        brand = [u for a in shot.reference_asset_ids[:9] if a not in skip and (u := refs.url(a))]
+        ref_urls = ([anchor] if anchor else []) + brand
         img = None
         if ref_urls:
-            prompt = (f"{shot.keyframe_prompt}\n\nThe reference images show the real brand "
-                      f"product/logo: reproduce its shape, controls, colours and markings exactly.")
+            notes = [CHAIN_NOTE] if anchor else []
+            if brand:
+                notes.append(("The other reference images" if anchor else "The reference images")
+                             + " show the real brand product/logo: reproduce its shape, controls, "
+                               "colours and markings exactly.")
+            prompt = f"{shot.keyframe_prompt}\n\n" + " ".join(notes)
             try:
                 img = fal.run(REF_IMAGE_MODEL, {"prompt": prompt, "image_urls": ref_urls,
                                                 "image_size": KLEIN_SIZES[board.aspect_ratio]})
@@ -183,7 +219,7 @@ def _keyframe(shot: Shot, board: Storyboard, refs: _RefUploads, ctx: RunContext)
                                         "aspect_ratio": board.aspect_ratio, "resolution": "1k"})
         url = img["images"][0]["url"]
         fal.download(url, ctx.artifact(f"keyframes/{shot.id}.jpg"))
-        _cache_put(ctx, shot, board, url)
+        _cache_put(ctx, shot, board, url, anchor)
         step.outputs = {"url": url, "model": REF_IMAGE_MODEL if ref_urls else IMAGE_MODEL}
         return url
 
