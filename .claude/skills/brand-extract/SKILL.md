@@ -1,16 +1,22 @@
 ---
 name: brand-extract
-description: Extract a complete, machine-readable brand kit from a website URL — logos, colors, typography, voice, imagery, videos — into brandkits/<brand[-product]>/ with a BRAND.md guide, brand.json tokens and downloaded assets. Use whenever the user gives a URL and wants to extract, pull, capture, clone or document a brand, brand kit, brand guidelines, design tokens, logo, colors or fonts from a site, or needs brand context before making ads, videos, decks or landing pages for a company, even if they never say "brand kit".
+description: Extract a complete, machine-readable brand kit from a website URL — logos, colors, typography, voice, imagery, videos — into outputs/<brief-slug>/brandkit/ from a brief in briefs/ with a BRAND.md guide, brand.json tokens and downloaded assets. Input is a brief markdown file (briefs/NN-name.md) containing a `URL: <url>` line. Use whenever the user gives a brief or URL and wants to extract, pull, capture, clone or document a brand, brand kit, brand guidelines, design tokens, logo, colors or fonts from a site, or needs brand context before making ads, videos, decks or landing pages for a company, even if they never say "brand kit".
 ---
 
 # brand-extract
 
 Turn a live site into a brand kit that a downstream agent (video, ad, deck, landing page) can follow without opening the site again. Every value must trace to something measured on the page. Without that, models regress to the mean (Inter, indigo accent, purple gradient), which is off-brand for everyone.
 
+## Input
+
+A brief markdown file from `briefs/`, e.g. `briefs/02-nike.md`. Read the line `URL: <url>` for the site to extract (if missing, ask the user). The rest of the brief (title, description) is context for the vibe/audience section, not a substitute for measurement.
+
+`<slug>` is the brief's filename without `.md` (`briefs/02-nike.md` → `02-nike`). If the user gives only a bare URL, ask for the brief or a slug.
+
 ## Output
 
 ```
-brandkits/<brand>[-<product>]/        # lowercase-kebab; add product only for a sub-brand/product URL (e.g. google-gemini)
+outputs/<slug>/brandkit/
 ├── BRAND.md        # prose guide for agents (template: references/brand-md-template.md)
 ├── brand.json      # tokens (schema: references/brand-json.md)
 ├── logos/          # curated: primary, alternates, icon, light/dark variants
@@ -20,17 +26,17 @@ brandkits/<brand>[-<product>]/        # lowercase-kebab; add product only for a 
 └── _evidence/      # raw harvest: evidence.json, page.html, css.txt, screenshot.png
 ```
 
-Resolve `brandkits/` relative to the repo root (create if missing). If the directory exists, ask before overwriting (non-interactively, write to `<name>-2` instead).
+Resolve `outputs/` relative to the repo root (create if missing). Pipeline runs live beside it as `outputs/<slug>/<run-id>/`; do not touch them. If `outputs/<slug>/brandkit/` already exists, ask before overwriting (non-interactively, write to `brandkit-2` instead).
 
 ## Workflow
 
 ### 1. Harvest candidates (deterministic)
 
 ```bash
-python3 <skill-dir>/scripts/harvest.py <url> brandkits/<name>/_evidence
+python3 <skill-dir>/scripts/harvest.py <url> outputs/<slug>/brandkit/_evidence
 ```
 
-It renders the page in a headless browser (`agent-browser`), scrolls to the bottom so lazy-loaded images and videos load, then fetches CSS and writes (falls back to static HTML with a note in `errors` if the browser is unavailable; `--no-render` forces static). It writes `evidence.json`: meta/og tags, theme-color, manifest, color frequency, CSS variables, `@font-face` and font-family counts, radius/shadow values, logo candidates (icons, header `<img>`, inline `<svg>`), imagery (og/twitter, `<img>` highest srcset, CSS backgrounds), videos/posters, and page copy. It downloads candidates into `logos/ imagery/ videos/ fonts/`. Read `evidence.json` first; it is the basis for everything below. Decide `<name>` from `og:site_name`/title/domain.
+It renders the page in a headless browser (`agent-browser`), scrolls to the bottom so lazy-loaded images and videos load, then fetches CSS and writes (falls back to static HTML with a note in `errors` if the browser is unavailable; `--no-render` forces static). It writes `evidence.json`: meta/og tags, theme-color, manifest, color frequency, CSS variables, `@font-face` and font-family counts, radius/shadow values, logo candidates (icons, header `<img>`, inline `<svg>`), imagery (og/twitter, `<img>` highest srcset, CSS backgrounds), videos/posters, and page copy. It downloads candidates into `logos/ imagery/ videos/ fonts/`. Read `evidence.json` first; it is the basis for everything below.
 
 ### 2. Measure what static HTML misses (computed styles, anything the harvest missed)
 
@@ -56,7 +62,7 @@ The harvest is deliberately over-inclusive; you pick.
 1. Copy the curated assets out of `_evidence/{logos,imagery,videos,fonts}` into the kit root with descriptive names, then delete the leftover candidate folders. Keep `evidence.json`, `page.html`, `css.txt` and the screenshot in `_evidence/`. Inline SVG logos are usually the full wordmark; cut a mark-only file by hand if needed.
 2. Write `brand.json` per `references/brand-json.md`. Every `file` path must exist.
 3. Write `BRAND.md` per `references/brand-md-template.md`, with assets linked by relative path and a ready-to-paste "Agent prompt guide".
-4. Validate: `python3 <skill-dir>/scripts/validate.py brandkits/<name>` (JSON parses, referenced files exist, hex valid, required roles present, BRAND.md sections present). Fix and re-run until clean.
+4. Validate: `python3 <skill-dir>/scripts/validate.py outputs/<slug>/brandkit` (JSON parses, referenced files exist, hex valid, required roles present, BRAND.md sections present). Fix and re-run until clean.
 5. Tell the user: kit path, what was measured vs inferred, anything missing (no video, blocked, proprietary font), and contrast issues.
 
 ## Principles

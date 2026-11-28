@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate a brand kit directory. Usage: validate.py brandkits/<name>"""
+"""Validate a brand kit directory. Usage: validate.py outputs/<slug>/brandkit"""
 import json, os, re, sys
 d = sys.argv[1]; errs = []
 def need(c, m):
