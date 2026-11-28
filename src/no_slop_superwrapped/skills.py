@@ -85,3 +85,58 @@ def run(skill: Skill, task: str, inputs: dict[str, Any], schema: type[T], *,
 
 def skill_name(env_var: str, default: str) -> str:
     return os.environ.get(env_var, default)
+
+
+# --------------------------------------------------------------------------- local (Claude Code)
+
+LOCAL_TIMEOUT_S = int(os.environ.get("NOSLOP_LOCAL_TIMEOUT_S", 900))
+LOCAL_MODEL = os.environ.get("NOSLOP_LOCAL_MODEL")  # unset: Claude Code's default
+DEFAULT_LOCAL_TOOLS = [
+    "WebFetch", "WebSearch", "Read", "Write", "Glob", "Grep",
+    "Bash(curl:*)", "Bash(mkdir:*)", "Bash(file:*)", "Bash(ls:*)",
+]
+
+
+class LocalSkillError(RuntimeError):
+    pass
+
+
+def run_local(prompt: str, schema: type[T], *, workdir: Path,
+              allowed_tools: list[str] | None = None) -> T:
+    """Run a task with headless Claude Code (`claude -p`) in the repo, so it can use project
+    skills and real tools. Returns a validated `schema` instance.
+
+    Bills to the local Claude Code login / ANTHROPIC_API_KEY, not fal.
+    """
+    import shutil
+    import subprocess
+
+    from .trace import record_call
+
+    exe = shutil.which("claude")
+    if exe is None:
+        raise LocalSkillError("Claude Code CLI ('claude') not found on PATH")
+    tools = allowed_tools or DEFAULT_LOCAL_TOOLS
+    cmd = [exe, "-p", prompt, "--output-format", "json",
+           "--json-schema", json.dumps(schema.model_json_schema()),
+           "--allowedTools", *tools, "--add-dir", str(workdir)]
+    if LOCAL_MODEL:
+        cmd += ["--model", LOCAL_MODEL]
+    proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True,
+                          timeout=LOCAL_TIMEOUT_S, stdin=subprocess.DEVNULL)
+    try:
+        result = json.loads(proc.stdout)
+    except json.JSONDecodeError:
+        raise LocalSkillError(f"claude -p failed (exit {proc.returncode}): "
+                              f"{(proc.stderr or proc.stdout)[-2000:]}")
+    meta = {k: result.get(k) for k in ("session_id", "num_turns", "total_cost_usd",
+                                        "duration_ms", "subtype", "is_error",
+                                        "permission_denials")}
+    output = result.get("structured_output")
+    record_call("claude-code:-p", {"prompt": prompt, "allowed_tools": tools,
+                                   "schema": schema.__name__, "model": LOCAL_MODEL},
+                {**meta, "output": output, "result_text": (result.get("result") or "")[:4000]},
+                model=LOCAL_MODEL or "claude-code-default")
+    if result.get("is_error") or output is None:
+        raise LocalSkillError(f"claude -p returned no structured output: {meta}")
+    return schema.model_validate(output)

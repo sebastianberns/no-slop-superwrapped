@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from no_slop_superwrapped import goodness, llm, site, skills
+from no_slop_superwrapped import llm, site, skills
 from no_slop_superwrapped.context import RunContext
 from no_slop_superwrapped.contracts import Asset, BrandKit, Product
 from no_slop_superwrapped.stages import enhance
@@ -35,7 +35,8 @@ def test_find_loads_body_and_references(skill_dir):
     assert skills.find("missing") is None
 
 
-def test_enhance_runs_skill_and_drops_invented_assets(skill_dir, monkeypatch, tmp_path):
+def test_enhance_fal_mode_drops_invented_assets(skill_dir, monkeypatch, tmp_path):
+    monkeypatch.setattr(enhance, "MODE", "fal")
     _write_skill(skill_dir, "brief-enhancement")
     monkeypatch.setattr(site, "fetch", lambda url: {
         "url": url, "text": "notes app", "image_urls": ["https://x.com/real.png"]})
@@ -59,30 +60,34 @@ def test_enhance_runs_skill_and_drops_invented_assets(skill_dir, monkeypatch, tm
     assert out.brief.slug == "04-granola"
 
 
-def test_goodness_skill_adds_to_base_rubric(skill_dir, monkeypatch, tmp_path):
-    _write_skill(skill_dir, "whats-good")
+def test_enhance_local_mode_keeps_only_real_downloads(skill_dir, monkeypatch, tmp_path):
+    _write_skill(skill_dir, "brief-enhancement")
+    monkeypatch.setattr(enhance, "MODE", "local")
+    monkeypatch.chdir(tmp_path)
+    run_dir = Path("run")  # relative, as the CLI passes it
+    seen = {}
 
-    def fake(prompt, schema, **kw):
-        return goodness.GoodnessPack(
-            principles=[goodness.PrincipleDraft(id="show-the-notes", text="t",
-                                                applies_to=["storyboard"], weight=1.5),
-                        goodness.PrincipleDraft(id="hook-first", text="dup",
-                                                applies_to=["concept"], weight=1)],
-            case_studies=[goodness.CaseStudy(brand="b", title="t", why_it_worked="w",
-                                             url="https://e.com")])
+    def fake_local(prompt, schema, *, workdir, **kw):
+        seen["prompt"], seen["workdir"] = prompt, workdir
+        (workdir / "product.png").write_bytes(b"png")
+        return enhance.EnhancementDraft(
+            brand_summary="s", brand_kit=BrandKit(), product_truth="t",
+            products=[Product(name="p", description="d")], objective="o", audience="a",
+            assets=[Asset(id="product", kind="product_image", uri="https://x.com/p.png",
+                          local_path=str(workdir / "product.png")),
+                    Asset(id="ghost", kind="logo", uri="https://x.com/l.png",
+                          local_path=str(workdir / "missing.png")),
+                    Asset(id="outside", kind="logo", uri="/etc/passwd",
+                          local_path="/etc/passwd")])
 
-    monkeypatch.setattr(llm, "structured", fake)
-    ctx = RunContext.create("x", "b", run_dir=tmp_path / "run")
-    dry = RunContext.create("x", "b", run_dir=tmp_path / "dry", dry_run=True)
-    enhanced = enhance.run(enhance.load_brief(ROOT / "briefs/04-granola.md"), dry)
-    store = goodness.load_store(enhanced, ctx)
+    monkeypatch.setattr(skills, "run_local", fake_local)
+    ctx = RunContext.create("04-granola", "b", run_dir=run_dir)
+    out = enhance.run(enhance.load_brief(ROOT / "briefs/04-granola.md"), ctx)
 
-    ids = [p.id for p in store.principles()]
-    assert "show-the-notes" in ids and ids.count("hook-first") == 1
-    assert next(p for p in store.principles() if p.id == "show-the-notes").source == "skill:whats-good"
-    assert store.case_studies("q")[0].brand == "b"
-
-
-def test_goodness_without_skill_is_base(skill_dir, tmp_path):
-    ctx = RunContext.create("x", "b", run_dir=tmp_path)
-    assert isinstance(goodness.load_store(None, ctx), goodness.YamlGoodnessStore)
+    assert "Use the `brief-enhancement` skill" in seen["prompt"]
+    assert seen["workdir"] == (tmp_path / "run" / "assets")
+    by_id = {a.id: a for a in out.assets}
+    assert by_id["product"].local_path.endswith("product.png")
+    assert by_id["ghost"].local_path is None  # claimed a file that isn't there
+    assert "outside" not in by_id  # not a URL and not a file in the run
+    assert out.product_truth == "t"

@@ -31,8 +31,10 @@ class Brief(BaseModel):
 class Asset(BaseModel):
     id: str
     kind: Literal["logo", "product_image", "lifestyle_image", "video", "font", "other"]
-    uri: str  # fal-hosted URL preferred (https://fal.media/...); local paths get uploaded
+    uri: str  # where it came from (source URL), or a local path
     description: str = ""
+    owner: Literal["brand", "third_party"] = "brand"  # e.g. partner logos on the brand's site
+    local_path: str | None = None  # downloaded copy inside the run dir (product reference images)
     # Set when the asset lives in the fal Assets library (see assets.py)
     fal_asset_id: str | None = None
     fal_vector_id: str | None = None
@@ -45,6 +47,9 @@ class BrandKit(BaseModel):
     voice: str = ""
     visual_signatures: list[str] = Field(
         default_factory=list, description="Recognisable cues: shapes, textures, motifs"
+    )
+    sonic_signatures: list[str] = Field(
+        default_factory=list, description="Recognisable sounds: product sounds, jingles, foley"
     )
     dos: list[str] = Field(default_factory=list)
     donts: list[str] = Field(default_factory=list)
@@ -62,6 +67,8 @@ class EnhancedBrief(BaseModel):
     brand_summary: str
     brand_kit: BrandKit
     products: list[Product]
+    product_truth: str = Field(
+        default="", description="The one true, filmable thing the product does for people")
     objective: str
     audience: str
     assets: list[Asset] = Field(default_factory=list)
