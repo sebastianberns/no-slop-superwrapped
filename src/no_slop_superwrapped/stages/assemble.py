@@ -8,12 +8,15 @@ TODO(owner): transitions, overlay text, music/SFX, end card, loudness.
 
 from __future__ import annotations
 
+import json
+import math
 import subprocess
 
+from .. import fal, whatsgood
 from ..context import RunContext
 from ..contracts import ClipSet, FinalVideo
 
-SIZES = {"16:9": (1280, 720), "9:16": (720, 1280), "1:1": (720, 720)}
+SIZES = {"16:9": (1920, 1080), "9:16": (1080, 1920), "1:1": (1080, 1080)}  # whats-good spec: 1080p
 
 
 def run(clipset: ClipSet, ctx: RunContext) -> FinalVideo:
@@ -41,4 +44,36 @@ def run(clipset: ClipSet, ctx: RunContext) -> FinalVideo:
             storyboard_title=clipset.storyboard.concept.title,
         )
         step.outputs = out.model_dump()
-        return out
+    if not ctx.dry_run:
+        out = _critique(out, clipset, ctx)
+    return out
+
+
+def _critique(video: FinalVideo, clipset: ClipSet, ctx: RunContext) -> FinalVideo:
+    """whats-good "final" stage: contact sheet at 2fps + edit list + audio description."""
+    with ctx.tracer.step("assemble.critique_final") as step:
+        sheet = ctx.artifact("contact_sheet.jpg")
+        cols = 8
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video.path, "-vf",
+                        f"fps=2,scale=320:-1,tile={cols}x{math.ceil(video.duration_s * 2 / cols)}:padding=4",
+                        "-frames:v", "1", str(sheet)], check=True)
+        board = clipset.storyboard
+        edit_list = [{"shot": s.id, "seconds": s.duration_s, "purpose": s.purpose,
+                      "overlay_text": s.overlay_text, "finishing": s.finishing,
+                      "intended_audio": s.audio} for s in board.shots]
+        material = (
+            f"Contact sheet attached: the final cut at 2 frames per second, read left to right, "
+            f"top to bottom ({video.duration_s:.1f}s, 16:9, 1920x1080).\n\n"
+            f"Edit decision list:\n{json.dumps(edit_list, indent=2)}\n\n"
+            f"Music brief: {board.music_brief}\n\n"
+            "Audio as delivered: NONE. This cut has no music or sound yet, and overlay text and "
+            "finishing-layer work are not applied yet. Judge the picture as delivered and "
+            "score sound and type accordingly."
+        )
+        step.prompt = whatsgood.critique_prompt("final", material)
+        batch = whatsgood.critique("final", material, image_urls=[fal.upload(sheet)])
+        cr = next((c for c in batch.critiques), None)
+        result = whatsgood.score("final", cr) if cr else {"verdict": "reject",
+                                                           "top_fix": "no critique returned"}
+        step.outputs = result
+        return video.model_copy(update={"contact_sheet": str(sheet), "critique": result})

@@ -16,11 +16,11 @@ briefs/x.md
    │             web fetch/search, curl → brand kit, product truth, reference images
    │             → 01-enhanced.json, assets/
    ▼  ideate     fal · Claude Opus 5.5 + whats-good skill (Sam)
-   │             constraints → concepts → critique/score → storyboards
+   │             sample_constraints.py → concepts → concept gate (score.py) → storyboards
    │             → 02-storyboards.json
-   ▼  generate   fal · FLUX 3 keyframes → Kling 4.0 Flash image-to-video
+   ▼  generate   fal · keyframes (FLUX 3 / Klein + brand refs) → keyframe gate → Kling 4.0 Flash
    │             → 03-clips.json, keyframes/, clips/
-   ▼  assemble   local · ffmpeg trim + concat
+   ▼  assemble   local ffmpeg trim + concat (1080p) → final gate (fal vision)
                  → final.mp4, 04-final.json        (+ traces.json throughout)
 ```
 
@@ -28,8 +28,8 @@ briefs/x.md
 |---|---|---|---|
 | enhance | `stages/enhance.py` | Sebastian (skill) | Researches the brand and writes the brand kit (palette, type, voice, visual and sonic signatures), product truth, objective, audience and assumptions. Downloads real logo and product reference images to `<run>/assets/`. |
 | ideate | `stages/ideate/` | ideation engine + Sam (whats-good skill) | Samples creative constraints, writes concepts, critiques and ranks them, then develops the best into shot-by-shot storyboards with automated checks. |
-| generate | `stages/generate.py` | open | Renders each shot of the chosen storyboard in parallel: a keyframe image, then image-to-video (or a slow zoom for a near-static shot). |
-| assemble | `stages/assemble.py` | open | Trims each clip to its storyboard length and cuts them together. Still to do: overlay text, end frame, music and sound. |
+| generate | `stages/generate.py` | open | Makes keyframes for both storyboards in parallel. Shots that show the product or logo are conditioned on the real reference images (FLUX 3 Klein edit). The whats-good keyframe gate picks one storyboard, and each of its shots becomes a clip by image-to-video (or a slow zoom for a near-static shot). |
+| assemble | `stages/assemble.py` | open | Trims each clip to its storyboard length, cuts them together at 1920×1080, and runs the whats-good final gate. Still to do: overlay text, end frame, composited UI (`Shot.finishing`), music and sound. |
 
 ### Where things run, and why
 
@@ -78,8 +78,17 @@ pipeline. `skills.py` runs them in one of two ways:
 
 **whats-good (Sam)** supplies the pipeline's taste. Its scripts run locally as-is: `sample_constraints.py`
 picks the creative constraints, and `score.py` turns rubric scores into a verdict. Its `SKILL.md` and craft library are
-the system prompt for the concept, storyboard and critique calls. (The wiring into
-`stages/ideate` is in progress on `ideation/whats-good`.)
+the system prompt for the concept, storyboard and critique calls (`whatsgood.py`). It
+judges at three gates, using its `critic_rubric.json` and scoring each with `score.py`:
+
+| Gate | Where | Material | Decides |
+|---|---|---|---|
+| `concept` | ideate | the concepts as text | which 2 concepts become storyboards (they must differ in at least 2 of style, emotion and story shape) |
+| `keyframes` | generate | keyframes for both storyboards, shown to the model as images | which storyboard gets rendered as video |
+| `final` | assemble | a contact sheet of the cut at 2 frames per second, plus the edit list | the verdict and top fix, recorded in `04-final.json` |
+
+Sampled constraints are logged to `outputs/style_log.json`, so later runs avoid repeating
+them.
 
 ### Setup
 
@@ -96,7 +105,8 @@ claude                                                # log in once, used by loc
 | `NOSLOP_ENHANCE_MODE` | `local` (Claude Code) or `fal` (no tools) | `local` |
 | `NOSLOP_ENHANCE_SKILL` | enhancement skill folder name | `brief-enhancement` |
 | `NOSLOP_FAL_LLM_MODEL` | LLM on fal | `anthropic/claude-opus-5.5` |
-| `NOSLOP_IMAGE_MODEL` / `NOSLOP_VIDEO_MODEL` | fal image / video models | `blackforestlabs/flux-3/text-to-image` / `kling/v4/flash/image-to-video` |
+| `NOSLOP_IMAGE_MODEL` / `NOSLOP_REF_IMAGE_MODEL` / `NOSLOP_VIDEO_MODEL` | fal models: keyframes / keyframes with brand references / video | `blackforestlabs/flux-3/text-to-image` / `blackforestlabs/flux-3/klein/edit-image` / `kling/v4/flash/image-to-video` |
+| `NOSLOP_N_CONCEPTS`, `NOSLOP_KEEP`, `NOSLOP_KEYFRAME_CANDIDATES` | concepts sampled / storyboards developed / storyboards given keyframes | 5 / 2 / 2 |
 | `NOSLOP_LLM_PROVIDER` | `anthropic` to call the Anthropic API directly (needs `ANTHROPIC_API_KEY`) | `fal` |
 | `NOSLOP_LOCAL_MODEL`, `NOSLOP_LOCAL_TIMEOUT_S` | Claude Code model and timeout for local skills | Claude Code default, 900s |
 
@@ -132,7 +142,8 @@ src/no_slop_superwrapped/
 ├── skills.py       # run a .claude/skills skill on fal, or locally via Claude Code
 ├── site.py         # plain-HTTP site fetch (used by enhance in fal mode)
 ├── assets.py       # fal Assets library client (not used by the pipeline yet)
-├── goodness/       # base rubric (rules.yaml), to be replaced by whats-good
+├── whatsgood.py    # adapter for Sam's whats-good skill: sampler, rubric, score.py, critique
+├── goodness/       # old base rubric (rules.yaml), no longer used by ideation
 └── stages/         # enhance, ideate/, generate, assemble
 ```
 

@@ -1,0 +1,71 @@
+"""generate: reference-conditioned keyframes, whats-good keyframe gate, video for the winner."""
+
+from pathlib import Path
+
+from no_slop_superwrapped import fal, whatsgood
+from no_slop_superwrapped.context import RunContext
+from no_slop_superwrapped.contracts import (Asset, BrandKit, Brief, Concept, EnhancedBrief, Shot,
+                                            Storyboard, StoryboardSet, Territory)
+from no_slop_superwrapped.stages import generate
+
+KF = [c["id"] for c in whatsgood.rubric()["stages"]["keyframes"]["criteria"]]
+
+
+def _board(cid, refs=()):
+    c = Concept(id=cid, title=cid, logline="", hook="", rationale="",
+                territory=Territory(format="f", tone="t", structure="s"))
+    return Storyboard(concept=c, shots=[
+        Shot(id=f"{cid}-s1", duration_s=2.5, purpose="hook", keyframe_prompt="k", motion_prompt="m",
+             reference_asset_ids=list(refs)),
+        Shot(id=f"{cid}-s2", duration_s=4, purpose="payoff", keyframe_prompt="k", motion_prompt="m",
+             render="image_kenburns")])
+
+
+def test_keyframe_gate_renders_only_the_winner(tmp_path, monkeypatch):
+    ref = tmp_path / "product.png"
+    ref.write_bytes(b"png")
+    enhanced = EnhancedBrief(
+        brief=Brief(slug="x", name="x", description="d", raw="r"), brand_summary="s",
+        brand_kit=BrandKit(), products=[], objective="o", audience="a",
+        assets=[Asset(id="product", kind="product_image", uri="https://x/p.png", local_path=str(ref))])
+    boards = StoryboardSet(enhanced=enhanced, storyboards=[_board("c1", ["product"]), _board("c2")])
+    calls = []
+
+    def run(app, args):
+        calls.append((app, args))
+        if "image-to-video" in app:
+            return {"video": {"url": "https://fal/v.mp4"}}
+        return {"images": [{"url": f"https://fal/{len(calls)}.jpg"}]}
+
+    def download(url, dest):
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        if url.endswith(".jpg"):  # a real image so the ffmpeg zoom works
+            import subprocess
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                            "color=c=red:s=64x36", "-frames:v", "1", str(dest)], check=True)
+        else:
+            dest.write_bytes(b"mp4")
+        return dest
+
+    monkeypatch.setattr(fal, "run", run)
+    monkeypatch.setattr(fal, "upload", lambda p: "https://fal/uploaded-ref.png")
+    monkeypatch.setattr(fal, "download", download)
+
+    def critique(stage, material, image_urls=None, **kw):
+        assert stage == "keyframes" and len(image_urls) == 2
+        good = '"id": "c2"' in material
+        return whatsgood.CritiqueBatch(critiques=[whatsgood.Critique(
+            item_id="x", top_fix="f",
+            scores=[whatsgood.CriterionScore(criterion=c, score=5 if good else 2, evidence="e") for c in KF])])
+
+    monkeypatch.setattr(whatsgood, "critique", critique)
+    ctx = RunContext.create("x", "b", run_dir=tmp_path / "run")
+    out = generate.run(boards, ctx)
+
+    ref_calls = [a for app, a in calls if app == generate.REF_IMAGE_MODEL]
+    assert len(ref_calls) == 1 and ref_calls[0]["image_urls"] == ["https://fal/uploaded-ref.png"]
+    assert sum(app == generate.IMAGE_MODEL for app, _ in calls) == 3
+    assert out.storyboard.concept.id == "c2" and out.storyboard.scores["keyframes"] == 100
+    videos = [a for app, a in calls if app == generate.VIDEO_MODEL]
+    assert len(videos) == 1 and videos[0]["duration"] == 3  # c2-s1 only; s2 is a zoom
+    assert [c.shot_id for c in out.clips] == ["c2-s1", "c2-s2"]
