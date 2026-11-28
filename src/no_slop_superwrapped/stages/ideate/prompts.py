@@ -58,6 +58,9 @@ Storyboard rules:
 - overlay_text: the literal on-screen words only (no timecodes or notes), or null.
   Roughly 0.3 seconds per word of the shot's duration.
 - audio: the sound for this shot, designed with the picture (music hit, foley, silence).
+- voiceover: a short spoken line for this shot, only if the concept's sound plan calls for a
+  voice (a character, a narrator with a point of view); otherwise null. Most films need none,
+  and a voice that explains the picture is a left-brain feature. Keep it under ~2.5 words per second.
 - palette: hex colours from the brand kit.
 - shot ids: "s1", "s2", ... in order.
 

@@ -120,6 +120,7 @@ class Shot(BaseModel):
     finishing: str | None = None  # finishing-layer work in post: type, end frame, compositing a
     # real UI screenshot (by asset id). Never asked of the image/video model.
     audio: str = ""
+    voiceover: str | None = None  # spoken line for this shot, only when the concept calls for a voice
     transition_out: str = "cut"
     continuity_anchors: list[str] = Field(default_factory=list)
 
@@ -161,6 +162,7 @@ class Clip(BaseModel):
 class ClipSet(BaseModel):
     storyboard: Storyboard
     clips: list[Clip]
+    enhanced: EnhancedBrief | None = None  # brand assets + kit for the finishing layer
 
 
 # --------------------------------------------------------------------------- assemble
@@ -171,6 +173,7 @@ class FinalVideo(BaseModel):
     duration_s: float
     storyboard_title: str
     contact_sheet: str | None = None
+    layers: dict[str, Any] = Field(default_factory=dict)  # foley, voice-over and finishing actually laid
     critique: dict[str, Any] = Field(default_factory=dict)  # whats-good "final" stage + score
     # sound.analyse() output for the track used: source, artist/title, section, drop, cuts, beats
     music: dict[str, Any] = Field(default_factory=dict)

@@ -62,9 +62,14 @@ def test_keyframe_gate_renders_only_the_winner(tmp_path, monkeypatch):
     ctx = RunContext.create("x", "b", run_dir=tmp_path / "run")
     out = generate.run(boards, ctx)
 
+    # shot 1 of each board first (c1-s1 from the product ref, c2-s1 text-to-image), then every
+    # later shot is an edit of its board's shot 1
     ref_calls = [a for app, a in calls if app == generate.REF_IMAGE_MODEL]
-    assert len(ref_calls) == 1 and ref_calls[0]["image_urls"] == ["https://fal/uploaded-ref.png"]
-    assert sum(app == generate.IMAGE_MODEL for app, _ in calls) == 3
+    assert ref_calls[0]["image_urls"] == ["https://fal/uploaded-ref.png"]
+    assert len(ref_calls) == 3 and sum(app == generate.IMAGE_MODEL for app, _ in calls) == 1
+    chained = ref_calls[1:]
+    assert all(c["image_urls"][0].startswith("https://fal/") and "opening frame" in c["prompt"] for c in chained)
+    assert chained[0]["image_urls"] != ["https://fal/uploaded-ref.png"]
     assert out.storyboard.concept.id == "c2" and out.storyboard.scores["keyframes"] == 100
     videos = [a for app, a in calls if app == generate.VIDEO_MODEL]
     assert len(videos) == 1 and videos[0]["duration"] == 3  # c2-s1 only; s2 is a zoom
@@ -120,3 +125,11 @@ def test_remote_svg_reference_is_fetched_rasterised_and_uploaded(tmp_path, monke
     assert refs.url("logo") == "https://fal/u.png"
     assert uploaded[0].suffix == ".png" and uploaded[0].stat().st_size > 0  # rendered SVG
     assert refs.url("loop") is None  # videos aren't image references
+
+
+def test_composited_ui_and_endcard_logos_are_not_image_references(tmp_path, monkeypatch):
+    shot = Shot(id="s5", duration_s=3, purpose="product", keyframe_prompt="k", motion_prompt="m",
+                reference_asset_ids=["ui", "product"],
+                finishing="Composite the real UI asset 'ui' as a floating window.")
+    assert generate._composited(shot) == {"ui"}
+    assert generate._composited(shot.model_copy(update={"finishing": "Check against 'ui'."})) == set()
