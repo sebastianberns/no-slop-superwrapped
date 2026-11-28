@@ -1,118 +1,121 @@
-"""Ideation orchestration with a fake Claude: control flow, ranking, tracing."""
+"""Ideation driven by the whats-good skill: real sampler + score.py, fake LLM."""
 
 import json
 from pathlib import Path
 
 import pytest
 
-from no_slop_superwrapped import llm
+from no_slop_superwrapped import llm, whatsgood
 from no_slop_superwrapped.context import RunContext
-from no_slop_superwrapped.contracts import Shot
+from no_slop_superwrapped.contracts import Asset, Shot
 from no_slop_superwrapped.stages import ideate
 from no_slop_superwrapped.stages.enhance import load_brief
 from no_slop_superwrapped.stages.ideate import checks
-from no_slop_superwrapped.stages.ideate.models import (
-    ConceptBatch, ConceptDraft, ConceptJudgement, Critique, Issue, JudgeBatch, RuleScore,
-    Strategy, StoryboardDraft,
-)
+from no_slop_superwrapped.stages.ideate.models import StoryboardDraft, WGConceptBatch
 
 ROOT = Path(__file__).resolve().parents[1]
+CONCEPT_CRITERIA = [c["id"] for c in whatsgood.rubric()["stages"]["concept"]["criteria"]]
 
 
-def _shots(durations, overlay=None):
+def _shots(durations, overlay=None, refs=()):
     return [Shot(id=f"s{i + 1}", duration_s=d, purpose="hook" if i == 0 else "build",
-                 keyframe_prompt="matte orange sampler on concrete, hard light",
-                 motion_prompt="slow push-in", overlay_text=overlay if i == 1 else None)
+                 keyframe_prompt="matte product on concrete, hard light",
+                 motion_prompt="slow push-in", overlay_text=overlay if i == 1 else None,
+                 reference_asset_ids=list(refs))
             for i, d in enumerate(durations)]
 
 
-class FakeClaude:
+class FakeLLM:
+    """Concept scores: c2 > c4 > others; c4 hard-fails. First storyboard draft is broken."""
+
     def __init__(self):
         self.calls = []
-        self.develops = 0
 
     def __call__(self, prompt, schema, **kw):
         self.calls.append(schema.__name__)
-        if schema is Strategy:
-            return Strategy(proposition="p", insight="i", tension="t", product_truths=["pt"],
-                            brand_cues=["orange"], audience_moment="feed", avoid=["x"],
-                            aspect_ratio="9:16")
-        if schema is ConceptBatch:
-            return ConceptBatch(concepts=[
-                ConceptDraft(territory_index=i, title=f"T{i}", logline="l", hook="h", payoff="p",
-                             product_role="r", rationale="w", risks=[]) for i in range(6)])
-        if schema is JudgeBatch:  # c3 best, then c5
-            best = {"c3": 9.0, "c5": 8.0}
-            return JudgeBatch(judgements=[
-                ConceptJudgement(concept_id=f"c{i}", rule_scores=[RuleScore(
-                    rule_id="hook-first", score=best.get(f"c{i}", 4.0), note="n")],
-                    feasibility=7, distinctiveness=7, verdict="v") for i in range(1, 7)])
+        if schema is WGConceptBatch:
+            picks = json.loads(prompt.split("<sampled_constraints>")[1].split("</sampled_constraints>")[0])
+            return WGConceptBatch(concepts=[{
+                "concept_id": f"c{i + 1}", "constraints": {k: p[k] for k in ("style", "emotion", "narrative_shape")},
+                "idea": f"idea {i + 1}", "logline": "l", "brand_device": "d",
+                "beats": [{"t": "0-2s", "visual": "v", "camera": "c", "sound": "s", "type": "none",
+                           "needs_product_ref": True}],
+                "sound_plan": "s", "end_frame": "e", "risks": []} for i, p in enumerate(picks)])
+        if schema is whatsgood.CritiqueBatch:
+            out = []
+            for i in range(1, 6):
+                score = {2: 5, 4: 5}.get(i, 3)
+                out.append(whatsgood.Critique(
+                    item_id=f"c{i}", top_fix=f"fix c{i}",
+                    hard_fails=["generic_montage_with_no_rule"] if i == 4 else [],
+                    scores=[whatsgood.CriterionScore(criterion=c, score=score, evidence="e")
+                            for c in CONCEPT_CRITERIA]))
+            return whatsgood.CritiqueBatch(critiques=out)
         if schema is StoryboardDraft:
-            self.develops += 1
-            # first draft of each concept breaks duration + uses a stock phrase; revisions are clean
-            bad = "develop" in prompt.lower() and "revise this storyboard" not in prompt.lower()
-            if bad:
-                return StoryboardDraft(aspect_ratio="9:16", music_brief="m",
-                                       shots=_shots([3, 4, 4], overlay="Elevate your sound"))
-            return StoryboardDraft(aspect_ratio="9:16", music_brief="m", shots=_shots([2.5, 5, 5, 5]))
-        if schema is Critique:
-            has_findings = "None." not in prompt
-            return Critique(rule_scores=[RuleScore(rule_id="hook-first", score=5 if has_findings else 9, note="n")],
-                            overall=5 if has_findings else 9,
-                            issues=[Issue(shot_id="s2", rule_id="no-stock-phrasing", problem="p", fix="f")]
-                            if has_findings else [],
-                            strongest_moment="the hook")
+            if "Revise this storyboard" in prompt:
+                return StoryboardDraft(music_brief="m", shots=_shots([2.5, 5, 5, 5], refs=["logo"]))
+            return StoryboardDraft(music_brief="m", shots=_shots([3, 4, 4], overlay="Elevate it",
+                                                                 refs=["made-up"]))
         raise AssertionError(schema)
 
 
 @pytest.fixture
-def ctx(tmp_path):
-    return RunContext.create("01-ep-133", "briefs/01-ep-133.md", run_dir=tmp_path, seed=3)
+def ctx(tmp_path, monkeypatch):
+    monkeypatch.setattr(whatsgood, "STYLE_LOG", tmp_path / "style_log.json")
+    return RunContext.create("01-ep-133", "briefs/01-ep-133.md", run_dir=tmp_path / "run", seed=3)
 
 
 @pytest.fixture
-def enhanced(ctx):
+def enhanced(tmp_path):
     from no_slop_superwrapped.stages import enhance
-    dry = RunContext.create("x", "x", run_dir=ctx.run_dir / "dry", dry_run=True)
-    return enhance.run(load_brief(ROOT / "briefs/01-ep-133.md"), dry)
+    dry = RunContext.create("x", "x", run_dir=tmp_path / "dry", dry_run=True)
+    e = enhance.run(load_brief(ROOT / "briefs/01-ep-133.md"), dry)
+    return e.model_copy(update={"assets": [Asset(id="logo", kind="logo", uri="https://x/l.png")]})
 
 
-def test_live_flow_ranks_revises_and_traces(monkeypatch, ctx, enhanced):
-    fake = FakeClaude()
+def test_whats_good_flow(monkeypatch, ctx, enhanced):
+    fake = FakeLLM()
     monkeypatch.setattr(llm, "structured", fake)
     out = ideate.run(enhanced, ctx)
 
-    assert [b.concept.id for b in out.storyboards] and len(out.storyboards) == 2
-    assert {b.concept.id for b in out.storyboards} == {"c3", "c5"}  # judge kept top 2
-    assert len(out.rejected) == 4
+    # c2 is best; c4 scores as high but hard-fails → rejected verdict ranks below every pass/revise
+    assert out.storyboards[0].concept.id == "c2"
+    assert out.storyboards[0].concept.critique["verdict"] == "pass"
+    assert all(b.concept.id != "c4" for b in out.storyboards)
+    assert len(out.storyboards) == 2 and len(out.rejected) == 3
     for b in out.storyboards:
-        assert checks.check(b) == []  # the kept version is the clean revision
-        assert b.scores["critique"] >= ideate.PASS_SCORE
-        assert all(s.id.startswith(b.concept.id) for s in b.shots)
-    assert fake.calls.count("Strategy") == 1 and fake.calls.count("JudgeBatch") == 1
-    assert fake.develops == 4  # 2 develops + 1 revision each
-
+        assert b.aspect_ratio == "16:9"
+        assert checks.check(b, {"logo"}) == []  # the clean revision was kept
+        assert b.scores["concept"] > 0
+    # sampler ran for real and logged constraints for this brief
+    log = json.loads(whatsgood.STYLE_LOG.read_text())
+    assert len(log["01-ep-133"]) == 5
     trace = json.loads((ctx.run_dir / "traces.json").read_text())
     names = [s["name"] for s in trace["steps"]]
-    for n in ["ideate.distill", "ideate.diverge", "ideate.judge", "ideate.develop",
-              "ideate.critique", "ideate.revise"]:
+    for n in ["ideate.sample_constraints", "ideate.concepts", "ideate.critique_concepts",
+              "ideate.develop", "ideate.revise"]:
         assert n in names
-    crit = next(s for s in trace["steps"] if s["name"] == "ideate.critique"
-                and s["outputs"]["automated_findings"])
-    assert "no-stock-phrasing" in crit["outputs"]["fired_rules"]
+    tools = {c["tool"] for s in trace["steps"] for c in s["tool_calls"]}
+    assert {"whats-good:sample_constraints.py", "whats-good:score.py"} <= tools
 
 
-def test_one_failed_concept_does_not_sink_run(monkeypatch, ctx, enhanced):
-    fake = FakeClaude()
+def test_selection_requires_two_differences():
+    from no_slop_superwrapped.contracts import Concept, Territory
+    from no_slop_superwrapped.stages.ideate.steps import select
+    mk = lambda i, st, em, sh: Concept(id=i, title=i, logline="", hook="", rationale="",
+                                       territory=Territory(format=st, tone=em, structure=sh),
+                                       detail={"constraints": {"style": st, "emotion": em,
+                                                               "narrative_shape": sh}})
+    ranked = [mk("a", "clay", "joy", "loop"), mk("b", "clay", "joy", "reveal"),
+              mk("c", "riso", "awe", "loop")]
+    assert [c.id for c in select(ranked, 2)] == ["a", "c"]
 
-    def flaky(prompt, schema, **kw):
-        if schema is StoryboardDraft and '"id": "c5"' in prompt:
-            raise RuntimeError("boom")
-        return fake(prompt, schema, **kw)
 
-    monkeypatch.setattr(llm, "structured", flaky)
-    out = ideate.run(enhanced, ctx)
-    assert [b.concept.id for b in out.storyboards] == ["c3"]
+def test_score_uses_skill_rubric():
+    cr = whatsgood.Critique(item_id="c1", top_fix="f", scores=[
+        whatsgood.CriterionScore(criterion=c, score=5, evidence="e") for c in CONCEPT_CRITERIA])
+    r = whatsgood.score("concept", cr)
+    assert r["weighted_total"] == 100 and r["verdict"] == "pass"
 
 
 def test_checks_catch_common_problems():

@@ -8,7 +8,7 @@ each stage reads the previous stage's model from JSON and writes its own.
 
 from __future__ import annotations
 
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field
 
@@ -96,6 +96,8 @@ class Concept(BaseModel):
     territory: Territory
     hook: str  # what happens in the first ~1.5s
     rationale: str
+    detail: dict[str, Any] = Field(default_factory=dict)  # full whats-good concept JSON
+    critique: dict[str, Any] = Field(default_factory=dict)  # whats-good concept critique + score
 
 
 class Shot(BaseModel):
@@ -111,6 +113,8 @@ class Shot(BaseModel):
     palette: list[str] = Field(default_factory=list)
     reference_asset_ids: list[str] = Field(default_factory=list)
     overlay_text: str | None = None  # added in post, never generated in-video
+    finishing: str | None = None  # finishing-layer work in post: type, end frame, compositing a
+    # real UI screenshot (by asset id). Never asked of the image/video model.
     audio: str = ""
     transition_out: str = "cut"
     continuity_anchors: list[str] = Field(default_factory=list)
@@ -118,7 +122,7 @@ class Shot(BaseModel):
 
 class Storyboard(BaseModel):
     concept: Concept
-    aspect_ratio: Literal["16:9", "9:16", "1:1"] = "9:16"
+    aspect_ratio: Literal["16:9", "9:16", "1:1"] = "16:9"  # whats-good spec: 16:9, 1080p
     music_brief: str = ""
     shots: list[Shot]
     scores: dict[str, float] = Field(default_factory=dict)
@@ -162,3 +166,5 @@ class FinalVideo(BaseModel):
     path: str
     duration_s: float
     storyboard_title: str
+    contact_sheet: str | None = None
+    critique: dict[str, Any] = Field(default_factory=dict)  # whats-good "final" stage + score
