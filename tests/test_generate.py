@@ -69,3 +69,32 @@ def test_keyframe_gate_renders_only_the_winner(tmp_path, monkeypatch):
     videos = [a for app, a in calls if app == generate.VIDEO_MODEL]
     assert len(videos) == 1 and videos[0]["duration"] == 3  # c2-s1 only; s2 is a zoom
     assert [c.shot_id for c in out.clips] == ["c2-s1", "c2-s2"]
+
+
+def test_prewarmed_keyframes_are_reused(tmp_path, monkeypatch):
+    enhanced = EnhancedBrief(brief=Brief(slug="x", name="x", description="d", raw="r"),
+                             brand_summary="s", brand_kit=BrandKit(), products=[], objective="o",
+                             audience="a")
+    board = _board("c1")
+    image_calls = []
+
+    def run(app, args):
+        image_calls.append(app)
+        return {"images": [{"url": "https://fal/k.jpg"}]}
+
+    def download(url, dest):
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(b"jpg")
+        return dest
+
+    monkeypatch.setattr(fal, "run", run)
+    monkeypatch.setattr(fal, "download", download)
+    ctx = RunContext.create("x", "b", run_dir=tmp_path / "run")
+    generate.prewarm(board, enhanced, ctx)
+    assert len(image_calls) == 2
+    keyframes = generate._keyframes([board], generate._RefUploads(enhanced), ctx)
+    assert len(image_calls) == 2 and set(keyframes) == {"c1-s1", "c1-s2"}  # all cache hits
+    changed = board.model_copy(update={"shots": [board.shots[0].model_copy(update={"keyframe_prompt": "new"}),
+                                                 board.shots[1]]})
+    generate._keyframes([changed], generate._RefUploads(enhanced), ctx)
+    assert len(image_calls) == 3  # only the changed shot re-renders

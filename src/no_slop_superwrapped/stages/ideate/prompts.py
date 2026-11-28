@@ -17,12 +17,12 @@ How shots get made (hard constraints; nothing else exists in this pipeline):
   near-static beat
 """
 
-CONCEPTS = """\
-Mode 1: Ideate. Write {n} concepts for a 15-20 second brand film, one per sampled
-constraint set below, in the concept schema (concept_id "c1".."c{n}", in the same order as
-the constraints). Commit fully to each constraint set; you may reject one only if it clashes
-with the brand's assets, and then say why in `risks` and still write your best concept for
-it. Apply the craft library as you write.
+CONCEPT = """\
+Mode 1: Ideate. Write one concept for a 15-20 second brand film, in the concept schema,
+with concept_id "{concept_id}", for the sampled constraint set below. Other concepts are
+being written in parallel for other constraint sets, so commit fully to this one. You may
+reject the set only if it clashes with the brand's assets; then say why in `risks` and still
+write your best concept for it. Apply the craft library as you write.
 
 {pipeline}
 

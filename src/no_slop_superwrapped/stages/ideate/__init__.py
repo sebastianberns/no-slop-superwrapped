@@ -50,12 +50,14 @@ def run(enhanced: EnhancedBrief, ctx: RunContext) -> StoryboardSet:
 
 def _develop(concept: Concept, enhanced: EnhancedBrief, asset_ids: set[str],
              ctx: RunContext) -> Storyboard:
-    board = steps.develop(concept, enhanced, ctx)
+    board = checks.autofix(steps.develop(concept, enhanced, ctx), asset_ids)
     findings = checks.check(board, asset_ids)
-    if findings:
-        revised = steps.revise(board, findings, asset_ids, ctx)
+    if findings:  # only judgement problems are left after autofix
+        revised = checks.autofix(steps.revise(board, findings, asset_ids, ctx), asset_ids)
         if len(checks.check(revised, asset_ids)) <= len(findings):
             board = revised
+    if ctx.on_storyboard:
+        ctx.on_storyboard(board, enhanced)
     return board.model_copy(update={
         "scores": {"concept": concept.critique.get("weighted_total", 0.0)},
         "critique_notes": [f"concept verdict: {concept.critique.get('verdict')}",

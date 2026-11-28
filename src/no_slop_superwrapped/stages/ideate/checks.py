@@ -67,3 +67,50 @@ def check(board: Storyboard, asset_ids: set[str] | None = None) -> list[str]:
         if BACK_REFERENCE.search(s.keyframe_prompt):
             findings.append(f"[model-feasible] {s.id} keyframe_prompt refers to another shot; make it standalone")
     return findings
+
+
+def autofix(board: Storyboard, asset_ids: set[str] | None = None) -> Storyboard:
+    """Fix the mechanical problems in code so they don't cost an LLM revision round:
+    unknown asset ids, extra near-static shots, shot/hook/total durations, hook purpose.
+    Judgement problems (copy, stock phrases, infeasible prompts, shot count) are left for
+    check() to report."""
+    asset_ids = asset_ids or set()
+    shots = []
+    kenburns_seen = False
+    for i, s in enumerate(board.shots):
+        update = {"reference_asset_ids": [a for a in s.reference_asset_ids if a in asset_ids]}
+        if s.render == "image_kenburns":
+            if kenburns_seen:
+                update["render"] = "i2v"
+            kenburns_seen = True
+        if i == 0:
+            update["purpose"] = "hook"
+        shots.append(s.model_copy(update=update))
+    if not shots:
+        return board
+    shots = _fit_durations(shots)
+    return board.model_copy(update={"shots": shots})
+
+
+def _fit_durations(shots):
+    """Clamp each shot to its bounds (hook ≤ MAX_HOOK), then scale the rest so the total
+    lands in MIN_TOTAL..MAX_TOTAL, keeping the storyboard's relative rhythm."""
+    def bounds(i):
+        return MIN_SHOT, (MAX_HOOK if i == 0 else MAX_SHOT)
+
+    d = [min(max(s.duration_s, bounds(i)[0]), bounds(i)[1]) for i, s in enumerate(shots)]
+    total = sum(d)
+    if not MIN_TOTAL <= total <= MAX_TOTAL:
+        target = MIN_TOTAL if total < MIN_TOTAL else MAX_TOTAL
+        for _ in range(10):  # scale the shots that still have room; re-clamp
+            free = [i for i in range(len(d)) if (d[i] < bounds(i)[1] if total < target else d[i] > bounds(i)[0])]
+            room = sum(d[i] for i in free)
+            if not free or room == 0:
+                break
+            k = 1 + (target - total) / room
+            for i in free:
+                d[i] = min(max(d[i] * k, bounds(i)[0]), bounds(i)[1])
+            total = sum(d)
+            if abs(total - target) < 0.05:
+                break
+    return [s.model_copy(update={"duration_s": round(x, 2)}) for s, x in zip(shots, d)]
