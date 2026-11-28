@@ -26,15 +26,18 @@ PASS_SCORE = 8.0
 
 
 def run(enhanced: EnhancedBrief, ctx: RunContext) -> StoryboardSet:
-    store = load_store()
     with ctx.tracer.step("ideate.sample_territories", inputs={"seed": ctx.seed}) as step:
         terrs = territories.sample(ctx.rng, N_CONCEPTS)
         step.outputs = {"territories": [t.model_dump() for t in terrs]}
 
     if ctx.dry_run:
-        return _dummy(enhanced, terrs, store, ctx)
+        return _dummy(enhanced, terrs, load_store(), ctx)
 
-    strategy = steps.distill(enhanced, ctx)
+    # the "what's good" skill and distill don't depend on each other: run them together
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        store_f = pool.submit(load_store, enhanced, ctx)
+        strategy_f = pool.submit(steps.distill, enhanced, ctx)
+        store, strategy = store_f.result(), strategy_f.result()
     concepts = steps.diverge(strategy, terrs, store, ctx)
     ranked = steps.judge(concepts, strategy, store, ctx)
     kept = ranked[:KEEP]
