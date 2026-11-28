@@ -15,3 +15,6 @@ build/
 
 # Secrets
 .env
+
+# Intermediate per-shot renders (keep final.mp4, keyframes, traces)
+outputs/**/clips/

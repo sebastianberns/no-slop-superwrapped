@@ -1,0 +1,32 @@
+{
+  "brief": {
+    "slug": "04-granola",
+    "name": "Granola",
+    "url": "https://www.granola.ai",
+    "description": "An AI notepad for people in back-to-back meetings. It transcribes audio straight from your device without joining the call as a bot, then expands your rough jotted notes into structured meeting summaries you can query later.",
+    "raw": "# Granola\n\nURL: https://www.granola.ai\n\nAn AI notepad for people in back-to-back meetings. It transcribes audio straight from your device without joining the call as a bot, then expands your rough jotted notes into structured meeting summaries you can query later.\n"
+  },
+  "brand_summary": "An AI notepad for people in back-to-back meetings. It transcribes audio straight from your device without joining the call as a bot, then expands your rough jotted notes into structured meeting summaries you can query later.",
+  "brand_kit": {
+    "palette": [],
+    "typography": [],
+    "voice": "",
+    "visual_signatures": [],
+    "dos": [],
+    "donts": []
+  },
+  "products": [
+    {
+      "name": "Granola",
+      "description": "An AI notepad for people in back-to-back meetings. It transcribes audio straight from your device without joining the call as a bot, then expands your rough jotted notes into structured meeting summaries you can query later.",
+      "key_features": [],
+      "asset_ids": []
+    }
+  ],
+  "objective": "Drive awareness and desire for the product (inferred: brief states none)",
+  "audience": "Inferred from brand positioning (brief states none)",
+  "assets": [],
+  "assumptions": [
+    "dry-run: objective and audience are placeholders"
+  ]
+}

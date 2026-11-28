@@ -1,0 +1,32 @@
+{
+  "brief": {
+    "slug": "01-ep-133",
+    "name": "Teenage Engineering EP-133 K.O. II",
+    "url": "https://teenage.engineering/products/ep-133",
+    "description": "A portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.",
+    "raw": "# Teenage Engineering EP-133 K.O. II\n\nURL: https://teenage.engineering/products/ep-133\n\nA portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.\n"
+  },
+  "brand_summary": "A portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.",
+  "brand_kit": {
+    "palette": [],
+    "typography": [],
+    "voice": "",
+    "visual_signatures": [],
+    "dos": [],
+    "donts": []
+  },
+  "products": [
+    {
+      "name": "Teenage Engineering EP-133 K.O. II",
+      "description": "A portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.",
+      "key_features": [],
+      "asset_ids": []
+    }
+  ],
+  "objective": "Drive awareness and desire for the product (inferred: brief states none)",
+  "audience": "Inferred from brand positioning (brief states none)",
+  "assets": [],
+  "assumptions": [
+    "dry-run: objective and audience are placeholders"
+  ]
+}

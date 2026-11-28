@@ -21,6 +21,17 @@ image-to-video), so you plan for what those models do well:
   added in post
 - avoid hand close-ups doing fine manipulation, crowds, long continuous action, and
   anything that needs a character to look identical across shots without a reference
+
+How shots get made (hard constraints, nothing else exists in the pipeline):
+- every shot is rendered independently by fal: one keyframe image from keyframe_prompt
+  (optionally conditioned on brand reference images), then one video clip from that
+  image and motion_prompt
+- the edit only cuts clips together in order and adds overlay text, music and sound.
+  There is no compositing, After Effects, masking, frame editing, reusing or repeating
+  another shot's render, speed ramps or split screens. If an idea needs those, change
+  the idea so a single generated clip can carry it.
+- most shots must have real motion (render "i2v"); "image_kenburns" is for at most one
+  near-static beat
 """
 
 DISTILL = """\
@@ -94,9 +105,11 @@ Rules for the storyboard:
   that element appears (e.g. "matte orange EP-133 with grey rubber pads").
 - render: "i2v" by default, "image_kenburns" for a near-static beat, "t2v" only when no
   keyframe is needed.
-- reference_asset_ids: brand asset ids from the brief to condition on, where relevant.
-- overlay_text: at most one short line per shot, null when silence is stronger. Words
-  must fit roughly 0.3 seconds per word of the shot's duration.
+- reference_asset_ids: only ids that appear in the brand assets list below; an empty list
+  if there are none. Never invent ids.
+- overlay_text: the literal words shown on screen and nothing else: no timecodes,
+  styling or production notes. At most one short line per shot, null when silence is
+  stronger. Words must fit roughly 0.3 seconds per word of the shot's duration.
 - audio: the sound or voiceover for this shot.
 - palette: hex colours drawn from the brand kit.
 - shot ids: "s1", "s2", ... in order.
@@ -143,7 +156,9 @@ works (especially: {strongest}). Return the complete revised storyboard, followi
 same storyboard rules as before:
 - 3-6 shots of 1.5-6 seconds each, 15-20 seconds total, shot 1 a hook of at most 3 seconds
 - standalone keyframe prompts with continuity anchors repeated word-for-word
-- words only in overlay_text, roughly 0.3 seconds per word
+- words only in overlay_text (literal on-screen words), roughly 0.3 seconds per word
+- each shot is one independently generated clip: no compositing, reuse of other renders
+  or post effects; reference_asset_ids only from: {asset_ids}
 
 <issues>
 {issues}

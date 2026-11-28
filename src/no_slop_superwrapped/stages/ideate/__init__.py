@@ -4,7 +4,7 @@
         → for each kept concept, in parallel: develop → [critique → revise] ⟲
 
 The critique loop stops when a storyboard passes (score ≥ PASS_SCORE and no automated
-findings) or after MAX_REVISIONS; the best-scoring version is kept, not the last one.
+findings) or after MAX_REVISIONS (default 1); the best-scoring version is kept, not the last one.
 Final storyboards are ranked by critique score; generate renders the first.
 """
 
@@ -21,7 +21,7 @@ from .models import Strategy
 
 N_CONCEPTS = int(os.environ.get("NOSLOP_N_CONCEPTS", 6))
 KEEP = int(os.environ.get("NOSLOP_KEEP", 2))
-MAX_REVISIONS = int(os.environ.get("NOSLOP_MAX_REVISIONS", 2))
+MAX_REVISIONS = int(os.environ.get("NOSLOP_MAX_REVISIONS", 1))
 PASS_SCORE = 8.0
 
 
@@ -60,15 +60,16 @@ def _develop_and_refine(concept: Concept, judge_score: float, strategy: Strategy
                         enhanced: EnhancedBrief, store: GoodnessStore,
                         ctx: RunContext) -> Storyboard:
     board = steps.develop(concept, strategy, enhanced, ctx)
+    asset_ids = {a.id for a in enhanced.assets}
     best: tuple[float, Storyboard, list[str]] | None = None
     for round_ in range(MAX_REVISIONS + 1):
-        crit, findings, score = steps.critique(board, strategy, store, ctx, round_)
+        crit, findings, score = steps.critique(board, strategy, store, ctx, round_, asset_ids)
         notes = [f"[{i.shot_id or 'film'}] {i.problem}" for i in crit.issues] + findings
         if best is None or score > best[0]:
             best = (score, board, notes)
         if (score >= PASS_SCORE and not findings) or round_ == MAX_REVISIONS:
             break
-        board = steps.revise(board, crit, findings, ctx, round_ + 1)
+        board = steps.revise(board, crit, findings, ctx, round_ + 1, asset_ids)
     score, board, notes = best
     return board.model_copy(update={
         "scores": {"judge": judge_score, "critique": score},

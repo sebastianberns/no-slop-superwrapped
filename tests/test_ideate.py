@@ -128,3 +128,21 @@ def test_checks_catch_common_problems():
     for tag in ["[duration] total", "[structure]", "[hook-first]", "[reading-time]",
                 "[no-stock-phrasing]", "standalone", "s2 is 8"]:
         assert tag in text, tag
+
+
+def test_checks_catch_pipeline_infeasible_shots():
+    from no_slop_superwrapped.contracts import Concept, Storyboard, Territory
+    c = Concept(id="c1", title="t", logline="l", hook="h", rationale="r",
+                territory=Territory(format="f", tone="t", structure="s"))
+    mk = lambda i, **kw: Shot(**{"id": f"s{i}", "duration_s": 4, "keyframe_prompt": "k",
+                                 "purpose": "hook" if i == 1 else "build",
+                                 "motion_prompt": "m", **kw})
+    board = Storyboard(concept=c, shots=[
+        mk(1, render="image_kenburns", reference_asset_ids=["made-up"]),
+        mk(2, render="image_kenburns", overlay_text="14.0s: hi"),
+        mk(3, motion_prompt="composite the real product in After Effects"),
+        mk(4),
+    ])
+    text = "\n".join(checks.check(board, {"logo"}))
+    for tag in ["near-static", "unknown assets", "timecodes", "composite"]:
+        assert tag in text, tag

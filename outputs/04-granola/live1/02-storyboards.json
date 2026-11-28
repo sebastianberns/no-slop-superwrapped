@@ -1,0 +1,472 @@
+{
+  "enhanced": {
+    "brief": {
+      "slug": "04-granola",
+      "name": "Granola",
+      "url": "https://www.granola.ai",
+      "description": "An AI notepad for people in back-to-back meetings. It transcribes audio straight from your device without joining the call as a bot, then expands your rough jotted notes into structured meeting summaries you can query later.",
+      "raw": "# Granola\n\nURL: https://www.granola.ai\n\nAn AI notepad for people in back-to-back meetings. It transcribes audio straight from your device without joining the call as a bot, then expands your rough jotted notes into structured meeting summaries you can query later.\n"
+    },
+    "brand_summary": "An AI notepad for people in back-to-back meetings. It transcribes audio straight from your device without joining the call as a bot, then expands your rough jotted notes into structured meeting summaries you can query later.",
+    "brand_kit": {
+      "palette": [],
+      "typography": [],
+      "voice": "",
+      "visual_signatures": [],
+      "dos": [],
+      "donts": []
+    },
+    "products": [
+      {
+        "name": "Granola",
+        "description": "An AI notepad for people in back-to-back meetings. It transcribes audio straight from your device without joining the call as a bot, then expands your rough jotted notes into structured meeting summaries you can query later.",
+        "key_features": [],
+        "asset_ids": []
+      }
+    ],
+    "objective": "Drive awareness and desire for the product (inferred: brief states none)",
+    "audience": "Inferred from brand positioning (brief states none)",
+    "assets": [],
+    "assumptions": [
+      "dry-run: objective and audience are placeholders"
+    ]
+  },
+  "storyboards": [
+    {
+      "concept": {
+        "id": "c6",
+        "title": "Crumbs to a Feast",
+        "logline": "Claymation. Two clay people chat across a tiny table while three wobbly clay crumbs sit on the cream laptop beside them, plainly not enough to be notes. Then the crumbs swell and roll out into a long cream clay ribbon that spills joyfully across the table, and the two people never stop talking.",
+        "territory": {
+          "format": "stop-motion / claymation",
+          "tone": "playful",
+          "structure": "transformation (before → after)",
+          "emotional_arc": "tension → release"
+        },
+        "hook": "0-1.5s: a stop-motion clay set with a cream clay tabletop and a cream clay laptop with its lid closed flat. On the lid sit three tiny dark-brown clay crumbs. A little green clay mug sits beside them. Two chunky clay figures chat at the table edge. Overlay, dark: '2 people. 0 bots.'",
+        "rationale": "Claymation makes 'small becoming full' tactile and funny. Before and after are one physical transformation, crumbs into a feast. Tension comes from the crumbs wobbling in shot 2 as if about to roll away, which is the anxiety of thin notes. Release comes when they puff up and unroll in shot 3. The figures chatting throughout shows presence without any stressed-worker cliché. The granola-crumb wordplay is ownable to this brand alone.\nPayoff: Shot 5: a wide shot of the whole clay table. A long cream clay ribbon is draped off the edge and pooling on the floor with a green clay tab at its end, and the two figures are still chatting, unbothered. Overlay: dark 'you made crumbs.' then lighter 'granola made the meal.' and the wordmark.\nProduct role: The three dark crumbs are the user's sparse fragments, with overlay labels 'pricing??', 'Dan, 2 eng' and 'ship fri'. They are the 'before'. The 'after' is the cream ribbon, lighter in colour and much bigger, rolling out from them: Granola's full structured notes, with lighter overlay lines ('Decision: ship Friday. Owner: Dan.'). Two-tone dark-crumb/cream-ribbon is the product's two-inks distinction in clay. The opening counter and the undisturbed figures land the no-bot truth.\nRisks: AI 'claymation' can drift into glossy 3D render; prompt 'handmade plasticine, visible thumbprints, stepped stop-motion frame rate, matte'.; Clay ribbon unrolling may morph unpredictably; keep it a single unfurl in one direction in one clip.; Clay figures' mouths may warp when 'talking'; use simple head bobs and body tilts instead of lip motion.; The tiny crumbs may vanish or multiply between shots; frame them large in shots 1-2 and let the ribbon take over after."
+      },
+      "aspect_ratio": "9:16",
+      "music_brief": "Playful handmade chamber pop at 104 BPM: dry pizzicato strings, wooden marimba, a soft felt-piano bass and brushed snare. s1: light pizzicato pulse under room tone and the murmur of two people chatting. s2: music thins to a single hesitant marimba note repeating while the crumbs wobble, creating tension. s3: on the first frame of the unroll, the full arrangement lands warmly with a rising marimba run that follows the ribbon. s4: it settles into a bouncy groove. s5: the groove resolves on a cadence as the overlay lands. s6: one closing marimba tap and a soft clay 'pat', then silence. It must work with sound off; nothing narrative depends on the audio.",
+      "shots": [
+        {
+          "id": "c6-s1",
+          "duration_s": 2.5,
+          "purpose": "hook",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. A cream clay tabletop fills the lower half of frame against a warm oatmeal felt backdrop. On the table sits a closed cream clay laptop with its lid shut flat, and on the lid rest three tiny dark-brown clay crumbs, lumpy and uneven, clearly visible. A small green clay mug sits beside the laptop. Behind the table, two chunky clay figures sit facing each other mid-conversation: one terracotta clay figure in a mustard clay sweater and one slate-blue clay figure in a charcoal clay sweater. Both have simple dot eyes and no mouths, and their stubby arms are raised mid-gesture. Soft warm key light from upper left, gentle soft shadows, slightly high three-quarter angle, 50mm macro lens, shallow depth of field. Palette is cream, oatmeal, dark brown, terracotta, slate blue and one green accent. No text, no logos, no screens.",
+          "motion_prompt": "Stepped stop-motion frame rate at 12fps. The two clay figures chat with small head bobs and body tilts toward each other, and the terracotta figure waves a stubby arm. No lip movement. The three crumbs stay still. The camera makes a very slow push-in toward the laptop lid.",
+          "framing": "Medium-wide of the whole tabletop with figures behind. The laptop and crumbs sit in the lower-centre third.",
+          "camera": "slow push-in",
+          "lighting": "Soft warm key from upper left, gentle fill, matte surfaces, no specular gloss",
+          "palette": [
+            "#F3EBDD",
+            "#D9CBB4",
+            "#3B2A1E",
+            "#C4673F",
+            "#5C7A99",
+            "#4F8A3C"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "2 people. 0 bots.",
+          "audio": "Warm room tone, muffled friendly murmur of two voices chatting (unintelligible), light pizzicato pulse begins",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "handmade matte plasticine claymation, visible thumbprints",
+            "cream clay tabletop",
+            "warm oatmeal felt backdrop",
+            "closed cream clay laptop",
+            "three tiny dark-brown clay crumbs",
+            "small green clay mug",
+            "terracotta clay figure in a mustard clay sweater",
+            "slate-blue clay figure in a charcoal clay sweater"
+          ]
+        },
+        {
+          "id": "c6-s2",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Low macro close-up on the lid of a closed cream clay laptop resting on a cream clay tabletop. On the lid sit three tiny dark-brown clay crumbs, lumpy and uneven, spaced apart and framed large in the centre of frame, one of them perched near the lid's front edge. A small green clay mug sits soft-focus at the right edge of frame. In the deep background, out of focus, are the blurred shapes of a terracotta clay figure in a mustard clay sweater and a slate-blue clay figure in a charcoal clay sweater against a warm oatmeal felt backdrop. Soft warm key light from upper left, crisp small shadows under each crumb, 100mm macro lens, very shallow depth of field. Palette is cream, oatmeal, dark brown and one green accent. No text, no logos, no screens.",
+          "motion_prompt": "Stepped stop-motion frame rate at 12fps. The three dark-brown crumbs wobble and rock nervously in place, and the one near the edge tips toward the drop as if about to roll off, then rocks back. The background figures bob gently out of focus. The camera is locked-off.",
+          "framing": "Macro close-up, crumbs large and central",
+          "camera": "locked-off",
+          "lighting": "Soft warm key from upper left, small crisp contact shadows, matte clay",
+          "palette": [
+            "#F3EBDD",
+            "#D9CBB4",
+            "#3B2A1E",
+            "#4F8A3C"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "pricing?? · Dan, 2 eng · ship fri",
+          "audio": "Music thins to one hesitant repeating marimba note. Tiny clay tick-tick sounds as the crumbs rock.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "handmade matte plasticine claymation, visible thumbprints",
+            "cream clay tabletop",
+            "warm oatmeal felt backdrop",
+            "closed cream clay laptop",
+            "three tiny dark-brown clay crumbs",
+            "small green clay mug",
+            "terracotta clay figure in a mustard clay sweater",
+            "slate-blue clay figure in a charcoal clay sweater"
+          ]
+        },
+        {
+          "id": "c6-s3",
+          "duration_s": 4.0,
+          "purpose": "product",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Close-up from a low three-quarter angle on the lid of a closed cream clay laptop on a cream clay tabletop. On the lid sits a fat, tightly rolled coil of long cream clay ribbon, like a rolled-up scroll, with three tiny dark-brown clay crumbs pressed into its outer loose end. The loose end points toward the camera and the front edge of the laptop. A small green clay mug sits to the right. The background is a warm oatmeal felt backdrop with soft out-of-focus clay figures. Soft warm key light from upper left, gentle shadows, 85mm macro lens, shallow depth of field. Palette is cream, oatmeal, dark brown and one green accent. No text, no logos, no screens.",
+          "motion_prompt": "Stepped stop-motion frame rate at 12fps. The cream clay coil unrolls in one single direction toward the camera, flattening into a long cream clay ribbon that slides off the front of the laptop and runs across the tabletop. The three dark crumbs ride along on the leading end. It is one continuous unfurl with no morphing. The camera makes a slow dolly back to follow the ribbon's growth.",
+          "framing": "Close-up opening to medium as the ribbon extends toward the lens",
+          "camera": "slow dolly back",
+          "lighting": "Soft warm key from upper left, matte clay, soft shadow under the unrolling ribbon",
+          "palette": [
+            "#F3EBDD",
+            "#D9CBB4",
+            "#3B2A1E",
+            "#4F8A3C"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "Decision: ship Friday. Owner: Dan.",
+          "audio": "Full arrangement lands with a rising marimba run. A soft squishy clay roll sound follows the ribbon.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "handmade matte plasticine claymation, visible thumbprints",
+            "cream clay tabletop",
+            "warm oatmeal felt backdrop",
+            "closed cream clay laptop",
+            "three tiny dark-brown clay crumbs",
+            "small green clay mug",
+            "long cream clay ribbon"
+          ]
+        },
+        {
+          "id": "c6-s4",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Medium shot at table height of two chunky clay figures sitting at a cream clay tabletop, facing each other mid-conversation: a terracotta clay figure in a mustard clay sweater on the left and a slate-blue clay figure in a charcoal clay sweater on the right. Both have simple dot eyes and no mouths. Between them in the foreground, a long cream clay ribbon snakes across the tabletop in loose loops, and a small green clay mug sits near the slate-blue figure. The background is a warm oatmeal felt backdrop. Soft warm key light from upper left, gentle shadows, 50mm lens, moderate depth of field. Palette is cream, oatmeal, terracotta, mustard, slate blue and one green accent. No text, no logos, no screens.",
+          "motion_prompt": "Stepped stop-motion frame rate at 12fps. The figures keep chatting with head bobs and body tilts, ignoring the ribbon. The slate-blue figure lifts the green mug slightly with a stubby arm and sets it down. No lip movement. The cream ribbon nudges a little further across the foreground. The camera makes a slow orbit a few degrees to the right.",
+          "framing": "Medium two-shot at table height, ribbon loops in the foreground",
+          "camera": "slow orbit right",
+          "lighting": "Soft warm key from upper left, gentle fill, matte clay",
+          "palette": [
+            "#F3EBDD",
+            "#D9CBB4",
+            "#C4673F",
+            "#D9A441",
+            "#5C7A99",
+            "#4F8A3C"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "nobody joined the call.",
+          "audio": "Bouncy groove continues with the friendly two-voice murmur and a soft clay clink of the mug",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "handmade matte plasticine claymation, visible thumbprints",
+            "cream clay tabletop",
+            "warm oatmeal felt backdrop",
+            "small green clay mug",
+            "terracotta clay figure in a mustard clay sweater",
+            "slate-blue clay figure in a charcoal clay sweater",
+            "long cream clay ribbon"
+          ]
+        },
+        {
+          "id": "c6-s5",
+          "duration_s": 4.5,
+          "purpose": "payoff",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Wide shot of the whole miniature scene. A cream clay tabletop on stubby clay legs sits in the upper half of frame, with a closed cream clay laptop and a small green clay mug on it. A long cream clay ribbon runs from the laptop across the table, drapes over the front edge and pools in generous loose folds on a pale oatmeal clay floor in the lower half of frame, ending in a small green clay tab. Two chunky clay figures, a terracotta clay figure in a mustard clay sweater and a slate-blue clay figure in a charcoal clay sweater, sit at the table chatting, unbothered. The background is a warm oatmeal felt backdrop. Soft warm key light from upper left, gentle long shadows, 35mm lens, deep depth of field, slightly high angle. Palette is cream, oatmeal, terracotta, slate blue and one green accent. No text, no logos, no screens.",
+          "motion_prompt": "Stepped stop-motion frame rate at 12fps. The two figures keep chatting with small head bobs and tilts. The last fold of cream ribbon settles onto the floor pile with a tiny flop. The camera makes a slow tilt down from the table to the pooled ribbon and green tab.",
+          "framing": "Wide, full set. The ribbon's pool and green tab dominate the lower half.",
+          "camera": "slow tilt down",
+          "lighting": "Soft warm key from upper left, gentle long shadows, matte clay",
+          "palette": [
+            "#F3EBDD",
+            "#D9CBB4",
+            "#3B2A1E",
+            "#C4673F",
+            "#5C7A99",
+            "#4F8A3C"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "you made crumbs. granola made the meal.",
+          "audio": "Groove resolves on a warm cadence. A soft clay flop as the ribbon settles, with the murmur of chat continuing.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "handmade matte plasticine claymation, visible thumbprints",
+            "cream clay tabletop",
+            "warm oatmeal felt backdrop",
+            "closed cream clay laptop",
+            "small green clay mug",
+            "terracotta clay figure in a mustard clay sweater",
+            "slate-blue clay figure in a charcoal clay sweater",
+            "long cream clay ribbon",
+            "small green clay tab"
+          ]
+        },
+        {
+          "id": "c6-s6",
+          "duration_s": 2.0,
+          "purpose": "endcard",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Top-down macro close-up of the end of a long cream clay ribbon lying in soft folds on a pale oatmeal clay floor, finished with a small green clay tab. The ribbon and tab sit in the lower third, leaving wide calm empty cream space in the upper two thirds. Soft warm key light from upper left, gentle soft shadows in the folds, 100mm macro lens, even focus. Palette is cream, oatmeal and one green accent. No text, no logos.",
+          "motion_prompt": "Near-static. A very slow push-in toward the green clay tab.",
+          "framing": "Top-down macro, generous negative space above for the wordmark",
+          "camera": "very slow push-in",
+          "lighting": "Soft warm key from upper left, matte clay, soft fold shadows",
+          "palette": [
+            "#F3EBDD",
+            "#D9CBB4",
+            "#4F8A3C"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "granola",
+          "audio": "A single closing marimba tap and a soft clay pat, then silence",
+          "transition_out": "end",
+          "continuity_anchors": [
+            "handmade matte plasticine claymation, visible thumbprints",
+            "long cream clay ribbon",
+            "small green clay tab"
+          ]
+        }
+      ],
+      "scores": {
+        "judge": 6.67,
+        "critique": 6.22
+      },
+      "critique_notes": [
+        "[c6-s1] The no-bot truth is the brand's spine, but the hook shows two figures talking in person. Nobody would expect a bot at a table, so '0 bots' has no visual tension and s4's 'nobody joined the call' contradicts the image, since there is no call.",
+        "[c6-s1] The laptop is closed flat in every shot. A shut laptop with crumbs on the lid reads as someone eating at their desk, not as the user's own notes, and it implies the notepad isn't even in use.",
+        "[c6-s3] The transformation is skipped. s2 ends on three loose crumbs, and s3 opens on a fully formed fat coil with the crumbs pressed into it. The magic moment, crumbs becoming notes, happens in the cut.",
+        "[film] Cream ribbon on cream table, on a cream laptop, pooling on a pale oatmeal floor. In s3, s4, s5 and s6 the hero object has almost no tonal separation.",
+        "[c6-s4] The slate-blue figure lifting and setting down the mug is a fine-manipulation action that models fuse or melt. The figures also recur across s1, s4 and s5 with empty reference_asset_ids, which invites drift in sweater colour, body shape and eyes.",
+        "[c6-s5] The 'you made crumbs. granola made the meal.' payoff carries the two-ink idea, but both lines share one 4.5s shot during a tilt. The lighter second line also risks disappearing on a cream ribbon pool.",
+        "[c6-s5] The pun is slightly muddled. Granola is itself crumbs, so 'you made crumbs / granola made the meal' half-undercuts itself. The film also never says what the product is.",
+        "[c6-s2] Three tiny crumbs that each wobble independently, with one tipping toward the edge, is exactly the kind of small-object motion that multiplies or vanishes in i2v."
+      ]
+    },
+    {
+      "concept": {
+        "id": "c5",
+        "title": "Nothing Is Watching",
+        "logline": "An extreme macro study of an ordinary laptop in low raking light. Three slow, tense close-ups prove what isn't there (no recording light, no extra listener, no announcement), building to a single peak as the lid opens and warm cream light floods the aluminium.",
+        "territory": {
+          "format": "macro product study",
+          "tone": "tense",
+          "structure": "escalating list of three",
+          "emotional_arc": "slow build to a single peak"
+        },
+        "hook": "0-1.5s: an extreme macro of a laptop webcam lens, a tiny black glass eye in a matte aluminium bezel. The lens is completely dark, with no indicator light. Raking cream-coloured side light picks out a speck of dust. Overlay, dark, small: 'no recording light.'",
+        "rationale": "Bot notetakers made meetings feel surveilled. This film turns that into a tense close inspection that keeps finding nothing watching. The escalating list builds tension through slower push-ins, darker light and longer holds, as if waiting for a bot to appear, until the single peak of warm light. Showing the mic grille as the source makes the device-side capture visible without any UI. A competitor whose product is an extra participant could not run this film.\nPayoff: Shot 4: a macro of the laptop's front edge as the lid slowly lifts and a warm cream glow (out of focus, no rendered content) washes across the brushed metal. It is the only bright moment in the film. Overlay: dark fragments 'pricing?? Q3 / Dan, 2 eng' then lighter full notes resolving beneath them, and 'it heard everything from right here.' and the wordmark. The tension built from absence releases into proof.\nProduct role: The macros are the product truths at hardware scale. The dark webcam with no light means nothing joined or announced itself. The microphone grille pinholes in shot 2 are literally where Granola listens from, on your own device ('no extra guest.'). The empty space at the edge of the lid in shot 3 ('no announcement.') completes the three. The peak is the small-to-full expansion: dark user fragments and lighter Granola notes appear as the lid opens.\nRisks: Model may add a glowing green or red webcam LED; explicitly prompt 'unlit, dark, no indicator light'.; Macro renders can hallucinate logos or text on hardware; specify 'unbranded, no markings, no logos'.; The screen glow in the peak may render fake UI; keep it a heavily defocused warm light source at an oblique angle.; Very slow push-ins may look static; give each clip a clear slow push-in plus subtle light drift so it reads as i2v motion."
+      },
+      "aspect_ratio": "9:16",
+      "music_brief": "Held breath, then ease. Near-silent minimal score at 60 BPM, built from warm felt room tone. Shots 1-3 are quiet and attentive, not ominous. A soft, warm room-tone bed sits under faint, muffled, unintelligible call voices from laptop speakers (several people talking calmly), so the meeting is audible. A single sustained low felted-piano note hums underneath. There are no ticks, no drones dropping in pitch, no tension sines. On the last 0.3s of shot 3 the call voices stop, leaving full silence into the cut. On the cut into shot 4, one warm felted-piano major chord lands with soft tape-saturated strings easing in beneath it. This is the only melodic moment, and it should feel like relief, like an exhale after the call ends. The chord decays through shot 5 into a quiet room-tone tail under the end card. There is no beat, no risers and no whooshes. The film works fully with sound off. TYPE SPEC (post): one lowercase humanist sans throughout, set small, left-aligned, generous margins. There are two inks only. Ink 1, 'your words', is dark #1E1C19 at full opacity. Ink 2, 'Granola's notes', is lighter warm grey #8C8A85 at the same size, regular weight, set directly beneath Ink 1 lines. Shots 1-3 and the first line of shots 4 and 5 use Ink 1. Expanded lines use Ink 2 and fade in over 0.4s. The single green accent, #4E7A3A, appears only on the Granola wordmark in shot 5 and nowhere else in the film.",
+      "shots": [
+        {
+          "id": "c5-s1",
+          "duration_s": 2.0,
+          "purpose": "hook",
+          "render": "i2v",
+          "keyframe_prompt": "Extreme macro photograph of a laptop webcam lens, a tiny round dark glass eye set in the thin, light bezel of a matte silver-grey unbranded aluminium laptop. The lens glass is deep, unlit black and sits crisp and graphic against the pale, plain metal bezel around it. A large, soft reflection of a cream paper-toned desk fills the curved glass, giving it a warm off-white highlight that wraps around the lens. Warm cream daylight comes from frame left as the key and keeps the whole frame bright and airy. Below the bezel, the cream paper-toned desk falls out of focus into a smooth warm cream field. Vertical 9:16 composition with the lens slightly above centre and a large calm cream area below for small dark text. 100mm macro lens, f/4, razor-thin depth of field, fine bead-blasted metal grain. Palette of warm cream, pale aluminium grey and one dark lens.",
+          "motion_prompt": "Slow, steady push-in toward the dark lens. The cream reflection in the glass slides visibly from left to right as the camera advances. The lens stays dark and unlit throughout.",
+          "framing": "Extreme macro, dark lens upper-centre on light bezel, cream field below",
+          "camera": "Slow push-in",
+          "lighting": "Warm cream daylight key from frame left, bright and soft, cream paper-toned desk reflected in the glass",
+          "palette": [
+            "#F3EDE0",
+            "#FBF8F1",
+            "#C9C6BF",
+            "#1E1C19"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "no bot joined this call.",
+          "audio": "Warm room tone fades up with faint, muffled, calm call voices from the laptop speaker, plus a low felted-piano note.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "matte silver-grey unbranded aluminium laptop",
+            "warm cream daylight",
+            "cream paper-toned desk"
+          ]
+        },
+        {
+          "id": "c5-s2",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Extreme macro photograph of a small microphone grille on the top deck of an open matte silver-grey unbranded aluminium laptop. A neat cluster of tiny drilled pinholes sits in plain, matte, uniform brushed metal, and each hole is a clean dark dot. Warm cream daylight rakes low across the surface from frame left, so every pinhole casts a small crescent shadow. The brushed grain runs diagonally. At the top edge of the frame, the cream paper-toned desk glows softly out of focus beyond the laptop. Vertical 9:16 composition with the pinhole cluster in the lower third and calm metal above. 100mm macro lens, f/5.6, focus plane across the holes. Palette of warm cream, pale aluminium grey and soft dark shadow.",
+          "motion_prompt": "Slow lateral dolly from left to right across the pinholes, parallel to the surface. The crescent shadows slide and shift inside each hole as the camera travels, and the brushed grain streams past.",
+          "framing": "Extreme macro, pinhole cluster lower third, diagonal grain",
+          "camera": "Slow lateral dolly left to right",
+          "lighting": "Low raking warm cream daylight from frame left",
+          "palette": [
+            "#F3EDE0",
+            "#C9C6BF",
+            "#8C8A85",
+            "#1E1C19"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "four people. no fifth guest.",
+          "audio": "Call voices continue softly, someone laughs quietly, and the felted-piano note sustains.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "matte silver-grey unbranded aluminium laptop",
+            "warm cream daylight",
+            "cream paper-toned desk"
+          ]
+        },
+        {
+          "id": "c5-s3",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Soft profile portrait of a woman in her thirties seated at a desk during a video call, seen side-on from her left. Her short dark hair is tucked behind one ear, she wears a plain oatmeal knit sweater and a small earbud, and her expression is calm. Her eyes rest off the screen, looking down and slightly away into the middle distance, as if listening closely. A cool, pale grey-white glow from an open laptop screen just out of frame at the right lights her cheek and jaw. Warm cream daylight from a window behind her softly rims her hair. In the lower right foreground, the back edge of the lid of a matte silver-grey unbranded aluminium laptop is a soft out-of-focus sliver. The background is a softly blurred warm room with a cream paper-toned desk surface. Vertical 9:16 composition with her face in the upper half and quiet space below. 85mm lens, f/2, shallow depth of field, natural skin texture.",
+          "motion_prompt": "Slow push-in toward her profile. She blinks once and gives a small, slow nod while listening. Her gaze stays off the screen.",
+          "framing": "Medium close-up profile, face upper half, laptop lid edge soft in foreground",
+          "camera": "Slow push-in",
+          "lighting": "Cool pale screen glow on her face from frame right, warm cream daylight rim from behind",
+          "palette": [
+            "#E4E4E0",
+            "#F3EDE0",
+            "#B9A68C",
+            "#1E1C19"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "just you, listening.",
+          "audio": "Call voices begin to wrap up, a muffled 'thanks, everyone', then voices stop and leave 0.3s of full silence before the cut.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "matte silver-grey unbranded aluminium laptop",
+            "warm cream daylight",
+            "cream paper-toned desk"
+          ]
+        },
+        {
+          "id": "c5-s4",
+          "duration_s": 6.0,
+          "purpose": "payoff",
+          "render": "i2v",
+          "keyframe_prompt": "Low, desk-level macro photograph of the brushed top deck and front edge of an open matte silver-grey unbranded aluminium laptop. The screen is entirely out of frame above the top edge, so only its glow is present. A soft warm cream glow from the screen above falls across the brushed metal and the cream paper-toned desk in front. The light is gentle but beginning to warm, and the lower frame sits in calm mid-tone shadow. Faint warm cream daylight touches the rounded front edge from frame left. Vertical 9:16 composition with the brushed deck filling the middle of the frame, the front edge crossing the lower third, and open cream-toned space at the bottom for two lines of text. 85mm macro lens, f/2.8, soft focus falloff, fine metal grain. Palette of pale aluminium grey, soft shadow and emerging warm cream.",
+          "motion_prompt": "Locked-off camera, completely still. A warm cream glow from the screen above swells slowly and evenly, washing down across the brushed aluminium and the desk until the whole frame is bright, warm cream and off-white. The metal grain catches the light as it spreads.",
+          "framing": "Desk-level macro, brushed deck centre, front edge lower third, screen out of frame",
+          "camera": "Locked-off",
+          "lighting": "Warm cream screen glow swelling from out of frame above, the film's single colour turn, overtaking the faint daylight",
+          "palette": [
+            "#FBF8F1",
+            "#F3EDE0",
+            "#C9C6BF",
+            "#1E1C19"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "pricing?? Q3\nPricing: hold until the Q3 review.",
+          "audio": "On the cut from silence, a warm felted-piano major chord lands and soft strings ease in. No other sound.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "matte silver-grey unbranded aluminium laptop",
+            "warm cream daylight",
+            "cream paper-toned desk"
+          ]
+        },
+        {
+          "id": "c5-s5",
+          "duration_s": 3.5,
+          "purpose": "endcard",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Low side-profile photograph of an open matte silver-grey unbranded aluminium laptop resting on a cream paper-toned desk. The screen faces away from camera, so only the plain back of the aluminium lid shows. Soft warm cream light spills forward from the screen onto the desk, and warm cream daylight fills the room gently from frame left. Behind it is a softly blurred bright cream wall. Vertical 9:16 composition with the laptop small in the lower third and generous calm cream negative space above for end-card text. 50mm lens, f/2.8, gentle falloff, quiet and still. Palette of warm off-white, cream, pale aluminium grey and soft warm shadow.",
+          "motion_prompt": "Near-static, extremely slow push-in toward the laptop. The warm spill on the desk stays calm and even.",
+          "framing": "Low side profile, laptop lower third, open cream space above",
+          "camera": "Very slow Ken Burns push-in",
+          "lighting": "Warm cream screen spill with soft warm cream daylight fill",
+          "palette": [
+            "#FBF8F1",
+            "#F3EDE0",
+            "#C9C6BF",
+            "#1E1C19"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "no bot joined.\nyour notes did.\nGranola",
+          "audio": "The piano chord decays into soft warm room tone. Nothing else.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "matte silver-grey unbranded aluminium laptop",
+            "warm cream daylight",
+            "cream paper-toned desk"
+          ]
+        }
+      ],
+      "scores": {
+        "judge": 6.97,
+        "critique": 5.32
+      },
+      "critique_notes": [
+        "[c5-s4] The payoff is a locked-off brushed deck slowly getting brighter. Granola, a notepad, is never on screen. The small-to-full expansion is a single line becoming a single line, which shows neither 'complete notes' nor structure. Six seconds of this is the weakest stretch of the film at its most important moment.",
+        "[film] The logline promises low raking light, darkening and tension resolving into 'the only bright moment', but the c5-s1 and c5-s2 prompts say 'bright and airy' and 'warm cream'. The film is cream from frame one, so the c5-s4 release has no contrast. c5-s3 then introduces a cool grey cast that is not the turn.",
+        "[c5-s1] Nothing Granola-specific appears until about 8s. The two-ink type system, the brand's most distinctive asset, is held back for the payoff, and the green only appears on the end card.",
+        "[c5-s2] 'four people. no fifth guest.' over a macro of mic pinholes is unsupported: no people are shown, and the image (where Granola listens from) says something different from the copy. The mic idea is the most Granola-specific visual in the film, and its copy wastes it.",
+        "[c5-s1] A dark webcam with no light reads first as 'camera off / privacy' (Apple, webcam-cover territory), not 'no notetaker in the meeting'. A bot notetaker has nothing to do with your own webcam LED. The 5-word line also has only about 0.5s of slack in a 2.0s shot.",
+        "[c5-s3] The turn from 'during the call' to 'after the call' is carried only by audio ('thanks, everyone', then silence). With sound off, c5-s4 arrives without the viewer knowing the meeting ended, so the notes appear with no cause.",
+        "[c5-s5] 'no bot joined. your notes did.' is a clever-sounding line that doesn't parse (notes can't join a call) and doesn't say what Granola is. The proposition 'scribbles become complete notes' is missing at the moment of brand recall.",
+        "[c5-s4] A locked-off 6s clip whose only event is a light swell is the case where i2v either renders near-static or produces luminance flicker. The concept's 'lid opens' action was also dropped, so the shot has no physical motion.",
+        "[film] Concept and shots have drifted apart. The hook text ('no recording light.'), shot 3 ('lid edge, no announcement'), the lid-opening payoff and 'it heard everything from right here.' are all absent from the shots, and the music brief still references the old structure. Whoever renders and edits will follow conflicting documents."
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "c4",
+      "title": "Just the Two of You",
+      "logline": "One unbroken-feeling orbit around a woman on a late remote call, starting behind her laptop and travelling round to her face as her cofounder tells her something hard. She stops typing, leans in and stays with him, while the room's light turns from cold blue to warm lamp gold.",
+      "territory": {
+        "format": "single continuous transformation",
+        "tone": "tender",
+        "structure": "hook → reveal → payoff",
+        "emotional_arc": "high energy throughout, hard stop"
+      },
+      "hook": "0-1.5s: the camera starts tight behind the back of an open laptop lid (no screen visible) and is already moving fast in a curving dolly. Past the lid edge we glimpse a woman's shoulder in a cream knit and a green ceramic lamp. Overlay, dark: 'he said “can i be honest with you?”'",
+      "rationale": "The insight says bots make people perform. This film shows the cost of that in the most human moment possible: a cofounder being honest. The continuous transformation is one camera journey and one light change across 4 matched shots (behind the laptop, side profile, three-quarter, face), each starting where the last ended. It feels like a single sweep of attention moving from the device to the person. Energy stays high through the speed of the move, and the hard stop lands on her nod. Swap in any bot-based notetaker and the story breaks, because a bot would be in that call.\nPayoff: Shot 4: the orbit completes on her face in warm lamp light. She gives a small, steady nod and her eyes are soft, with her hands out of frame. Overlay: dark 'typed: “co-founder. tired. talk fri.”', then lighter Granola text with the full context ('Raj is considering stepping back. Wants a proper conversation Friday. Agreed: no decisions this week.'). Then 'two people on the call. that's all it needed.' and a hard cut to the wordmark.\nProduct role: Her three typed fragments are all she contributed to the notes. Granola turns them into a complete, careful summary in lighter overlay type. The no-bot truth is the emotional core: a hard, private conversation that could only happen because no Notetaker tile was sitting in the call. The laptop is filmed only from behind or at extreme oblique angles, as a plain object listening from her own desk.\nRisks: Matching camera position and light across separate renders is hard; describe each keyframe at a precise angle on the same orbit and accept a slight lighting step as a 'warming' beat.; Fast orbits can distort the face; keep the face out of the fastest segments and reveal it only in the final, slower segment.; Light transition from blue to gold might flicker; set each shot to a fixed colour temperature that steps warmer, rather than animating the change within a clip.; Emotional expressions can go melodramatic (tears); prompt 'still, attentive, subtle' expression only."
+    },
+    {
+      "id": "c3",
+      "title": "So You Got All That?",
+      "logline": "First-person POV across a desk as Dan talks very fast for a very long time. My notes, shown in overlay, are three useless words, and when Dan asks if I got all that, the twist is that I did, completely, with nobody else listening in.",
+      "territory": {
+        "format": "first-person POV",
+        "tone": "deadpan",
+        "structure": "misdirection then twist",
+        "emotional_arc": "high energy throughout, hard stop"
+      },
+      "hook": "0-1.5s: POV, eye height, across a pale wooden desk. A man in a navy overshirt leans forward and gestures rapidly with both palms mid-sentence. A green pen lies on the cream desk between us. Dark overlay, deadpan: 'dan has been talking for 41 minutes.'",
+      "rationale": "POV puts the viewer in the seat everyone recognises: drowning in someone's monologue and choosing between eye contact and notes. Deadpan copy keeps it wry, which matches the brand voice. Energy stays high through Dan's rapid gesturing and quick POV cuts between his face and the laptop. The twist only works because the notes are the user's own words made whole. A bot-joins-the-call product can't make this joke, because it would be a third presence in the room.\nPayoff: Shot 4: a POV whip pan down to my open laptop. The screen is a soft out-of-focus cream glow at a steep angle with nothing readable. Overlay: my dark 'dan. hiring?? 2' instantly becomes a lighter structured block ('Hiring: 2 engineers by March. Dan owns the job spec. Open question: contractor budget.'). Then 'it was just us in the room.', a hard cut to the wordmark. The deadpan misdirection pays off in a laugh.\nProduct role: The misdirection is that my notes look like failure: overlay reveals only 'dan. hiring?? 2'. The twist is Granola's core truth, those sparse dark fragments expanding into complete lighter notes. The wry closing line covers the no-bot truth, because nobody else and nothing else was in the meeting, only my laptop on the desk.\nRisks: Gesturing hands at mid-distance may warp; keep Dan at medium shot with simple palm-open gestures, not finger detail.; Model may render text or UI on the laptop; keep the screen at an oblique angle, defocused, described as 'blank warm glow'.; POV camera language can drift into floating third-person; specify 'first-person, eye-level, slight handheld' in every shot.; Dan's face must stay consistent across shots 1 and 3; use the same keyframe description, wardrobe and lighting, or a reference image."
+    },
+    {
+      "id": "c1",
+      "title": "Three Calls, Zero Bots",
+      "logline": "Handheld vérité follows one founder at a cluttered kitchen table through three back-to-back calls in under a minute of her morning. Each call gets louder and messier, she types three ugly words per call, never looks down for long, and the film slams shut on a laptop lid before her notes arrive complete.",
+      "territory": {
+        "format": "documentary vérité",
+        "tone": "chaotic",
+        "structure": "escalating list of three",
+        "emotional_arc": "high energy throughout, hard stop"
+      },
+      "hook": "0-1.5s: a jolting handheld whip pan lands on a woman in a grey sweatshirt at a cream-painted kitchen table, mid-sentence to her laptop. The screen faces away from camera. A green enamel mug sits at frame edge. Two-tone overlay slaps on: dark 'call 1 of 3' and lighter 'guests: 2. bots: 0.'",
+      "rationale": "This shows the calendar-Tetris reality the audience lives in: one person, one place, with no time to stop and take notes. The escalating list is three calls of rising chaos (a dog barks in shot 2, a kettle screams in shot 3, the camera shakes harder each time). The 'bots: 0' counter repeating through it makes the film impossible to read as Otter or Fireflies, because their whole model is the extra guest. The hard stop on the lid mirrors 'the next meeting starts the moment this one ends.'\nPayoff: Shot 5: a locked-off frame of the laptop lid snapping shut, followed by a near-static Ken Burns frame of a cream page. Overlay stacks her nine dark fragments with Granola's lighter full notes blooming beneath them, then 'call 4 starts in 0 min.' and the Granola wordmark. The viewer is left thinking the chaos was hers to handle, and the notes weren't.\nProduct role: Each call carries the same overlay counter ('guests: 3. bots: 0.', then 'guests: 6. bots: 0.'), which makes the no-bot truth the recurring beat. Her sparse dark fragments ('burn?? 18mo', 'Dan, 2 eng, march', 'board. NO.') pile up in overlay. In the final beat they expand into lighter structured notes with headings and decisions. Her laptop is the only device, with no screen rendered, and it is clearly doing the listening from her own table.\nRisks: Handheld shake plus a whip pan can smear the subject into mush; ask for moderate handheld and a single whip only in shot 1.; Model may render glowing screen content; keep the laptop screen angled away from camera in every keyframe.; The woman's look will drift across shots without a reference; frame her mostly from behind or the side, and keep the same grey sweatshirt and cream kitchen so consistency matters less.; Dog or kettle chaos could turn into a busy scene; keep each to one element entering frame for one action."
+    },
+    {
+      "id": "c2",
+      "title": "Four Words, Unfolded",
+      "logline": "A cut-paper collage on a cream table. A single torn dark scrap sits still, then three scraps burst open one after another into ever-bigger accordion-folded pages, ending with one warm full page settling softly onto a closed laptop.",
+      "territory": {
+        "format": "graphic kinetic collage",
+        "tone": "euphoric",
+        "structure": "escalating list of three",
+        "emotional_arc": "calm → spike → warm landing"
+      },
+      "hook": "0-1.5s: a tiny torn scrap of dark kraft paper sits alone in the centre of a vast cream paper field, with a single green paper tab tucked under one corner. It is calm and centred under flat top-down light. Overlay in dark type, small: 'pricing?? Q3'.",
+      "rationale": "Euphoria comes from the 'small becoming full' truth turned into a physical spectacle. The audience gets the delight of seeing their own scrappy notes made whole without lifting a finger mid-meeting. The arc is calm (one still scrap), then a spike (scraps 2 and 3 exploding open with escalating scale and speed), then a warm landing (one page on a laptop). The two-tone dark/light paper is Granola's specific visual distinction, which competitors with transcript dashboards can't claim.\nPayoff: Shot 5: top-down, the frantic paper motion stops. One long cream page drifts down and lands gently on a closed unbranded laptop with a soft paper settle, and the green tab rests on top. Overlay: dark 'you wrote 9 words.' then lighter 'granola wrote the rest. no bot required.' and the wordmark. The feeling is a warm exhale after a burst of joy.\nProduct role: The collage is the product's two-inks idea made physical. The dark torn scraps are the user's fragments. Each one unfolds, accordion-style, into a lighter cream page that keeps getting bigger: scrap 1 into a half page, scrap 2 into a full page, and scrap 3 into a ribbon that flies across the frame. Overlay type follows the same logic. Dark fragments ('pricing?? Q3', 'Dan, hiring, 2 eng', 'ship fri?') sit above lighter expanded lines ('Decision: hold pricing until Q3 data'). The closing line names the no-bot spine.\nRisks: Paper unfolding may morph into cloth or melting forms; use 'stiff matte paper, crisp creases, stop-frame collage' language and keep each fold to one simple motion.; Model may print fake text on the scraps; specify 'blank paper, no markings'.; Too many flying pieces could read as confetti slop; limit shot 4 to one ribbon crossing the frame.; The green accent needs brand-kit confirmation before render."
+    }
+  ]
+}

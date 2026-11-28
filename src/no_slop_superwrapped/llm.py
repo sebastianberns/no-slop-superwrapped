@@ -68,7 +68,9 @@ def _fal(prompt: str, schema: type[T], *, system: str | None, max_tokens: int) -
             f"{full_prompt}\n\nYour previous reply was invalid:\n{error}\n"
             "Return the corrected JSON object only."
         )
-        args = {"model": FAL_MODEL, "prompt": p, "max_tokens": max_tokens}
+        # reasoning: Opus 5.5 on fal requires it; it comes back in a separate `reasoning`
+        # field, so `output` still holds just the answer.
+        args = {"model": FAL_MODEL, "prompt": p, "max_tokens": max_tokens, "reasoning": True}
         if system:
             args["system_prompt"] = system
         result = fal_client.subscribe(FAL_ENDPOINT, arguments=args)

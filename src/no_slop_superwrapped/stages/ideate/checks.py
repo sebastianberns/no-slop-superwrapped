@@ -21,11 +21,20 @@ STOCK_PHRASES = re.compile(
     r"the future of|like never before|delve|unlock (your|the)|supercharge)\b",
     re.I,
 )
+POST_PRODUCTION = re.compile(
+    r"\b(composit(e|ed|ing)|after effects|in post|reuse|re-use|mask(ed|ing)?|split[- ]screen|"
+    r"speed[- ]ramp|frame [ab]\b|image edit)", re.I,
+)
+OVERLAY_NOTES = re.compile(r"\d+(\.\d+)?s\b|\||\(.*\)")
 BACK_REFERENCE = re.compile(r"\b(same as (before|above|shot)|previous shot|as before|last shot)\b", re.I)
 
 
-def check(board: Storyboard) -> list[str]:
+def check(board: Storyboard, asset_ids: set[str] | None = None) -> list[str]:
     findings: list[str] = []
+    asset_ids = asset_ids or set()
+    kenburns = [s.id for s in board.shots if s.render == "image_kenburns"]
+    if len(kenburns) > 1:
+        findings.append(f"[every-frame-postable] {len(kenburns)} near-static shots ({', '.join(kenburns)}); at most 1, the rest need real motion (i2v)")
     total = board.duration_s
     if not MIN_TOTAL <= total <= MAX_TOTAL:
         findings.append(f"[duration] total is {total:.1f}s; must be {MIN_TOTAL:.0f}-{MAX_TOTAL:.0f}s")
@@ -49,6 +58,12 @@ def check(board: Storyboard) -> list[str]:
         for field, text in (("overlay_text", s.overlay_text), ("audio", s.audio)):
             if text and (m := STOCK_PHRASES.search(text)):
                 findings.append(f"[no-stock-phrasing] {s.id} {field} uses '{m.group(0)}'")
+        if s.overlay_text and OVERLAY_NOTES.search(s.overlay_text):
+            findings.append(f"[reading-time] {s.id} overlay_text has timecodes or notes; literal on-screen words only")
+        if m := POST_PRODUCTION.search(f"{s.keyframe_prompt} {s.motion_prompt}"):
+            findings.append(f"[model-feasible] {s.id} needs '{m.group(0)}', which the pipeline can't do; one generated clip per shot")
+        if unknown := sorted(set(s.reference_asset_ids) - asset_ids):
+            findings.append(f"[model-feasible] {s.id} references unknown assets {unknown}; use only provided ids")
         if BACK_REFERENCE.search(s.keyframe_prompt):
             findings.append(f"[model-feasible] {s.id} keyframe_prompt refers to another shot; make it standalone")
     return findings

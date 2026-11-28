@@ -120,11 +120,12 @@ def develop(concept: Concept, strategy: Strategy, enhanced: EnhancedBrief,
 
 
 def critique(board: Storyboard, strategy: Strategy, store: GoodnessStore,
-             ctx: RunContext, round_: int) -> tuple[Critique, list[str], float]:
+             ctx: RunContext, round_: int,
+             asset_ids: set[str] = frozenset()) -> tuple[Critique, list[str], float]:
     rules = _rules(store, {"storyboard", "overlay_text"})
     with ctx.tracer.step("ideate.critique",
                          inputs={"concept": board.concept.id, "round": round_}) as step:
-        findings = checks.check(board)
+        findings = checks.check(board, set(asset_ids))
         prompt = prompts.CRITIQUE.format(
             strategy=_j(strategy), principles=_j(rules),
             findings="\n".join(findings) or "None.", storyboard=_j(board),
@@ -139,7 +140,7 @@ def critique(board: Storyboard, strategy: Strategy, store: GoodnessStore,
 
 
 def revise(board: Storyboard, crit: Critique, findings: list[str], ctx: RunContext,
-           round_: int) -> Storyboard:
+           round_: int, asset_ids: set[str] = frozenset()) -> Storyboard:
     with ctx.tracer.step("ideate.revise",
                          inputs={"concept": board.concept.id, "round": round_}) as step:
         issues = [f"- [{i.shot_id or 'film'}] {i.problem} → {i.fix}" for i in crit.issues]
@@ -148,6 +149,7 @@ def revise(board: Storyboard, crit: Critique, findings: list[str], ctx: RunConte
             strongest=crit.strongest_moment, issues="\n".join(issues),
             storyboard=_j(board.model_dump(exclude={"concept", "scores", "critique_notes"})),
             concept=_j(board.concept),
+            asset_ids=sorted(asset_ids) or "none (leave reference_asset_ids empty)",
         )
         step.prompt = prompt
         draft = llm.structured(prompt, StoryboardDraft, system=prompts.SYSTEM, effort="high",
