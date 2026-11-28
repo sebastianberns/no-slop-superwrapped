@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Harvest brand evidence from a URL into a brand-kit directory (stdlib only).
 
-Usage: harvest.py URL OUTDIR [--html FILE]
+Usage: harvest.py URL OUTDIR [--no-render] [--html FILE]
 
+By default it renders the page in a headless browser (agent-browser) and scrolls it so lazy-loaded
+images/videos and JS-built content are captured; it falls back to static HTML if that fails.
 --html lets you pass a browser-rendered DOM (e.g. from `agent-browser eval
 document.documentElement.outerHTML`) for JS-heavy sites; URL is still the base.
 
@@ -10,7 +12,7 @@ Writes OUTDIR/evidence.json plus downloads into logos/, imagery/, videos/,
 fonts/, css/. The agent then reads evidence.json and writes brand.json and
 BRAND.md; this script makes no judgments about roles or voice.
 """
-import argparse, collections, hashlib, json, os, re, sys, urllib.parse, urllib.request
+import argparse, collections, hashlib, json, os, re, shutil, subprocess, sys, urllib.parse, urllib.request
 from html.parser import HTMLParser
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36"
@@ -118,8 +120,51 @@ def png_size(path):
     return None
 
 
+def ab_cmd():
+    """Find agent-browser: PATH, then node_modules/.bin walking up from cwd, then npx."""
+    if shutil.which("agent-browser"): return ["agent-browser"]
+    d = os.getcwd()
+    while True:
+        p = os.path.join(d, "node_modules", ".bin", "agent-browser")
+        if os.path.exists(p): return [p]
+        if os.path.dirname(d) == d: break
+        d = os.path.dirname(d)
+    return ["npx", "agent-browser"] if shutil.which("npx") else None
+
+
+def render(url, steps=14):
+    """Open url in a headless browser, scroll to trigger lazy loading, return
+    (rendered_html, [(src, w, h)], [video_urls]). Raises on failure."""
+    ab = ab_cmd()
+    if not ab: raise RuntimeError("agent-browser not found")
+    def run(*a, timeout=60):
+        r = subprocess.run(ab + list(a), capture_output=True, text=True, timeout=timeout)
+        return r.stdout
+    def ev_json(js):
+        raw = run("eval", js).strip()
+        try: v = json.loads(raw)
+        except ValueError: return raw  # eval printed a bare (unquoted) string
+        return json.loads(v) if isinstance(v, str) and v[:1] in "[{" else v
+    run("open", url); run("wait", "3000")
+    last = -1
+    for _ in range(steps):  # scroll until the page stops growing (or steps run out)
+        run("scroll", "down", "1400"); run("wait", "400")
+        h = ev_json("document.documentElement.scrollHeight")
+        if _ > 3 and h == last: break
+        last = h
+    run("scroll", "up", "100000")
+    html = ev_json("document.documentElement.outerHTML")
+    imgs = ev_json("JSON.stringify([...new Map([...document.images].filter(i=>i.currentSrc&&i.naturalWidth>=300)"
+                   ".map(i=>[i.currentSrc,[i.currentSrc,i.naturalWidth,i.naturalHeight]])).values()])")
+    vids = ev_json("JSON.stringify([...new Set([...document.querySelectorAll('video,video source')]"
+                   ".map(v=>v.currentSrc||v.src).filter(Boolean))])")
+    run("close")
+    return html, imgs, vids
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("url"); ap.add_argument("out"); ap.add_argument("--html")
+    ap.add_argument("--no-render", action="store_true", help="static fetch only (no browser, no scrolling)")
     ap.add_argument("--max-images", type=int, default=24)
     args = ap.parse_args(); out = args.out; os.makedirs(out, exist_ok=True)
     ev = {"source_url": args.url, "errors": []}
@@ -128,6 +173,15 @@ def main():
     else:
         html, _, base = get(args.url)
     ev["final_url"] = base
+    rendered_imgs, rendered_vids = [], []
+    if not args.html and not args.no_render:
+        if True:  # render by default: static HTML misses lazy images and JS-built content
+            try:
+                html, rendered_imgs, rendered_vids = render(args.url)
+                ev["rendered"] = {"images": len(rendered_imgs), "videos": len(rendered_vids)}
+                open(os.path.join(out, "rendered.html"), "w").write(html)
+            except Exception as e:
+                ev["errors"].append(f"render failed, using static HTML: {e}")
     if re.search(r"just a moment|verify you are human|attention required|cf-chl|datadome|perimeterx|incapsula", html[:6000], re.I) and len(html) < 40000:
         ev["blocked"] = "Looks like an anti-bot wall. Do not bypass: ask the user to supply rendered HTML or screenshots."
     open(os.path.join(out, "page.html"), "w").write(html)
@@ -212,6 +266,8 @@ def main():
     img_urls = []
     for k in ("og:image", "twitter:image", "og:image:secure_url"):
         if meta.get(k): img_urls.append(("social", J(meta[k])))
+    for u, w, h in sorted(rendered_imgs, key=lambda x: -x[1] * x[2]):  # largest rendered first
+        img_urls.append(("rendered", u))
     for i in pg.imgs:
         if i["_in_header"] and "logo" in str(i).lower(): continue
         u = best_srcset(i.get("srcset") or i.get("data-srcset") or "", base) or i.get("src") or i.get("data-src")
@@ -243,6 +299,9 @@ def main():
                 elif re.search(r"\.(mp4|webm|mov)(\?|$)", u, re.I): r = download(u, "videos", "video", out); r["kind"] = "video"
                 else: continue
                 vids.append(r)
+    for u in rendered_vids:
+        if u not in seenv and re.search(r"\.(mp4|webm|mov)(\?|$)", u, re.I):
+            seenv.add(u); vids.append(download(u, "videos", "video", out) | {"kind": "video"})
     for u in re.findall(r"https?://[^\s\"'<>]+\.(?:mp4|webm)(?:\?[^\s\"'<>]*)?", html)[:4]:
         if u not in seenv: seenv.add(u); vids.append(download(u, "videos", "video", out) | {"kind": "video"})
     ev["embeds"] = re.findall(r"https?://(?:www\.)?(?:youtube\.com/embed|player\.vimeo\.com/video)/[\w-]+", html)[:5]
