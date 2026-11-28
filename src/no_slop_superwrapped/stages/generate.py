@@ -21,6 +21,7 @@ import subprocess
 import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import urlparse
 
 from .. import fal, whatsgood
 from ..context import RunContext
@@ -74,6 +75,9 @@ class _RefUploads:
             return None
         with self.lock:
             if asset_id not in self.urls:
+                if a.fal_url and Path(urlparse(a.fal_url).path).suffix.lower() in self.RASTER:
+                    self.urls[asset_id] = a.fal_url  # already in fal storage, model-readable
+                    return a.fal_url
                 if a.local_path and Path(a.local_path).is_file():
                     src = Path(a.local_path)
                 elif a.uri.startswith("http"):

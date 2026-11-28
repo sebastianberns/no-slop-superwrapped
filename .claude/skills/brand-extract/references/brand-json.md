@@ -43,6 +43,6 @@ Must parse as JSON. Media is never downloaded: it lives in `assets` as source UR
 
 Extra color roles (accent-tertiary, info, success, warning, error) and extra keys are allowed; dark-mode entries should include oklch too.
 
-Each asset has exactly one of `url` or `file`. `register.py` fills `fal_asset_id` (and `fal_collection_id`, or `register_error` on failure).
+Each asset has exactly one of `url` or `file`. `register.py` fills `fal_asset_id` and `fal_url` (the fal-hosted copy the pipeline uses) (and `fal_collection_id`, or `register_error` on failure).
 
 Required: `name, sourceUrl, assets, logo.primary, colors` (roles background, foreground, accent minimum), `typography.display|body`, `voice.tone`.

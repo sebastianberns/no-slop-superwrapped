@@ -161,7 +161,7 @@ def to_assets(brand: dict[str, Any], kit: Path) -> list[Asset]:
         out.append(Asset(id=aid, kind=kind, uri=a.get("url") or brand.get("sourceUrl", ""),
                          description=caption, owner="brand",
                          local_path=str(local) if local and local.is_file() else None,
-                         fal_asset_id=a.get("fal_asset_id")))
+                         fal_asset_id=a.get("fal_asset_id"), fal_url=a.get("fal_url")))
     return out
 
 

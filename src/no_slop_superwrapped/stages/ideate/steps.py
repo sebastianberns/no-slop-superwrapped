@@ -25,7 +25,7 @@ def _j(obj) -> str:
 
 def _assets(enhanced: EnhancedBrief) -> list[dict[str, Any]]:
     return [{"id": a.id, "kind": a.kind, "owner": a.owner, "description": a.description,
-             "has_reference_image": bool(a.local_path)} for a in enhanced.assets]
+             "has_reference_image": bool(a.local_path or a.fal_url)} for a in enhanced.assets]
 
 
 def sample(enhanced: EnhancedBrief, n: int, ctx: RunContext) -> list[dict[str, Any]]:
