@@ -22,6 +22,7 @@ from .trace import record_call
 
 PROVIDER = os.environ.get("NOSLOP_LLM_PROVIDER", "fal")
 FAL_ENDPOINT = "openrouter/router"
+FAL_VISION_ENDPOINT = "openrouter/router/vision"
 FAL_MODEL = os.environ.get("NOSLOP_FAL_LLM_MODEL", "anthropic/claude-opus-5.5")
 ANTHROPIC_MODEL = os.environ.get("NOSLOP_LLM_MODEL", "claude-opus-5-5")
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
@@ -38,11 +39,30 @@ def structured(
     system: str | None = None,
     effort: Effort = "high",
     max_tokens: int = 16000,
+    web_search: bool = False,
 ) -> T:
-    """One LLM call that returns a validated `schema` instance."""
+    """One LLM call that returns a validated `schema` instance.
+
+    web_search lets the model search the web (fal route only; billed on top of tokens).
+    """
     if PROVIDER == "anthropic":
         return _anthropic(prompt, schema, system=system, effort=effort, max_tokens=max_tokens)
-    return _fal(prompt, schema, system=system, max_tokens=max_tokens)
+    return _fal(prompt, schema, system=system, max_tokens=max_tokens, web_search=web_search)
+
+
+def structured_vision(
+    prompt: str,
+    schema: type[T],
+    *,
+    image_urls: list[str],
+    system: str | None = None,
+    max_tokens: int = 16000,
+) -> T:
+    """Like structured(), with images (public or fal-hosted URLs) shown to the model."""
+    if PROVIDER == "anthropic":
+        return _anthropic(prompt, schema, system=system, effort="medium", max_tokens=max_tokens,
+                          image_urls=image_urls)
+    return _fal(prompt, schema, system=system, max_tokens=max_tokens, image_urls=image_urls)
 
 
 # --------------------------------------------------------------------------- fal
@@ -58,7 +78,8 @@ JSON: no prose, no markdown code fences.
 """
 
 
-def _fal(prompt: str, schema: type[T], *, system: str | None, max_tokens: int) -> T:
+def _fal(prompt: str, schema: type[T], *, system: str | None, max_tokens: int,
+         web_search: bool = False, image_urls: list[str] | None = None) -> T:
     import fal_client
 
     full_prompt = prompt + _JSON_INSTRUCTIONS.format(schema=json.dumps(schema.model_json_schema()))
@@ -73,7 +94,13 @@ def _fal(prompt: str, schema: type[T], *, system: str | None, max_tokens: int) -
         args = {"model": FAL_MODEL, "prompt": p, "max_tokens": max_tokens, "reasoning": True}
         if system:
             args["system_prompt"] = system
-        result = fal_client.subscribe(FAL_ENDPOINT, arguments=args)
+        if web_search:
+            args["enable_web_search"] = True
+        endpoint = FAL_ENDPOINT
+        if image_urls:
+            endpoint = FAL_VISION_ENDPOINT
+            args["image_urls"] = image_urls
+        result = fal_client.subscribe(endpoint, arguments=args)
         text = result.get("output") or ""
         try:
             if result.get("error"):
@@ -81,11 +108,11 @@ def _fal(prompt: str, schema: type[T], *, system: str | None, max_tokens: int) -
             parsed = schema.model_validate_json(_extract_json(text))
         except (ValidationError, ValueError) as e:
             error = str(e)[:2000]
-            record_call(f"fal:{FAL_ENDPOINT}", {**args, "schema": schema.__name__, "attempt": attempt},
+            record_call(f"fal:{endpoint}", {**args, "schema": schema.__name__, "attempt": attempt},
                         {"error": error, "raw": text[:4000], "usage": result.get("usage")},
                         model=FAL_MODEL)
             continue
-        record_call(f"fal:{FAL_ENDPOINT}", {**args, "schema": schema.__name__, "attempt": attempt},
+        record_call(f"fal:{endpoint}", {**args, "schema": schema.__name__, "attempt": attempt},
                     {"output": parsed.model_dump(), "usage": result.get("usage")}, model=FAL_MODEL)
         return parsed
     raise RuntimeError(f"{schema.__name__}: no valid JSON after {MAX_ATTEMPTS} attempts: {error}")
@@ -106,7 +133,7 @@ def _extract_json(text: str) -> str:
 
 
 def _anthropic(prompt: str, schema: type[T], *, system: str | None, effort: Effort,
-               max_tokens: int) -> T:
+               max_tokens: int, image_urls: list[str] | None = None) -> T:
     import anthropic
 
     kwargs = {"system": system} if system else {}
@@ -117,7 +144,10 @@ def _anthropic(prompt: str, schema: type[T], *, system: str | None, effort: Effo
         output_format=schema,
         betas=[FALLBACK_BETA],
         fallbacks="default",
-        messages=[{"role": "user", "content": prompt}],
+        messages=[{"role": "user", "content": [
+            *({"type": "image", "source": {"type": "url", "url": u}} for u in image_urls or []),
+            {"type": "text", "text": prompt},
+        ]}],
         **kwargs,
     )
     if response.stop_reason == "refusal":

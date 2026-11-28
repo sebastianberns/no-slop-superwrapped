@@ -34,14 +34,3 @@ def test_resume_keeps_seed(tmp_path):
                                  "--run-dir", str(run_dir)])
     assert result.exit_code == 0, result.output
     assert json.loads((run_dir / "traces.json").read_text())["seed"] == 42
-
-
-def test_territories_vary_by_seed():
-    import random
-
-    from no_slop_superwrapped.stages.ideate.territories import sample
-
-    a = sample(random.Random(1), 6)
-    b = sample(random.Random(2), 6)
-    assert len({t.format for t in a}) == 6
-    assert a != b

@@ -8,7 +8,7 @@ each stage reads the previous stage's model from JSON and writes its own.
 
 from __future__ import annotations
 
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field
 
@@ -31,8 +31,10 @@ class Brief(BaseModel):
 class Asset(BaseModel):
     id: str
     kind: Literal["logo", "product_image", "lifestyle_image", "video", "font", "other"]
-    uri: str  # fal-hosted URL preferred (https://fal.media/...); local paths get uploaded
+    uri: str  # where it came from (source URL), or a local path
     description: str = ""
+    owner: Literal["brand", "third_party"] = "brand"  # e.g. partner logos on the brand's site
+    local_path: str | None = None  # downloaded copy inside the run dir (product reference images)
     # Set when the asset lives in the fal Assets library (see assets.py)
     fal_asset_id: str | None = None
     fal_vector_id: str | None = None
@@ -45,6 +47,9 @@ class BrandKit(BaseModel):
     voice: str = ""
     visual_signatures: list[str] = Field(
         default_factory=list, description="Recognisable cues: shapes, textures, motifs"
+    )
+    sonic_signatures: list[str] = Field(
+        default_factory=list, description="Recognisable sounds: product sounds, jingles, foley"
     )
     dos: list[str] = Field(default_factory=list)
     donts: list[str] = Field(default_factory=list)
@@ -62,6 +67,8 @@ class EnhancedBrief(BaseModel):
     brand_summary: str
     brand_kit: BrandKit
     products: list[Product]
+    product_truth: str = Field(
+        default="", description="The one true, filmable thing the product does for people")
     objective: str
     audience: str
     assets: list[Asset] = Field(default_factory=list)
@@ -89,6 +96,8 @@ class Concept(BaseModel):
     territory: Territory
     hook: str  # what happens in the first ~1.5s
     rationale: str
+    detail: dict[str, Any] = Field(default_factory=dict)  # full whats-good concept JSON
+    critique: dict[str, Any] = Field(default_factory=dict)  # whats-good concept critique + score
 
 
 class Shot(BaseModel):
@@ -104,6 +113,8 @@ class Shot(BaseModel):
     palette: list[str] = Field(default_factory=list)
     reference_asset_ids: list[str] = Field(default_factory=list)
     overlay_text: str | None = None  # added in post, never generated in-video
+    finishing: str | None = None  # finishing-layer work in post: type, end frame, compositing a
+    # real UI screenshot (by asset id). Never asked of the image/video model.
     audio: str = ""
     transition_out: str = "cut"
     continuity_anchors: list[str] = Field(default_factory=list)
@@ -111,7 +122,7 @@ class Shot(BaseModel):
 
 class Storyboard(BaseModel):
     concept: Concept
-    aspect_ratio: Literal["16:9", "9:16", "1:1"] = "9:16"
+    aspect_ratio: Literal["16:9", "9:16", "1:1"] = "16:9"  # whats-good spec: 16:9, 1080p
     music_brief: str = ""
     shots: list[Shot]
     scores: dict[str, float] = Field(default_factory=dict)
@@ -155,3 +166,5 @@ class FinalVideo(BaseModel):
     path: str
     duration_s: float
     storyboard_title: str
+    contact_sheet: str | None = None
+    critique: dict[str, Any] = Field(default_factory=dict)  # whats-good "final" stage + score

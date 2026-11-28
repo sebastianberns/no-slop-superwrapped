@@ -1,11 +1,13 @@
-"""EnhancedBrief → StoryboardSet.
+"""EnhancedBrief → StoryboardSet, driven by the whats-good skill (Sam).
 
-    sample territories → distill → diverge (N concepts) → judge (keep top K)
-        → for each kept concept, in parallel: develop → [critique → revise] ⟲
+    sample constraints (skill's sample_constraints.py, logged to outputs/style_log.json)
+      → concepts (skill's concept schema + craft library, on fal)
+      → concept critique (skill's rubric, "concept" stage) → score.py → rank
+      → keep top KEEP that differ in ≥2 of style/emotion/shape
+      → for each, in parallel: develop storyboard → automated checks → one revision if needed
 
-The critique loop stops when a storyboard passes (score ≥ PASS_SCORE and no automated
-findings) or after MAX_REVISIONS (default 1); the best-scoring version is kept, not the last one.
-Final storyboards are ranked by critique score; generate renders the first.
+Storyboards come out ranked by concept score. generate's keyframe critique (the skill's
+"keyframes" stage) makes the final pick of which one to render.
 """
 
 from __future__ import annotations
@@ -14,34 +16,25 @@ import os
 from concurrent.futures import ThreadPoolExecutor
 
 from ...context import RunContext
-from ...contracts import Concept, EnhancedBrief, Shot, Storyboard, StoryboardSet
-from ...goodness import GoodnessStore, load_store
-from . import steps, territories
-from .models import Strategy
+from ...contracts import Concept, EnhancedBrief, Shot, Storyboard, StoryboardSet, Territory
+from . import checks, steps
 
-N_CONCEPTS = int(os.environ.get("NOSLOP_N_CONCEPTS", 6))
+N_CONCEPTS = int(os.environ.get("NOSLOP_N_CONCEPTS", 5))
 KEEP = int(os.environ.get("NOSLOP_KEEP", 2))
-MAX_REVISIONS = int(os.environ.get("NOSLOP_MAX_REVISIONS", 1))
-PASS_SCORE = 8.0
 
 
 def run(enhanced: EnhancedBrief, ctx: RunContext) -> StoryboardSet:
-    store = load_store()
-    with ctx.tracer.step("ideate.sample_territories", inputs={"seed": ctx.seed}) as step:
-        terrs = territories.sample(ctx.rng, N_CONCEPTS)
-        step.outputs = {"territories": [t.model_dump() for t in terrs]}
-
     if ctx.dry_run:
-        return _dummy(enhanced, terrs, store, ctx)
+        return _dummy(enhanced, ctx)
 
-    strategy = steps.distill(enhanced, ctx)
-    concepts = steps.diverge(strategy, terrs, store, ctx)
-    ranked = steps.judge(concepts, strategy, store, ctx)
-    kept = ranked[:KEEP]
+    picks = steps.sample(enhanced, N_CONCEPTS, ctx)
+    found = steps.concepts(enhanced, picks, ctx)
+    ranked = steps.critique_concepts(found, ctx)
+    kept = steps.select(ranked, KEEP)
+    asset_ids = {a.id for a in enhanced.assets}
 
     with ThreadPoolExecutor(max_workers=len(kept)) as pool:
-        futures = [pool.submit(_develop_and_refine, c, s, strategy, enhanced, store, ctx)
-                   for c, s, _ in kept]
+        futures = [pool.submit(_develop, c, enhanced, asset_ids, ctx) for c in kept]
         boards, errors = [], []
         for f in futures:
             try:
@@ -50,40 +43,35 @@ def run(enhanced: EnhancedBrief, ctx: RunContext) -> StoryboardSet:
                 errors.append(f"{type(e).__name__}: {e}")
     if not boards:
         raise RuntimeError(f"ideate: every storyboard failed: {errors}")
-
-    boards.sort(key=lambda b: (b.scores.get("critique", 0), b.scores.get("judge", 0)), reverse=True)
+    kept_ids = {b.concept.id for b in boards}
     return StoryboardSet(enhanced=enhanced, storyboards=boards,
-                         rejected=[c for c, _, _ in ranked[KEEP:]])
+                         rejected=[c for c in ranked if c.id not in kept_ids])
 
 
-def _develop_and_refine(concept: Concept, judge_score: float, strategy: Strategy,
-                        enhanced: EnhancedBrief, store: GoodnessStore,
-                        ctx: RunContext) -> Storyboard:
-    board = steps.develop(concept, strategy, enhanced, ctx)
-    asset_ids = {a.id for a in enhanced.assets}
-    best: tuple[float, Storyboard, list[str]] | None = None
-    for round_ in range(MAX_REVISIONS + 1):
-        crit, findings, score = steps.critique(board, strategy, store, ctx, round_, asset_ids)
-        notes = [f"[{i.shot_id or 'film'}] {i.problem}" for i in crit.issues] + findings
-        if best is None or score > best[0]:
-            best = (score, board, notes)
-        if (score >= PASS_SCORE and not findings) or round_ == MAX_REVISIONS:
-            break
-        board = steps.revise(board, crit, findings, ctx, round_ + 1, asset_ids)
-    score, board, notes = best
+def _develop(concept: Concept, enhanced: EnhancedBrief, asset_ids: set[str],
+             ctx: RunContext) -> Storyboard:
+    board = steps.develop(concept, enhanced, ctx)
+    findings = checks.check(board, asset_ids)
+    if findings:
+        revised = steps.revise(board, findings, asset_ids, ctx)
+        if len(checks.check(revised, asset_ids)) <= len(findings):
+            board = revised
     return board.model_copy(update={
-        "scores": {"judge": judge_score, "critique": score},
-        "critique_notes": notes,
+        "scores": {"concept": concept.critique.get("weighted_total", 0.0)},
+        "critique_notes": [f"concept verdict: {concept.critique.get('verdict')}",
+                           f"top fix: {concept.critique.get('top_fix')}",
+                           *checks.check(board, asset_ids)],
     })
 
 
-def _dummy(enhanced: EnhancedBrief, terrs, store: GoodnessStore, ctx: RunContext) -> StoryboardSet:
-    with ctx.tracer.step("ideate.dummy", inputs={"rules": [r.id for r in store.principles()]}) as step:
+def _dummy(enhanced: EnhancedBrief, ctx: RunContext) -> StoryboardSet:
+    with ctx.tracer.step("ideate.dummy") as step:
         concepts = [
-            Concept(id=f"c{i + 1}", title=f"{enhanced.brief.name}: {t.format}, {t.tone}",
-                    logline=f"Placeholder {t.structure} concept", territory=t,
-                    hook="Placeholder hook", rationale="dry-run")
-            for i, t in enumerate(terrs)
+            Concept(id=f"c{i + 1}", title=f"{enhanced.brief.name}: placeholder {i + 1}",
+                    logline="Placeholder concept", hook="Placeholder hook", rationale="dry-run",
+                    territory=Territory(format="placeholder", tone="placeholder",
+                                        structure="placeholder"))
+            for i in range(N_CONCEPTS)
         ]
         purposes = ["hook", "build", "product", "payoff", "endcard"]
         durations = [3.0, 4.0, 4.0, 4.0, 3.0]
