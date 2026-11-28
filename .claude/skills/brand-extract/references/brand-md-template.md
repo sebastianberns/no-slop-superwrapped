@@ -7,6 +7,7 @@ Write for an autonomous agent that will produce on-brand work. Be specific and p
 > Source: <url> · Captured: <date> · Reference extraction; assets belong to their owners.
 
 ## Overview            what the company does; positioning; audience (from site copy)
+## Brand vibe and audience   one brief paragraph (3-5 sentences): the feeling the brand gives off (3-5 vibe words, what it is *not*) and who it is for (who they are, what they want, how sophisticated they are). Infer from copy, imagery, pricing and product category; say "inferred" where the site does not state it
 ## Visual theme        2-4 sentences: mood, density, light/dark, what it feels like
 ## Logo                files table (path, use, background), clear space, min size, misuse
 ## Color               table: role | name | hex | oklch | usage; dark mode; contrast pairs; gradients
