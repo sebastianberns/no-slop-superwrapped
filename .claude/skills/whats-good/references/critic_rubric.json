@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "description": "Critic rubric for the three judgement gates. Target: award-worthy craft that ordinary viewers would also want to rewatch. NOT performance marketing. Scores 1-5 per criterion; weighted total out of 100. Any hard_fail -> reject regardless of score. Rule ids refer to whats_good_library.md.",
+  "scale": {
+    "1": "absent or actively bad",
+    "2": "weak / generic",
+    "3": "competent, nothing memorable",
+    "4": "strong, clearly authored",
+    "5": "exceptional, a juror would name it"
+  },
+  "output_schema": {
+    "scores": "{criterion_id: int 1-5}",
+    "evidence": "{criterion_id: one sentence pointing at a specific beat/frame/shot}",
+    "hard_fails": "[hard_fail_id]",
+    "soft_penalties": "[short notes, e.g. AI-slop opening patterns from library section 1]",
+    "weighted_total": "number 0-100",
+    "verdict": "pass | revise | reject",
+    "top_fix": "the single change that would raise the score most"
+  },
+  "stages": {
+    "concept": {
+      "input": "text concept: sampled style/emotion/shape, logline, beat-by-beat storyboard, sound plan, brand device; plus run log of previous concepts for this brief",
+      "pass_threshold": 65,
+      "select": "rank all concepts; keep top 2 that differ in at least two of style, emotion, narrative shape",
+      "criteria": [
+        {"id": "idea", "weight": 20, "question": "Is there one clear, ownable idea a stranger could retell in one sentence? If it uses humour, is the joke visible in the storyboard without relying on performance?", "rules": [7, 10, "section 3 humour"]},
+        {"id": "originality", "weight": 15, "question": "Would a craft juror find this fresh? Is it clearly different from previous runs for this brief and from the obvious category cliche?", "rules": [6, 34, "section 13"]},
+        {"id": "emotion", "weight": 15, "question": "Does it commit to one specific emotion and build it, rather than staying neutral?", "rules": [7]},
+        {"id": "right_brain", "weight": 15, "question": "Sense of place, characters/objects with agency, an unfolding story, implicit meaning; no floating products or explaining text?", "rules": ["section 3"]},
+        {"id": "hook", "weight": 10, "question": "Do the first 3s use a deliberate hook type and an opening that belongs only to this brand?", "rules": [1, 2, 3, 5, 6]},
+        {"id": "structure", "weight": 10, "question": "Does it fit 15-20s with escalation, a turn at ~60-75% and an image payoff?", "rules": [8, 9, 11, 12]},
+        {"id": "format_and_style_fit", "weight": 10, "question": "Does the assigned style suit this brand's assets and avoid AI weak spots (close-up faces/hands, readable text, complex physics, generated UI)?", "rules": [34, "section 10"]},
+        {"id": "brand_authorship", "weight": 5, "question": "Does the film feel authored by the brand (its world, assets, product truth), with the brand inside the story or as the payoff?", "rules": [13, 14, 15, 16]}
+      ],
+      "hard_fails": ["no_idea_just_visuals", "requires_photoreal_human_closeups", "requires_generated_ui_or_text_in_frame", "generic_montage_with_no_rule", "joke_depends_on_performance", "infeasible_product_fidelity"]
+    },
+    "keyframes": {
+      "input": "one keyframe image per shot + the storyboard",
+      "pass_threshold": 70,
+      "select": "pick the single concept to render",
+      "criteria": [
+        {"id": "product_fidelity", "weight": 20, "question": "Does the product match the reference images exactly (shape, controls, logo, colour)?", "rules": [17]},
+        {"id": "aesthetic_intent", "weight": 20, "question": "Does it look authored in the assigned style, specific enough to name its references, rather than the default AI look?", "rules": [31, 34, "section 9"]},
+        {"id": "visual_continuity", "weight": 15, "question": "Do frames share light direction, grade, lens feel and subject appearance?", "rules": [22]},
+        {"id": "composition", "weight": 15, "question": "Is each frame deliberately composed with a clear subject; does the opening frame stop the scroll?", "rules": [2, 4, 5]},
+        {"id": "story_readability", "weight": 15, "question": "Viewed in sequence, can you follow the idea and feel the turn?", "rules": [8, 11]},
+        {"id": "sense_of_place", "weight": 10, "question": "Is there a believable world/context rather than abstract voids?", "rules": ["section 3"]},
+        {"id": "brand_presence", "weight": 5, "question": "Are the brand's distinctive assets present in the world where they matter?", "rules": [14, 16]}
+      ],
+      "hard_fails": ["product_mismatch", "uncanny_human", "garbled_text_or_logo", "generic_ai_aesthetic", "inconsistent_character_or_product"]
+    },
+    "final": {
+      "input": "contact sheet at 2fps + audio description + edit decision list (shot lengths, music, sfx, supers)",
+      "pass_threshold": 72,
+      "select": "if below threshold, apply top_fix once (re-edit or regenerate one shot) and re-score; ship the best-scoring version",
+      "criteria": [
+        {"id": "craft", "weight": 15, "question": "Judged on the craft axes (direction, cinematography, production design, editing, VFX/animation, music, sound design), is at least one at award level?", "rules": [31, 32, "section 8"]},
+        {"id": "emotional_payoff", "weight": 15, "question": "Does the turn land and leave the viewer feeling the intended emotion?", "rules": [7, 11]},
+        {"id": "rewatchability", "weight": 15, "question": "Is there a moment you'd want to see again or show someone?", "rules": [11, 31]},
+        {"id": "edit_rhythm", "weight": 15, "question": "Do cuts vary in rhythm, land on musical accents, and hold the money shot?", "rules": [18, 19, 20, 21]},
+        {"id": "sound_design", "weight": 15, "question": "Melodic music plus foley on key actions; does sound do work the picture doesn't?", "rules": [23, 24, 25, 26, 27]},
+        {"id": "artefact_free", "weight": 10, "question": "Free of morphing, flicker, melting logos, physics errors and stitched-clip feel?", "rules": ["section 9"]},
+        {"id": "first_3s", "weight": 10, "question": "Would a viewer be pulled in within the first 3 seconds?", "rules": [1, 2, 5, 6]},
+        {"id": "type_and_end_frame", "weight": 5, "question": "Minimal, designed type; clean end frame held >=1.5s; brand recognisable?", "rules": [28, 29, 30]}
+      ],
+      "hard_fails": ["visible_morphing_or_flicker", "product_mismatch", "uncanny_human", "garbled_text_or_logo", "silent_or_unrelated_music", "default_motion_graphics_template", "wrong_spec"]
+    }
+  },
+  "hard_fail_definitions": {
+    "no_idea_just_visuals": "Impressive images with no idea or emotion connecting them (novelty over feeling).",
+    "requires_photoreal_human_closeups": "Concept depends on photoreal human faces/hands in close-up.",
+    "requires_generated_ui_or_text_in_frame": "Concept needs an image/video model to render UI, signage or readable text.",
+    "generic_montage_with_no_rule": "A sequence of nice shots with no organising rule, story or escalation.",
+    "joke_depends_on_performance": "Humour relies on dialogue, an actor's reaction, slapstick physics or in-shot comic timing.",
+    "infeasible_product_fidelity": "Concept requires the product doing things that can't be generated faithfully from reference images.",
+    "product_mismatch": "Product differs from reference images.",
+    "uncanny_human": "Faces, hands, eyes or motion of people look wrong.",
+    "garbled_text_or_logo": "Any malformed letters, logos or signage.",
+    "generic_ai_aesthetic": "Orange-teal grade, plastic sheen, default golden hour, slow push-in on every shot, floating particles.",
+    "inconsistent_character_or_product": "Same subject looks different across shots.",
+    "visible_morphing_or_flicker": "Objects change shape, flicker or melt within a shot.",
+    "silent_or_unrelated_music": "No sound, or a music bed with no relationship to the edit.",
+    "default_motion_graphics_template": "Centred sans-serif text springing in, gradient backgrounds, rounded UI cards, bouncy easing on everything.",
+    "wrong_spec": "Not 15-20 seconds, or not 16:9 landscape."
+  },
+  "do_not_reward": ["calls to action", "urgency or offers", "running captions", "audio brand mentions", "logo in the first 5 seconds for its own sake", "feature lists"],
+  "critic_instructions": "Judge as a Cannes Film Craft juror who also cares whether ordinary viewers would want to watch it twice. Score against the library, not general taste. Default to 3 unless you can point at specific evidence. You are an LLM and a weak judge of whether something is funny: score humour only on whether the joke is visible in the structure, not on whether it amused you. Do not reward performance-marketing devices. Name the single highest-leverage fix."
+}

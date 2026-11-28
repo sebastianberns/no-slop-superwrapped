@@ -1,0 +1,247 @@
+{
+  "version": "1.0",
+  "how_to_use": "Per concept, sample one style, one emotion and one narrative_shape (weighted random, excluding combinations in the run log for this brief). Pass them to ideation as constraints. Ideation may reject a sample only with a stated reason (e.g. clashes with brand assets), then resample. Within a run, concepts must differ in at least two of the three. This list is NOT a menu for the model to choose from; the code chooses.",
+  "styles": [
+    {
+      "id": "macro_tactile",
+      "desc": "Extreme macro of surfaces, materials and mechanisms; shallow focus; product as landscape",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "claymation",
+      "desc": "Stop-motion clay look, visible fingerprints, slightly stepped motion",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "paper_cutout",
+      "desc": "Layered paper/card cutouts, parallax depth, handmade edges",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "miniature_diorama",
+      "desc": "Tilt-shift miniature world, model-railway scale, practical-looking sets",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "puppetry",
+      "desc": "Rod or felt puppets on a practical set, visible craft",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "risograph_print",
+      "desc": "Riso-printed 2-3 spot colours, grain, misregistration, animated print frames",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "gouache_illustration",
+      "desc": "Painted gouache frames with visible brush texture, gentle motion",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "ink_line_animation",
+      "desc": "Hand-inked line animation on paper, boil on the lines",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "woodcut_linocut",
+      "desc": "Carved print aesthetic, bold black, two-tone",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "16mm_documentary",
+      "desc": "Grainy 16mm, handheld, natural light, observational framing (no faces in close-up)",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "super8_home_movie",
+      "desc": "Super 8 warmth, light leaks, frame wobble, memory feel",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "70s_product_film",
+      "desc": "1970s industrial/product film: zooms, warm stock, deliberate framing",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "swiss_editorial",
+      "desc": "Strict grid, flat colour fields, photographic cutouts, editorial restraint",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "still_life_tableau",
+      "desc": "Dutch-master or contemporary still-life compositions brought subtly to life",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "high_key_studio",
+      "desc": "Bright seamless studio, hard shadows, playful object choreography",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "noir_chiaroscuro",
+      "desc": "Deep blacks, single hard light source, smoke, suspense",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "infrared_false_colour",
+      "desc": "Aerochrome/infrared palette, uncanny natural landscapes",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "thermal_scientific",
+      "desc": "Thermal imaging / scientific visualisation look",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "xray_cutaway",
+      "desc": "Technical cutaway / x-ray reveal of inner workings",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "blueprint_technical",
+      "desc": "Technical drawing / blueprint that becomes physical",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "felt_and_fabric",
+      "desc": "Textile world: felt, knit, embroidery, soft stop-motion",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "glass_and_light",
+      "desc": "Refraction, caustics, prisms, light as the subject",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "brutalist_architecture",
+      "desc": "Concrete spaces, monumental scale, small objects in vast places",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "nature_doc",
+      "desc": "Natural-history documentary grammar applied to the product's world",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "surreal_scale",
+      "desc": "Magritte-like scale shifts: giant everyday objects, tiny vast things",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "one_colour_world",
+      "desc": "Entire world in a single brand colour plus neutrals",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "silhouette_shadow_play",
+      "desc": "Shadow puppetry and silhouettes against light",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "y2k_consumer_tech",
+      "desc": "Early-2000s consumer-tech advert aesthetic: translucent plastics, chrome, lens flare used ironically",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "low_poly_ps1",
+      "desc": "Low-poly late-90s console render, dithering, wobbly textures",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "ceramic_porcelain",
+      "desc": "Everything rendered as glazed ceramic or porcelain figurines",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "weather_elements",
+      "desc": "Wind, rain, fog and snow as the main performers",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "underwater",
+      "desc": "Submerged world, slow drift, caustic light",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "museum_display",
+      "desc": "Product treated as a museum artefact: glass vitrines in a gallery space, reverent lighting",
+      "ai_risk": "low",
+      "avoid_with": []
+    },
+    {
+      "id": "domestic_realism",
+      "desc": "Ordinary home interiors, everyday objects, quiet observational frames (no faces)",
+      "ai_risk": "medium",
+      "avoid_with": []
+    },
+    {
+      "id": "graphic_collage",
+      "desc": "Mixed-media collage: photo, paint, type fragments, physical textures",
+      "ai_risk": "low",
+      "avoid_with": []
+    }
+  ],
+  "emotions": [
+    "joy",
+    "awe",
+    "tension",
+    "mischief",
+    "melancholy",
+    "tenderness",
+    "pride",
+    "calm",
+    "exhilaration",
+    "nostalgia",
+    "curiosity",
+    "defiance",
+    "relief",
+    "wonder",
+    "disgust_played_for_comedy"
+  ],
+  "narrative_shapes": [
+    "a_ha_moment",
+    "transformation",
+    "escalation_to_drop",
+    "loop",
+    "oner",
+    "montage_on_a_rule",
+    "reversal",
+    "sustained_visual_metaphor",
+    "misread_then_reveal",
+    "demo_as_punchline",
+    "recognition_montage"
+  ],
+  "notes": "ai_risk = how often current models break this style (artefacts, inconsistency). Weight sampling toward low/medium; never let a high-risk style through without a fallback. Prune or add styles after the first test runs based on what fal's models actually render well."
+}
