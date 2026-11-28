@@ -1,4 +1,5 @@
 import json
+import subprocess
 from pathlib import Path
 
 from typer.testing import CliRunner
@@ -24,6 +25,14 @@ def test_dry_run_end_to_end(tmp_path):
 
     boards = StoryboardSet.model_validate_json((run_dir / "02-storyboards.json").read_text())
     assert 15 <= boards.chosen.duration_s <= 20
+
+    # sound: a music stream, and the cut into the payoff shot sits on the track's drop
+    streams = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type", "-of", "csv=p=0",
+                              str(run_dir / "final.mp4")], capture_output=True, text=True).stdout.split()
+    assert streams == ["video", "audio"]
+    final = json.loads((run_dir / "04-final.json").read_text())
+    assert final["music"]["drop"] in final["music"]["cuts"]
+    assert 15 <= final["duration_s"] <= 20
 
 
 def test_resume_keeps_seed(tmp_path):

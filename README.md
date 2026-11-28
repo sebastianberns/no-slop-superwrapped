@@ -20,7 +20,7 @@ briefs/x.md
    │             → 02-storyboards.json
    ▼  generate   fal · keyframes (FLUX 3 / Klein + brand refs) → keyframe gate → Kling 4.0 Flash
    │             → 03-clips.json, keyframes/, clips/
-   ▼  assemble   local ffmpeg trim + concat (1080p) → final gate (fal vision)
+   ▼  assemble   real track (iTunes preview, beat/drop analysis) → beat-cut ffmpeg trim + concat (1080p) + mix → final gate (fal vision)
                  → final.mp4, 04-final.json        (+ traces.json throughout)
 ```
 
@@ -29,7 +29,7 @@ briefs/x.md
 | enhance | `stages/enhance.py`, `brandkit.py` | Sebastian (brand-extract skill) | Measures the brand from its live site into a validated kit (tokens, `BRAND.md`, logos, imagery). A fal call then adds product truth, objective, audience and brand sounds. |
 | ideate | `stages/ideate/` | ideation engine + Sam (whats-good skill) | Samples creative constraints, writes concepts, critiques and ranks them, then develops the best into shot-by-shot storyboards with automated checks. |
 | generate | `stages/generate.py` | open | Makes keyframes for both storyboards in parallel. Shots that show the product or logo are conditioned on the real reference images (FLUX 3 Klein edit). The whats-good keyframe gate picks one storyboard, and each of its shots becomes a clip by image-to-video (or a slow zoom for a near-static shot). |
-| assemble | `stages/assemble.py` | open | Trims each clip to its storyboard length, cuts them together at 1920×1080, and runs the whats-good final gate. Still to do: overlay text, end frame, composited UI (`Shot.finishing`), music and sound. |
+| assemble | `stages/assemble.py` | open | Scores the film with a real track: the LLM names 5 songs, `sound.py` fetches 30s iTunes previews and picks the best section. Each clip is trimmed to a beat-snapped length with the payoff cut on the drop, then cut together at 1920×1080, mixed (silence before the drop, −14 LUFS) and run through the whats-good final gate. See `docs/sound.md`. Still to do: foley/SFX, overlay text, end frame, composited UI (`Shot.finishing`). |
 
 ### Where things run, and why
 

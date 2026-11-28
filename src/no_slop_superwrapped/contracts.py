@@ -172,3 +172,5 @@ class FinalVideo(BaseModel):
     storyboard_title: str
     contact_sheet: str | None = None
     critique: dict[str, Any] = Field(default_factory=dict)  # whats-good "final" stage + score
+    # sound.analyse() output for the track used: source, artist/title, section, drop, cuts, beats
+    music: dict[str, Any] = Field(default_factory=dict)
