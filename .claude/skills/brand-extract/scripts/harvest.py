@@ -8,15 +8,17 @@ images/videos and JS-built content are captured; it falls back to static HTML if
 --html lets you pass a browser-rendered DOM (e.g. from `agent-browser eval
 document.documentElement.outerHTML`) for JS-heavy sites; URL is still the base.
 
-Writes OUTDIR/evidence.json plus downloads into logos/, imagery/, videos/,
-fonts/, css/. The agent then reads evidence.json and writes brand.json and
-BRAND.md; this script makes no judgments about roles or voice.
+Writes OUTDIR/evidence.json. Images, videos and fonts are NOT downloaded: their URLs are
+collected (with rendered dimensions where known) and later registered with the fal Assets API by
+register.py. Only inline <svg> logos (which have no URL) are saved locally, to OUTDIR/logos/.
+The agent then reads evidence.json and writes brand.json and BRAND.md; this script makes no
+judgments about roles or voice.
 """
-import argparse, collections, hashlib, json, os, re, shutil, subprocess, sys, urllib.parse, urllib.request
+import argparse, collections, json, os, re, shutil, subprocess, sys, urllib.parse, urllib.request
 from html.parser import HTMLParser
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124 Safari/537.36"
-MAX_BYTES = {"image": 15_000_000, "video": 60_000_000, "font": 5_000_000, "css": 3_000_000}
+MAX_BYTES = {"css": 3_000_000}
 
 
 def get(url, binary=False, limit=5_000_000):
@@ -78,46 +80,10 @@ def best_srcset(srcset, base):
     return urllib.parse.urljoin(base, best) if best else None
 
 
-def slug(url, ext_hint=""):
-    p = urllib.parse.urlparse(url)
-    name = os.path.basename(p.path) or "index"
-    name = re.sub(r"[^A-Za-z0-9._-]", "-", name)[:60]
-    stem, ext = os.path.splitext(name)
-    return f"{stem}-{hashlib.md5(url.encode()).hexdigest()[:6]}{ext or ext_hint}"
-
-
-def download(url, folder, kind, out, ext_hint=""):
-    try:
-        data, ctype, _ = get(url, binary=True, limit=MAX_BYTES[kind])
-    except Exception as e:
-        return {"url": url, "error": str(e)}
-    if kind == "image" and "text/html" in ctype:
-        return {"url": url, "error": "not an image"}
-    os.makedirs(os.path.join(out, folder), exist_ok=True)
-    if not ext_hint:
-        ext_hint = {"image/svg+xml": ".svg", "image/png": ".png", "image/jpeg": ".jpg", "image/webp": ".webp",
-                    "image/avif": ".avif", "image/gif": ".gif", "video/mp4": ".mp4", "video/webm": ".webm"}.get(ctype.split(";")[0].strip(), "")
-    rel = f"{folder}/{slug(url, ext_hint)}"
-    with open(os.path.join(out, rel), "wb") as f: f.write(data)
-    return {"url": url, "file": rel, "bytes": len(data), "content_type": ctype}
-
-
-def img_size(path):
-    d = png_size(path)
-    if d: return d
-    import subprocess
-    try:
-        o = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", path], capture_output=True, text=True, timeout=10).stdout
-        w, h = re.findall(r"pixel(?:Width|Height): (\d+)", o); return int(w), int(h)
-    except Exception: return None
-
-
-def png_size(path):
-    try:
-        with open(path, "rb") as f: h = f.read(32)
-        if h[:8] == b"\x89PNG\r\n\x1a\n": return int.from_bytes(h[16:20], "big"), int.from_bytes(h[20:24], "big")
-    except OSError: pass
-    return None
+def collect(url, kind, **extra):
+    """Record a remote asset URL (no download). Skips data: URIs."""
+    if not url or url.startswith("data:"): return None
+    return {"url": url, "kind": kind, **extra}
 
 
 def ab_cmd():
@@ -224,12 +190,9 @@ def main():
     ev["radius_values"] = collections.Counter(re.findall(r"border-radius\s*:\s*([^;}{]+)", allcss)).most_common(6)
     ev["shadow_values"] = collections.Counter(re.findall(r"box-shadow\s*:\s*([^;}{]+)", allcss)).most_common(4)
 
-    # fonts (self-hosted woff/woff2 only; skip huge)
-    dl_fonts = []
-    for ff in ev["font_faces"][:12]:
-        for s in ff["src"][:1]:
-            if re.search(r"\.(woff2?|ttf|otf)(\?|$)", s, re.I): dl_fonts.append(download(s, "fonts", "font", out) | {"family": ff["family"]})
-    ev["fonts_downloaded"] = dl_fonts
+    # fonts: URLs only (fal Assets has no font type, so these are recorded, not registered)
+    ev["font_urls"] = [collect(s, "font", family=ff["family"]) for ff in ev["font_faces"][:12] for s in ff["src"][:1]
+                       if re.search(r"\.(woff2?|ttf|otf)(\?|$)", s, re.I)]
 
     # manifest
     for l in pg.links:
@@ -249,8 +212,9 @@ def main():
             cands.append(("img-logo", J(i["src"])))
     seen, logos = set(), []
     for kind, u in cands:
-        if u in seen or u.startswith("data:") or not u: continue
-        seen.add(u); r = download(u, "logos", "image", out); r["kind"] = kind; logos.append(r)
+        if u in seen: continue
+        seen.add(u)
+        if (c := collect(u, kind)): logos.append(c)
     os.makedirs(os.path.join(out, "logos"), exist_ok=True)
     for n, s in enumerate([s for s in pg.svgs if s["in_header"]][:3] or pg.svgs[:1]):
         rel = f"logos/inline-svg-{n}.svg"
@@ -259,13 +223,13 @@ def main():
         if vb: m = re.sub(r'(<svg[^>]*?)\s(?:width|height)="[^"]*"', r"\1", m, count=2); m = m.replace("<svg", f'<svg width="{vb[1]}" height="{vb[2]}"', 1)
         m = m if "xmlns" in m[:200] else m.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"', 1)
         open(os.path.join(out, rel), "w").write(m); logos.append({"kind": "inline-svg", "file": rel, "bytes": len(m)})
-    ev["logos"] = [l for l in logos if "file" in l]
-    ev["logo_failures"] = [l for l in logos if "error" in l]
+    ev["logos"] = logos  # {"url", "kind"} for remote; {"file", "kind": "inline-svg"} for local-only
 
     # imagery: og/twitter, <img> (largest srcset), css background-image, <picture><source>
     img_urls = []
     for k in ("og:image", "twitter:image", "og:image:secure_url"):
         if meta.get(k): img_urls.append(("social", J(meta[k])))
+    dims = {u: (w, h) for u, w, h in rendered_imgs}
     for u, w, h in sorted(rendered_imgs, key=lambda x: -x[1] * x[2]):  # largest rendered first
         img_urls.append(("rendered", u))
     for i in pg.imgs:
@@ -280,37 +244,34 @@ def main():
         if u in seen or len(imagery) >= args.max_images: continue
         seen.add(u)
         if re.search(r"(sprite|pixel|tracking|1x1|favicon|icon[-_/]|[-_]logo|logo[-_]|union|bg-?shape)", u, re.I): continue
-        r = download(u, "imagery", "image", out)
-        if "file" in r:
-            r["kind"] = kind; r["dims"] = img_size(os.path.join(out, r["file"]))
-            if r["bytes"] < 4000 and not r["file"].endswith(".svg"): os.remove(os.path.join(out, r["file"])); continue
-            imagery.append(r)
+        if (c := collect(u, kind, dims=dims.get(u))): imagery.append(c)
     ev["imagery"] = imagery
 
     # videos
     vids, seenv = [], set()
+    is_vid = lambda u: re.search(r"\.(mp4|webm|mov)(\?|$)", u, re.I)
     for v in pg.videos:
         for key in ("src", "poster"):
             if v.get(key):
                 u = J(v[key])
                 if u in seenv: continue
                 seenv.add(u)
-                if key == "poster": r = download(u, "imagery", "image", out); r["kind"] = "video-poster"
-                elif re.search(r"\.(mp4|webm|mov)(\?|$)", u, re.I): r = download(u, "videos", "video", out); r["kind"] = "video"
+                if key == "poster": c = collect(u, "video-poster", type="image")
+                elif is_vid(u): c = collect(u, "video", type="video")
                 else: continue
-                vids.append(r)
+                if c: vids.append(c)
     for u in rendered_vids:
-        if u not in seenv and re.search(r"\.(mp4|webm|mov)(\?|$)", u, re.I):
-            seenv.add(u); vids.append(download(u, "videos", "video", out) | {"kind": "video"})
+        if u not in seenv and is_vid(u):
+            seenv.add(u); vids.append(collect(u, "video", type="video"))
     for u in re.findall(r"https?://[^\s\"'<>]+\.(?:mp4|webm)(?:\?[^\s\"'<>]*)?", html)[:4]:
-        if u not in seenv: seenv.add(u); vids.append(download(u, "videos", "video", out) | {"kind": "video"})
+        if u not in seenv: seenv.add(u); vids.append(collect(u, "video", type="video"))
     ev["embeds"] = re.findall(r"https?://(?:www\.)?(?:youtube\.com/embed|player\.vimeo\.com/video)/[\w-]+", html)[:5]
     ev["videos"] = vids
 
     # copy for voice
     ev["copy"] = {k: list(dict.fromkeys(v))[:25] for k, v in pg.text.items() if k in ("h1", "h2", "h3", "p", "button")}
     with open(os.path.join(out, "evidence.json"), "w") as f: json.dump(ev, f, indent=2, default=str)
-    print(f"wrote {out}/evidence.json: {len(ev['logos'])} logos, {len(imagery)} images, {len([v for v in vids if 'file' in v])} videos, {len(dl_fonts)} fonts")
+    print(f"wrote {out}/evidence.json: {len(ev['logos'])} logos, {len(imagery)} images, {len(vids)} videos, {len(ev['font_urls'])} fonts (URLs only)")
 
 
 if __name__ == "__main__":
