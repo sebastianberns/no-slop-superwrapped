@@ -49,7 +49,9 @@ class _RefUploads:
             return None
         with self.lock:
             if asset_id not in self.urls:
-                if a.local_path and Path(a.local_path).is_file():
+                if a.fal_url:
+                    self.urls[asset_id] = a.fal_url
+                elif a.local_path and Path(a.local_path).is_file():
                     self.urls[asset_id] = fal.upload(a.local_path)
                 elif a.uri.startswith("http"):
                     self.urls[asset_id] = a.uri

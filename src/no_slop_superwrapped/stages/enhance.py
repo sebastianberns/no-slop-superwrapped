@@ -22,7 +22,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field
 
-from .. import site, skills
+from .. import brandkit, site, skills
 from ..context import RunContext
 from ..contracts import Asset, BrandKit, Brief, EnhancedBrief, Product
 
@@ -59,6 +59,17 @@ is the JSON object matching the schema.
 <brief>
 {brief}
 </brief>
+{kit_clause}"""
+
+KIT_CLAUSE = """
+<brand_kit>
+A verified brand kit already exists for this brand (extracted from its site). Treat it as ground
+truth for palette, typography, voice and imagery; build `brand_kit` and `products` from it
+instead of re-deriving them. Its logo and image assets are already registered in fal and are
+added to the output automatically, so do NOT list or download those; only add other assets
+if essential.
+{summary}
+</brand_kit>
 """
 
 BUILTIN_INSTRUCTIONS = """\
@@ -109,8 +120,11 @@ def _run_local(brief: Brief, ctx: RunContext) -> EnhancedBrief:
     assets_dir.mkdir(parents=True, exist_ok=True)
     clause = (f"Use the `{skill.name}` skill for this task." if skill
               else BUILTIN_INSTRUCTIONS)
+    kit = brandkit.load(brief.slug)
+    kit_assets = brandkit.assets(kit) if kit else []
+    kit_clause = KIT_CLAUSE.format(summary=brandkit.summary(kit)) if kit_assets else ""
     prompt = LOCAL_TASK.format(skill_clause=clause, task=TASK, assets_dir=assets_dir,
-                               brief=brief.raw)
+                               brief=brief.raw, kit_clause=kit_clause)
     name = skill.name if skill else f"{SKILL} (built-in fallback)"
     with ctx.tracer.step("enhance.local_skill", inputs={"skill": name, "mode": "local"}) as step:
         step.prompt = prompt
@@ -125,8 +139,10 @@ def _run_local(brief: Brief, ctx: RunContext) -> EnhancedBrief:
                 assets.append(a)
             else:
                 dropped.append(a.uri)
+        assets = brandkit.merge(assets, kit_assets)
         out = EnhancedBrief(brief=brief, **draft.model_dump(exclude={"assets"}), assets=assets)
         step.outputs = {"enhanced_brief": out.model_dump(exclude={"brief"}),
+                        "kit_assets": [a.id for a in kit_assets],
                         "downloaded": sorted(str(f.relative_to(assets_dir.parent))
                                              for f in assets_dir.iterdir()),
                         "dropped_assets": dropped}
@@ -144,10 +160,16 @@ def _run_fal(brief: Brief, ctx: RunContext) -> EnhancedBrief:
         if skill is None:
             skill = skills.Skill(name=SKILL, path=Path("."), description="built-in",
                                  instructions=BUILTIN_INSTRUCTIONS)
-        draft = skills.run(skill, TASK, {"brief": brief.raw, "website": page},
+        kit = brandkit.load(brief.slug)
+        kit_assets = brandkit.assets(kit) if kit else []
+        context = {"brief": brief.raw, "website": page}
+        if kit_assets:
+            context["brand_kit"] = KIT_CLAUSE.format(summary=brandkit.summary(kit))
+        draft = skills.run(skill, TASK, context,
                            EnhancementDraft, web_search=WEB_SEARCH)
         found = set(page.get("image_urls", []))
-        assets = [a for a in draft.assets if a.uri in found]  # drop invented URLs
+        assets = brandkit.merge([a for a in draft.assets if a.uri in found],  # drop invented URLs
+                                kit_assets)
         out = EnhancedBrief(brief=brief, **draft.model_dump(exclude={"assets"}), assets=assets)
         step.outputs = {"enhanced_brief": out.model_dump(exclude={"brief"}),
                         "dropped_assets": [a.uri for a in draft.assets if a.uri not in found]}
@@ -160,6 +182,7 @@ def _dummy(brief: Brief, ctx: RunContext) -> EnhancedBrief:
             brief=brief,
             brand_summary=brief.description,
             brand_kit=BrandKit(),
+            assets=brandkit.assets(kit) if (kit := brandkit.load(brief.slug)) else [],
             products=[Product(name=brief.name, description=brief.description)],
             objective="Drive awareness and desire for the product (inferred: brief states none)",
             audience="Inferred from brand positioning (brief states none)",

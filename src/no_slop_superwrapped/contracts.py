@@ -37,6 +37,7 @@ class Asset(BaseModel):
     local_path: str | None = None  # downloaded copy inside the run dir (product reference images)
     # Set when the asset lives in the fal Assets library (see assets.py)
     fal_asset_id: str | None = None
+    fal_url: str | None = None  # fal-hosted copy; preferred over uri for model calls
     fal_vector_id: str | None = None
     fal_character_id: str | None = None  # product registered as a fal "character" for consistency
 

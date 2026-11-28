@@ -38,7 +38,7 @@ def search(q: str | None = None, *, media_type: MediaType | None = None,
     out: list[dict[str, Any]] = []
     with _client() as c:
         while True:
-            r = c.get("", params=params)
+            r = c.get(BASE, params=params)  # absolute: base_url + "" adds a trailing slash (404)
             r.raise_for_status()
             body = r.json()
             out.extend(body.get("assets", []))
