@@ -7,6 +7,11 @@
 
 from __future__ import annotations
 
+import subprocess
+import sys
+import time
+from concurrent.futures import Future, ThreadPoolExecutor
+from datetime import datetime
 from pathlib import Path
 from typing import Annotated, Optional
 
@@ -37,10 +42,26 @@ def _save(ctx: RunContext, name: str, model: BaseModel) -> None:
 
 
 def _run_stages(ctx: RunContext, current: BaseModel, start: str) -> BaseModel:
-    for name in stages.ORDER[stages.ORDER.index(start):]:
-        current = getattr(stages, name).run(current, ctx)
-        _save(ctx, ARTIFACTS[name][2], current)
-        typer.echo(f"✓ {name:<9} → {ctx.artifact(ARTIFACTS[name][2])}")
+    # Start each storyboard's keyframes as soon as ideation finishes it, in the background;
+    # generate then reuses them from the keyframe cache.
+    prewarm = ThreadPoolExecutor(max_workers=2)
+    pending: list[Future] = []
+    if not ctx.dry_run:
+        ctx.on_storyboard = lambda board, enhanced: pending.append(
+            prewarm.submit(stages.generate.prewarm, board, enhanced, ctx))
+    try:
+        for name in stages.ORDER[stages.ORDER.index(start):]:
+            if name == "generate":
+                for f in pending:
+                    try:
+                        f.result()
+                    except Exception as e:  # generate renders whatever is missing
+                        typer.echo(f"  prewarm failed ({type(e).__name__}: {e}); generate will retry")
+            current = getattr(stages, name).run(current, ctx)
+            _save(ctx, ARTIFACTS[name][2], current)
+            typer.echo(f"✓ {name:<9} → {ctx.artifact(ARTIFACTS[name][2])}")
+    finally:
+        prewarm.shutdown(wait=False, cancel_futures=True)
     return current
 
 
@@ -69,6 +90,45 @@ def run(
     final = _run_stages(ctx, current, from_stage)
     ctx.tracer.finish(output_video=getattr(final, "path", None))
     typer.echo(f"\nfinal: {getattr(final, 'path', None)}\ntrace: {ctx.tracer.path}")
+
+
+@app.command("run-all")
+def run_all(
+    briefs: Annotated[list[Path], typer.Argument(help="Brief files or folders of briefs")],
+    dry_run: DryRun = False,
+    parallel: Annotated[int, typer.Option(help="Briefs to run at once")] = 8,
+) -> None:
+    """Run several briefs end to end at the same time (each in its own process)."""
+    files = sorted({f for b in briefs for f in ([b] if b.is_file() else b.glob("*.md"))})
+    if not files:
+        raise typer.BadParameter("no brief files found")
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    jobs: dict[Path, tuple[subprocess.Popen, Path, float]] = {}
+    queue, results = list(files), {}
+    while queue or jobs:
+        while queue and len(jobs) < parallel:
+            f = queue.pop(0)
+            run_dir = Path("outputs") / f.stem / stamp
+            run_dir.mkdir(parents=True, exist_ok=True)
+            log = (run_dir / "run.log").open("w")
+            cmd = [sys.executable, "-m", "no_slop_superwrapped", "run", str(f), "--run-dir", str(run_dir)]
+            if dry_run:
+                cmd.append("--dry-run")
+            jobs[f] = (subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT), run_dir, time.time())
+            typer.echo(f"▶ {f.stem} → {run_dir}")
+        for f, (proc, run_dir, t0) in list(jobs.items()):
+            if proc.poll() is not None:
+                results[f] = (proc.returncode, run_dir, time.time() - t0)
+                del jobs[f]
+                typer.echo(f"{'✓' if proc.returncode == 0 else '✗'} {f.stem} ({time.time() - t0:.0f}s)")
+        time.sleep(2)
+    typer.echo("\nbrief | status | time | final video")
+    for f, (code, run_dir, secs) in results.items():
+        video = run_dir / "final.mp4"
+        typer.echo(f"{f.stem} | {'ok' if code == 0 else f'failed (see {run_dir}/run.log)'} | "
+                   f"{secs:.0f}s | {video if video.exists() else '-'}")
+    if any(code for code, _, _ in results.values()):
+        raise typer.Exit(1)
 
 
 def _single(stage: str, input_json: Path, dry_run: bool, seed: int | None, run_dir: Path | None) -> None:

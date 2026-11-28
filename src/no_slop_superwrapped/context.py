@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import random
 from dataclasses import dataclass
+from typing import Callable
 from datetime import datetime
 from pathlib import Path
 
@@ -16,6 +17,9 @@ class RunContext:
     tracer: Tracer
     dry_run: bool = False  # True: stages return dummy output, no API calls
     seed: int = 0
+    # set by the CLI's full `run`: called with (storyboard, enhanced) as soon as ideation
+    # finishes each storyboard, so rendering can start before the stage ends
+    on_storyboard: Callable[..., None] | None = None
 
     def __post_init__(self) -> None:
         self.rng = random.Random(self.seed)  # one seeded RNG per run → reproducible

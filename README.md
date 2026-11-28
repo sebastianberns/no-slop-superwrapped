@@ -12,9 +12,9 @@ stage reads the previous stage's JSON and writes its own, and every model call i
 ```
 briefs/x.md
    │
-   ▼  enhance    LOCAL · Claude Code + enhancement skill (Sebastian)
-   │             web fetch/search, curl → brand kit, product truth, reference images
-   │             → 01-enhanced.json, assets/
+   ▼  enhance    LOCAL · Claude Code + brand-extract skill (Sebastian) → outputs/<slug>/brandkit/
+   │             + fal understanding call → product truth, objective, audience, sounds
+   │             → 01-enhanced.json
    ▼  ideate     fal · Claude Opus 5.5 + whats-good skill (Sam)
    │             sample_constraints.py → concepts → concept gate (score.py) → storyboards
    │             → 02-storyboards.json
@@ -26,7 +26,7 @@ briefs/x.md
 
 | Stage | Module | Who | What it does |
 |---|---|---|---|
-| enhance | `stages/enhance.py` | Sebastian (skill) | Researches the brand and writes the brand kit (palette, type, voice, visual and sonic signatures), product truth, objective, audience and assumptions. Downloads real logo and product reference images to `<run>/assets/`. |
+| enhance | `stages/enhance.py`, `brandkit.py` | Sebastian (brand-extract skill) | Measures the brand from its live site into a validated kit (tokens, `BRAND.md`, logos, imagery). A fal call then adds product truth, objective, audience and brand sounds. |
 | ideate | `stages/ideate/` | ideation engine + Sam (whats-good skill) | Samples creative constraints, writes concepts, critiques and ranks them, then develops the best into shot-by-shot storyboards with automated checks. |
 | generate | `stages/generate.py` | open | Makes keyframes for both storyboards in parallel. Shots that show the product or logo are conditioned on the real reference images (FLUX 3 Klein edit). The whats-good keyframe gate picks one storyboard, and each of its shots becomes a clip by image-to-video (or a slow zoom for a near-static shot). |
 | assemble | `stages/assemble.py` | open | Trims each clip to its storyboard length, cuts them together at 1920×1080, and runs the whats-good final gate. Still to do: overlay text, end frame, composited UI (`Shot.finishing`), music and sound. |
@@ -54,27 +54,30 @@ pipeline. `skills.py` runs them in one of two ways:
 - **On fal** (`skills.run`): `SKILL.md` plus the reference `.md` files become the system
   prompt. No tools are available, so anything the skill needs is passed in as data.
 
-**Plugging in the enhancement skill (Sebastian):**
+**brand-extract (Sebastian)** is the enhancement step (`brandkit.py`, default
+`NOSLOP_ENHANCE_MODE=brandkit`):
 
-1. Put it at `.claude/skills/brief-enhancement/SKILL.md`, or anywhere else under
-   `.claude/skills/` and set `NOSLOP_ENHANCE_SKILL=<name>`. Until it's there, a built-in
-   prompt does the job.
-2. The pipeline asks it, through `claude -p` and a JSON schema, to return the
-   `EnhancementDraft` fields in `stages/enhance.py`. That's `EnhancedBrief` in
-   `contracts.py` without the brief itself:
-   - `brand_summary`
-   - `brand_kit`: palette, typography, voice, `visual_signatures`, `sonic_signatures`, dos, don'ts
-   - `products`
-   - `product_truth`
-   - `objective`
-   - `audience`
-   - `assets`: each with `id`, `kind`, `uri`, `owner` (brand or third party), `local_path`
-   - `assumptions`
-3. Downloaded files must be saved under `<run>/assets/`, with `local_path` set to the
-   absolute path. Assets pointing at missing files or files outside the run folder are
-   dropped.
-4. Shell commands must be single `curl`, `mkdir`, `file` or `ls` calls: no `cd`, `&&` or
-   pipes. Anything else is refused by the tool allowlist.
+1. It runs locally through `claude -p` and writes a measured kit to `outputs/<slug>/brandkit/`:
+   `brand.json` (tokens plus an `assets` list of source URLs, registered in fal Assets by the
+   skill's `register.py`) and `BRAND.md`. Media isn't downloaded, apart from inline-SVG logos. If
+   a kit already there passes the skill's `validate.py`, it's reused and costs nothing.
+2. The prompt adapts the skill to run without a person: write to the exact path, don't ask
+   questions, don't delete files, use single shell commands only, keep running
+   `validate.py` until it prints OK, then run `register.py`. The tool allowlist is `python3`, `agent-browser`,
+   `curl`, `mkdir`, `cp`, `mv`, `ls`, `file`, `ffprobe`, plus file reads, writes and web fetch.
+3. The pipeline validates the kit itself, then maps the measured values straight into
+   `BrandKit`. Each kit asset becomes a reference asset (source URL, fal asset id, a local path
+   for inline SVGs). When a shot needs one, generation downloads it once, converts it to PNG if
+   it isn't one (SVG via ffmpeg's librsvg, WebP), uploads it to fal storage, and conditions the
+   keyframe on it. Brand sites often block hotlinking, so the source URL isn't passed to the
+   model directly.
+4. One fal call then reads the brief, `BRAND.md` and `brand.json` to fill in what the kit
+   doesn't state: product truth, products, objective, audience, brand sounds, dos and don'ts.
+   `BRAND.md` itself is passed on to ideation as `brand_guide`.
+
+The older modes are still there: `NOSLOP_ENHANCE_MODE=local` runs any enhancement skill
+(`NOSLOP_ENHANCE_SKILL`) in Claude Code and saves to `<run>/assets/`, and `fal` runs it on fal
+with no tools.
 
 **whats-good (Sam)** supplies the pipeline's taste. Its scripts run locally as-is: `sample_constraints.py`
 picks the creative constraints, and `score.py` turns rubric scores into a verdict. Its `SKILL.md` and craft library are
@@ -102,7 +105,7 @@ claude                                                # log in once, used by loc
 | Variable | Needed for | Default |
 |---|---|---|
 | `FAL_KEY` | everything on fal | required |
-| `NOSLOP_ENHANCE_MODE` | `local` (Claude Code) or `fal` (no tools) | `local` |
+| `NOSLOP_ENHANCE_MODE` | `brandkit` (brand-extract), `local` (any skill in Claude Code) or `fal` (no tools) | `brandkit` |
 | `NOSLOP_ENHANCE_SKILL` | enhancement skill folder name | `brief-enhancement` |
 | `NOSLOP_FAL_LLM_MODEL` | LLM on fal | `anthropic/claude-opus-5.5` |
 | `NOSLOP_IMAGE_MODEL` / `NOSLOP_REF_IMAGE_MODEL` / `NOSLOP_VIDEO_MODEL` | fal models: keyframes / keyframes with brand references / video | `blackforestlabs/flux-3/text-to-image` / `blackforestlabs/flux-3/klein/edit-image` / `kling/v4/flash/image-to-video` |
@@ -114,6 +117,7 @@ claude                                                # log in once, used by loc
 
 ```sh
 uv run no-slop-superwrapped run briefs/04-granola.md                  # end to end
+uv run no-slop-superwrapped run-all briefs/hidden/                     # many briefs in parallel, summary table
 uv run no-slop-superwrapped run briefs/04-granola.md --dry-run        # placeholders, no API calls
 uv run no-slop-superwrapped enhance briefs/04-granola.md --run-dir outputs/04-granola/test
 uv run no-slop-superwrapped ideate outputs/04-granola/test/01-enhanced.json --run-dir outputs/04-granola/test

@@ -11,7 +11,7 @@ from no_slop_superwrapped.contracts import Asset, Shot
 from no_slop_superwrapped.stages import ideate
 from no_slop_superwrapped.stages.enhance import load_brief
 from no_slop_superwrapped.stages.ideate import checks
-from no_slop_superwrapped.stages.ideate.models import StoryboardDraft, WGConceptBatch
+from no_slop_superwrapped.stages.ideate.models import StoryboardDraft, WGConcept
 
 ROOT = Path(__file__).resolve().parents[1]
 CONCEPT_CRITERIA = [c["id"] for c in whatsgood.rubric()["stages"]["concept"]["criteria"]]
@@ -33,14 +33,16 @@ class FakeLLM:
 
     def __call__(self, prompt, schema, **kw):
         self.calls.append(schema.__name__)
-        if schema is WGConceptBatch:
-            picks = json.loads(prompt.split("<sampled_constraints>")[1].split("</sampled_constraints>")[0])
-            return WGConceptBatch(concepts=[{
-                "concept_id": f"c{i + 1}", "constraints": {k: p[k] for k in ("style", "emotion", "narrative_shape")},
-                "idea": f"idea {i + 1}", "logline": "l", "brand_device": "d",
+        if schema is WGConcept:
+            import re
+            p = json.loads(prompt.split("<sampled_constraints>")[1].split("</sampled_constraints>")[0])
+            cid = re.search(r'concept_id "(c\d+)"', prompt).group(1)
+            return WGConcept(**{
+                "concept_id": cid, "constraints": {k: p[k] for k in ("style", "emotion", "narrative_shape")},
+                "idea": f"idea {cid}", "logline": "l", "brand_device": "d",
                 "beats": [{"t": "0-2s", "visual": "v", "camera": "c", "sound": "s", "type": "none",
                            "needs_product_ref": True}],
-                "sound_plan": "s", "end_frame": "e", "risks": []} for i, p in enumerate(picks)])
+                "sound_plan": "s", "end_frame": "e", "risks": []})
         if schema is whatsgood.CritiqueBatch:
             out = []
             for i in range(1, 6):
@@ -92,7 +94,8 @@ def test_whats_good_flow(monkeypatch, ctx, enhanced):
     assert len(log["01-ep-133"]) == 5
     trace = json.loads((ctx.run_dir / "traces.json").read_text())
     names = [s["name"] for s in trace["steps"]]
-    for n in ["ideate.sample_constraints", "ideate.concepts", "ideate.critique_concepts",
+    assert names.count("ideate.concept") == 5
+    for n in ["ideate.sample_constraints", "ideate.critique_concepts",
               "ideate.develop", "ideate.revise"]:
         assert n in names
     tools = {c["tool"] for s in trace["steps"] for c in s["tool_calls"]}
@@ -149,3 +152,21 @@ def test_checks_catch_pipeline_infeasible_shots():
     text = "\n".join(checks.check(board, {"logo"}))
     for tag in ["near-static", "unknown assets", "timecodes", "composite"]:
         assert tag in text, tag
+
+
+def test_autofix_fixes_mechanics_and_leaves_judgement():
+    from no_slop_superwrapped.contracts import Concept, Storyboard, Territory
+    c = Concept(id="c1", title="t", logline="l", hook="h", rationale="r",
+                territory=Territory(format="f", tone="t", structure="s"))
+    mk = lambda i, d, **kw: Shot(**{"id": f"s{i}", "duration_s": d, "purpose": "build",
+                                    "keyframe_prompt": "k", "motion_prompt": "m", **kw})
+    board = Storyboard(concept=c, shots=[
+        mk(1, 5.0, render="image_kenburns", reference_asset_ids=["logo", "made-up"]),
+        mk(2, 9.0, render="image_kenburns"), mk(3, 2.0), mk(4, 1.0, overlay_text="an elevated way")])
+    fixed = checks.autofix(board, {"logo"})
+    left = checks.check(fixed, {"logo"})
+    assert fixed.shots[0].purpose == "hook" and fixed.shots[0].duration_s <= 3
+    assert 15 <= fixed.duration_s <= 20
+    assert all(1.5 <= s.duration_s <= 6 for s in fixed.shots)
+    assert fixed.shots[0].reference_asset_ids == ["logo"] and fixed.shots[1].render == "i2v"
+    assert left and all("no-stock-phrasing" in f for f in left)  # judgement left for the LLM

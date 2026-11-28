@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from concurrent.futures import ThreadPoolExecutor
 from typing import Any
 
 from pydantic import BaseModel
@@ -11,7 +12,7 @@ from ... import llm, whatsgood
 from ...context import RunContext
 from ...contracts import Concept, EnhancedBrief, Storyboard, Territory
 from . import checks, prompts
-from .models import StoryboardDraft, WGConcept, WGConceptBatch
+from .models import StoryboardDraft, WGConcept
 
 
 def _j(obj) -> str:
@@ -36,18 +37,36 @@ def sample(enhanced: EnhancedBrief, n: int, ctx: RunContext) -> list[dict[str, A
 
 
 def concepts(enhanced: EnhancedBrief, picks: list[dict[str, Any]], ctx: RunContext) -> list[Concept]:
-    with ctx.tracer.step("ideate.concepts", inputs={"n": len(picks)}) as step:
-        prompt = prompts.CONCEPTS.format(
-            n=len(picks), pipeline=prompts.PIPELINE_CONSTRAINTS,
-            enhanced=_j(enhanced.model_dump(exclude={"brief": {"raw"}, "assets": True})),
-            assets=_j(_assets(enhanced)), constraints=_j(picks),
-        )
-        step.prompt = prompt
-        batch = llm.structured(prompt, WGConceptBatch, system=whatsgood.system_prompt(),
-                               effort="high", max_tokens=32000)
-        out = [_to_concept(c, picks[i] if i < len(picks) else None) for i, c in enumerate(batch.concepts)]
-        step.outputs = {"concepts": [c.detail for c in out]}
-        return out
+    """One LLM call per sampled constraint set, all in parallel. The sampler already
+    guarantees the sets differ, so the calls don't need to see each other."""
+    shared = {
+        "pipeline": prompts.PIPELINE_CONSTRAINTS,
+        "enhanced": _j(enhanced.model_dump(exclude={"brief": {"raw"}, "assets": True})),
+        "assets": _j(_assets(enhanced)),
+    }
+
+    def one(i: int, pick: dict[str, Any]) -> Concept | None:
+        cid = f"c{i + 1}"
+        with ctx.tracer.step("ideate.concept", inputs={"concept_id": cid, "constraints": pick}) as step:
+            prompt = prompts.CONCEPT.format(concept_id=cid, constraints=_j(pick), **shared)
+            step.prompt = prompt
+            c = llm.structured(prompt, WGConcept, system=whatsgood.system_prompt(),
+                               effort="high", max_tokens=16000)
+            concept = _to_concept(c.model_copy(update={"concept_id": cid}), pick)
+            step.outputs = concept.detail
+            return concept
+
+    with ThreadPoolExecutor(max_workers=len(picks)) as pool:
+        futures = [pool.submit(one, i, p) for i, p in enumerate(picks)]
+    out = []
+    for f in futures:
+        try:
+            out.append(f.result())
+        except Exception:  # traced on its step; the other concepts carry on
+            pass
+    if not out:
+        raise RuntimeError("ideate: every concept call failed (see trace)")
+    return out
 
 
 def _to_concept(c: WGConcept, pick: dict[str, Any] | None) -> Concept:

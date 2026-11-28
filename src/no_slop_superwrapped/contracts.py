@@ -23,6 +23,7 @@ class Brief(BaseModel):
     url: str | None = None
     description: str
     raw: str
+    path: str | None = None  # the brief file, if it came from one
 
 
 # --------------------------------------------------------------------------- enhance
@@ -76,6 +77,8 @@ class EnhancedBrief(BaseModel):
     assumptions: list[str] = Field(
         default_factory=list, description="Anything inferred rather than stated in the brief"
     )
+    brand_guide: str = ""  # BRAND.md from the brand-extract kit: the brand's own rules, verbatim
+    brandkit_dir: str | None = None  # outputs/<slug>/brandkit, if one was used
 
 
 # --------------------------------------------------------------------------- ideate
