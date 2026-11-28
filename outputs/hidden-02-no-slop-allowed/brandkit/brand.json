@@ -1,0 +1,386 @@
+{
+  "name": "No Slop Allowed",
+  "product": "A Creative Harness Hackathon by 36 Labs X fal",
+  "slug": "hidden-02-no-slop-allowed",
+  "tagline": "Build a creative harness that turns a brief into content worth paying attention to.",
+  "description": "No Slop Allowed is a one-day creative AI hackathon co-hosted by 36 Labs (a seed-stage AI startup improving how models reason about creative decisions) and fal (the generative media platform with image, video and audio models behind one API). Teams build systems that explore ideas, critique their own output and make it better, competing for $4,000 in prizes at Ramen Space, Dalston, London on Saturday 28 November 2026.",
+  "sourceUrl": "https://luma.com/x0qhqiyl",
+  "capturedAt": "2026-11-28",
+  "assets": [
+    {
+      "id": "logo-36labs",
+      "type": "image",
+      "url": "https://images.lumacdn.com/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png",
+      "caption": "36 Labs logo: wide extended off-white '36' numerals on a near-black square, the organiser's Luma avatar",
+      "fal_asset_id": "dc5fenkregja86bhnr4g",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bef/2rXPlhrg-7n8OCqZmqU2S_2d62232d-fa3d-40db-8dc5-cc08edd76779.png"
+    },
+    {
+      "id": "logo-fal-mark",
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13abdc166c414048332_fal-icon-favicon.png",
+      "caption": "fal symbol: white rounded four-lobed cross with a pink circle cut-out, on a pink rounded-square tile",
+      "fal_asset_id": "dc5fep4regj41qbhntq0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bf0/grv8JMUr1rAZr_wjUg_ds_6adae13abdc166c414048332_fal-icon-favicon.png"
+    },
+    {
+      "id": "key-art-cover",
+      "type": "image",
+      "url": "https://images.lumacdn.com/uploads/xh/bcdbccdb-f374-479f-a8bb-896d104e978b.png",
+      "caption": "Event key art, square: white '36 x fal' lockup centred on a flowing halftone-dot gradient band (orange, red, magenta, violet) over grainy black, footer line 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'",
+      "fal_asset_id": "dc5fer4regja86bho17g",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bf0/N0WEpn_FSU2qxs-Rk-PZC_bcdbccdb-f374-479f-a8bb-896d104e978b.png"
+    },
+    {
+      "id": "social-card",
+      "type": "image",
+      "url": "https://images.lumacdn.com/event-social/ny/456d9450-2e42-4310-b7a6-f18dffc653f7.png",
+      "caption": "Luma-generated 1200x630 social card: event title in white sans on a maroon-to-magenta gradient, the square key art on the right, white RSVP pill",
+      "fal_asset_id": "dc5fescregj41qbho46g",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bf1/6w3g1-tugHJZR_iCjJ8Yv_456d9450-2e42-4310-b7a6-f18dffc653f7.png"
+    }
+  ],
+  "fal_collection_id": null,
+  "logo": {
+    "primary": "key-art-cover",
+    "mark": "logo-36labs",
+    "alternates": [
+      "logo-fal-mark"
+    ],
+    "notes": "The event has no standalone logo file. Its identity is the co-brand lockup '36 x fal' in white, shown in the key art: the 36 Labs wide numerals, a light multiplication sign, then the fal symbol and lowercase 'fal' wordmark, all on one baseline at roughly equal cap height. The event name 'No Slop Allowed' is set small in a plain white sans, never as a logo. Put both marks on dark or saturated gradient backgrounds only, in white. Keep clear space of at least the height of the '36' numerals around the lockup. Do not recolor the marks, put them on the pink fal tile and the 36 square together, or add the Luma wordmark."
+  },
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#151011",
+      "oklch": "oklch(18.0% 0.009 4)",
+      "name": "Grain Black",
+      "usage": "Page/frame background. The Luma page uses the 'grain-dark' theme; the key art background is near-black #0d0d0d with film grain.",
+      "source": "--brand-100 on Luma event page; theme_meta grain-dark"
+    },
+    {
+      "role": "surface",
+      "hex": "#211015",
+      "oklch": "oklch(19.9% 0.030 1)",
+      "name": "Wine Black",
+      "usage": "Cards and panels on the dark background",
+      "source": "--brand-90"
+    },
+    {
+      "role": "foreground",
+      "hex": "#fef1f4",
+      "oklch": "oklch(96.9% 0.015 2)",
+      "name": "Blush White",
+      "usage": "Primary text and logos. Pure #ffffff is used in the key art.",
+      "source": "--brand-5; key art type is white"
+    },
+    {
+      "role": "muted",
+      "hex": "#b7b3b4",
+      "oklch": "oklch(77.0% 0.005 0)",
+      "name": "Ash",
+      "usage": "Secondary text, metadata",
+      "source": "--secondary-color"
+    },
+    {
+      "role": "border",
+      "hex": "#341720",
+      "oklch": "oklch(25.0% 0.048 1)",
+      "name": "Deep Plum",
+      "usage": "Dividers, nav background",
+      "source": "--brand-80 / --nav-bg-color"
+    },
+    {
+      "role": "accent",
+      "hex": "#d53f76",
+      "oklch": "oklch(60.0% 0.190 3)",
+      "name": "Cranberry",
+      "usage": "Primary UI accent, links and highlights. The most frequent saturated color on the page.",
+      "source": "--brand-40 / --brand-content-color (75 occurrences)"
+    },
+    {
+      "role": "accent-secondary",
+      "hex": "#ff7a1a",
+      "oklch": "oklch(72.4% 0.187 49)",
+      "name": "Flare Orange",
+      "usage": "Warm outer edge of the key-art gradient band. Use it for glows and edges, not as a text color.",
+      "source": "estimated by eye from key-art-cover (no pixel sampler available)"
+    },
+    {
+      "role": "accent-tertiary",
+      "hex": "#e0189a",
+      "oklch": "oklch(60.6% 0.245 348)",
+      "name": "Hot Magenta",
+      "usage": "Middle of the key-art gradient",
+      "source": "estimated by eye from key-art-cover"
+    },
+    {
+      "role": "accent-quaternary",
+      "hex": "#7b2cf0",
+      "oklch": "oklch(53.0% 0.261 293)",
+      "name": "Electric Violet",
+      "usage": "Cool core of the key-art gradient, behind the lockup",
+      "source": "estimated by eye from key-art-cover"
+    },
+    {
+      "role": "signal-red",
+      "hex": "#ff1f3d",
+      "oklch": "oklch(63.9% 0.246 23)",
+      "name": "Signal Red",
+      "usage": "Gradient band between orange and magenta",
+      "source": "estimated by eye from key-art-cover"
+    },
+    {
+      "role": "button",
+      "hex": "#ca346e",
+      "oklch": "oklch(56.9% 0.190 2)",
+      "name": "RSVP Pink",
+      "usage": "Primary button background with white label",
+      "source": "--event-primary-button-bg-color (hover #d46688)"
+    },
+    {
+      "role": "fal-pink",
+      "hex": "#f580c4",
+      "oklch": "oklch(75.1% 0.162 346)",
+      "name": "fal Pink",
+      "usage": "Color of the fal icon tile. Use it only when referencing fal alone.",
+      "source": "estimated by eye from logo-fal-mark favicon"
+    }
+  ],
+  "colorModes": {
+    "light": [
+      {
+        "role": "background",
+        "hex": "#ffe8ed",
+        "oklch": "oklch(94.9% 0.027 5)",
+        "usage": "Luma light-theme tint",
+        "source": "--brand-color-high-contrast; theme-color #ffecf0"
+      }
+    ]
+  },
+  "contrast": [
+    {
+      "fg": "foreground",
+      "bg": "background",
+      "ratio": 17.15,
+      "aa": true
+    },
+    {
+      "fg": "foreground",
+      "bg": "surface",
+      "ratio": 16.62,
+      "aa": true
+    },
+    {
+      "fg": "muted",
+      "bg": "background",
+      "ratio": 9.08,
+      "aa": true
+    },
+    {
+      "fg": "accent",
+      "bg": "background",
+      "ratio": 4.31,
+      "aa": false,
+      "note": "AA for large text only. Use #e05a86 (--brand-30, 5.36:1) for small accent text."
+    },
+    {
+      "fg": "#ffffff",
+      "bg": "button",
+      "ratio": 4.97,
+      "aa": true
+    },
+    {
+      "fg": "#ffffff",
+      "bg": "accent",
+      "ratio": 4.37,
+      "aa": false,
+      "note": "large text only"
+    },
+    {
+      "fg": "accent-secondary",
+      "bg": "background",
+      "ratio": 7.23,
+      "aa": true
+    }
+  ],
+  "gradients": [
+    "linear-gradient(100deg, #ff7a1a 0%, #ff1f3d 30%, #e0189a 60%, #7b2cf0 100%) /* key-art band, estimated; rendered as a halftone dot screen with a soft white-hot fringe where it meets black */",
+    "linear-gradient(120deg, #51122a 0%, #a82d5b 50%, #b0208f 100%) /* social-card backdrop, approximate, Luma generated */"
+  ],
+  "typography": {
+    "display": {
+      "family": "36 Labs wordmark (custom wide extended grotesk)",
+      "fallbacks": [
+        "Unbounded",
+        "Archivo Expanded",
+        "sans-serif"
+      ],
+      "weights": [
+        700,
+        800
+      ],
+      "urls": [],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&display=swap",
+      "notes": "The '36' mark is drawn lettering. Unbounded stands in for it. Use it for short display words and numerals only."
+    },
+    "body": {
+      "family": "Inter",
+      "fallbacks": [
+        "system-ui",
+        "-apple-system",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "urls": [],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap",
+      "notes": "The key-art footer and Luma page title are set in a neutral grotesk that looks like Inter (from brand knowledge: Luma uses Inter). The --title-font variable did not resolve because CSS was unreachable."
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "fallbacks": [
+        "ui-monospace",
+        "monospace"
+      ],
+      "weights": [
+        400
+      ],
+      "urls": [],
+      "notes": "Not observed. Optional, for code or harness UI when showing the 'builder' side."
+    },
+    "scale": {
+      "h1": "~32px/1.15 semibold (Luma event title)",
+      "body": "16px/1.5",
+      "caption": "13-14px, used for the key-art footer line"
+    }
+  },
+  "voice": {
+    "adjectives": [
+      "direct",
+      "ambitious",
+      "builder-to-builder",
+      "anti-slop",
+      "warm"
+    ],
+    "tone": "Confident and plain-spoken invitation to builders. It frames creative AI as a craft problem: taste, judgement and self-critique, not prompting. Short declarative challenge lines, then practical logistics.",
+    "person": "we/you (\"We'll provide starting briefs; you bring your approach.\")",
+    "casing": "Sentence case for body copy. Title Case in the event name ('No Slop Allowed', 'Creative Harness Hackathon'). Lowercase 'fal' always.",
+    "messagingPillars": [
+      "Content worth paying attention to, not slop",
+      "Systems that explore, choose, critique and improve their own output",
+      "The frontier of creative AI: image, video and audio through one API",
+      "Community: a full day of building with other builders, prizes and hiring"
+    ],
+    "vocabulary": {
+      "use": [
+        "creative harness",
+        "brief",
+        "worth watching",
+        "worth paying attention to",
+        "builders",
+        "frontier",
+        "critiques its own output",
+        "creative decisions",
+        "slop"
+      ],
+      "avoid": [
+        "revolutionary",
+        "unleash",
+        "game-changing",
+        "magic",
+        "AI-generated (as a selling point)",
+        "emoji-heavy hype"
+      ]
+    },
+    "examples": [
+      {
+        "kind": "headline",
+        "text": "No Slop Allowed",
+        "page": "/x0qhqiyl"
+      },
+      {
+        "kind": "headline",
+        "text": "Your challenge: build a creative harness that turns a brief into content worth paying attention to.",
+        "page": "/x0qhqiyl"
+      },
+      {
+        "kind": "body",
+        "text": "Build a system that explores ideas, chooses how to bring them to life, critiques its own output and makes it better.",
+        "page": "/x0qhqiyl"
+      },
+      {
+        "kind": "body",
+        "text": "Your job is to build the intelligence that makes something worth watching.",
+        "page": "/x0qhqiyl"
+      },
+      {
+        "kind": "body",
+        "text": "36 Labs has partnered with fal for No Slop Allowed - a full day of building at the frontier of creative AI.",
+        "page": "/x0qhqiyl"
+      }
+    ]
+  },
+  "imagery": {
+    "style": "Bold abstract graphic. A single flowing liquid band of hot gradient (orange to red to magenta to violet), rendered as a halftone dot screen with a white-hot fringe, on grainy near-black. Print and risograph texture rather than glossy 3D.",
+    "subjects": [
+      "abstract gradient flow",
+      "co-brand lockup",
+      "event metadata line"
+    ],
+    "treatment": "Halftone dots, film grain, high saturation against deep black, lots of negative space, centred white type",
+    "avoid": [
+      "glossy 3D blobs",
+      "purple-on-white SaaS gradients",
+      "stock photos of people at laptops",
+      "robot or brain clichés",
+      "AI-art fantasy scenes",
+      "lens flares"
+    ],
+    "samples": [
+      {
+        "asset": "key-art-cover",
+        "kind": "hero",
+        "caption": "Square key art with 36 x fal lockup on halftone gradient"
+      },
+      {
+        "asset": "social-card",
+        "kind": "social",
+        "caption": "Luma social card, 1200x630"
+      }
+    ]
+  },
+  "videos": [],
+  "embeds": [],
+  "event": {
+    "date": "2026-11-28",
+    "time": "09:00-18:00 Europe/London",
+    "venue": "Ramen Space, Unit 6, Sledge Tower, Dalston Square, London E8 3GP, UK",
+    "hosts": [
+      "36 Labs",
+      "fal"
+    ],
+    "prizes": "$4,000"
+  },
+  "layout": {
+    "radius": "Cards ~12px (Luma --card-border-radius). Buttons are full pills (100px/1000px).",
+    "borderWeight": "0.5px inset hairlines (inset 0 0 0 .5px var(--divider-color))",
+    "shadow": "Soft glassy: inset 0 0 0 .5px #ffffff80, inset 0 1px 3px #ffffff40, 0 1px 4px #00000059",
+    "spacing": "--gap 1.25rem; --card-padding 1rem",
+    "postureRules": [
+      "Dark first: grain-black ground, white type, one saturated gradient element",
+      "Centre the lockup and leave most of the frame empty or gradient",
+      "Metadata goes in one small line separated by middots (·)",
+      "Pill-shaped white or pink CTA buttons",
+      "Rounded cards (~12px) with hairline borders, not heavy shadows"
+    ]
+  },
+  "motion": {
+    "notes": "No motion observed on the page. Inferred: slow, liquid drift of the gradient band and a subtle halftone/grain shimmer. Keep cuts confident and avoid bouncy easing."
+  }
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "logo-primary-png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Louis_Vuitton_logo_and_wordmark.svg/1920px-Louis_Vuitton_logo_and_wordmark.svg.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffpkregja86bhpl5g",
+        "vector_id": "dc5ffpkregja86bhpl5g",
+        "request_id": "upload:cbe33aa2aa4c7117210e4afab0c6bb5f",
+        "url": "https://v3b.fal.media/files/b/0ab44bfd/gvxYX68N1ruLi5uNOvLTT_1920px-Louis_Vuitton_logo_and_wordmark.svg.png",
+        "type": "image",
+        "title": "Louis Vuitton LV monogram and wordmark lockup, black, 192...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:48:54.632Z",
+        "source": "upload",
+        "prompt": "Louis Vuitton LV monogram and wordmark lockup, black, 1920px PNG raster of the SVG",
+        "width": 1920,
+        "height": 2342,
+        "content_type": "image/png",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "storefront-paris-trunk",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Louis_Vuitton_%40_Paris_%2825741164594%29.jpg/1920px-Louis_Vuitton_%40_Paris_%2825741164594%29.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffrcregj9fc3hpo0g",
+        "vector_id": "dc5ffrcregj9fc3hpo0g",
+        "request_id": "upload:94012b6c1cfa1a3df0ceb52dc77aa6d3",
+        "url": "https://v3b.fal.media/files/b/0ab44bfd/9FNE2D9IfP2k7raxn-1zk_1920px-Louis_Vuitton_%2540_Paris_%252825741164594%2529.jpg",
+        "type": "image",
+        "title": "Paris building wrapped as a giant Louis Vuitton trunk: wh...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:01.089Z",
+        "source": "upload",
+        "prompt": "Paris building wrapped as a giant Louis Vuitton trunk: white striped canvas, black studded lozine trim, brass corners and lock, against a blue sky between Haussmann facades",
+        "width": 1920,
+        "height": 1280,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "trunk-trianon-antique",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg/1920px-Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffssregj9fc3hpqd0",
+        "vector_id": "dc5ffssregj9fc3hpqd0",
+        "request_id": "upload:db1ca35e825cd46b76b1f95c7d6f6c7d",
+        "url": "https://v3b.fal.media/files/b/0ab44bfe/JZuGr1c-cE3d6FbFqgQOV_1920px-Antique_Louis_Vuitton_Trianon_Luggage%252C_Madrid%252C_Spain%252C_2016.jpg",
+        "type": "image",
+        "title": "Antique Louis Vuitton Trianon canvas trunk with wooden sl...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:07.069Z",
+        "source": "upload",
+        "prompt": "Antique Louis Vuitton Trianon canvas trunk with wooden slats and brass hardware, museum display",
+        "width": 1920,
+        "height": 1440,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "trunk-shoe-1920s",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg/1920px-1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffu4regj62dbhptg0",
+        "vector_id": "dc5ffu4regj62dbhptg0",
+        "request_id": "upload:302e6b82096abf098ed51c852f29a2d1",
+        "url": "https://v3b.fal.media/files/b/0ab44bff/Eem4VoYU_Z-1DMqP-dBzL_1920px-1920s_Louis_Vuitton_Shoe_Trunk_%25285774633834%2529.jpg",
+        "type": "image",
+        "title": "1920s Louis Vuitton monogram canvas shoe trunk, open, wit...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:12.767Z",
+        "source": "upload",
+        "prompt": "1920s Louis Vuitton monogram canvas shoe trunk, open, with fitted compartments, heritage craftsmanship",
+        "width": 1920,
+        "height": 2868,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "trunk-desk",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baul_escritorio_Louis_Vuitton.jpg/1920px-Baul_escritorio_Louis_Vuitton.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffvsregj9fc3hq0l0",
+        "vector_id": "dc5ffvsregj9fc3hq0l0",
+        "request_id": "upload:d421eef1118975a068839e0b0b282a4c",
+        "url": "https://v3b.fal.media/files/b/0ab44bff/xbYoCXSOWQnWMOSV4kE1B_1920px-Baul_escritorio_Louis_Vuitton.jpg",
+        "type": "image",
+        "title": "Louis Vuitton secretary desk trunk opened to reveal drawe...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:19.493Z",
+        "source": "upload",
+        "prompt": "Louis Vuitton secretary desk trunk opened to reveal drawers and writing surface, monogram canvas and brass",
+        "width": 1920,
+        "height": 1337,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "ad-1898",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Advertisement_for_Louis_Vuitton_July_1898.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fg1kregj62dbhq400",
+        "vector_id": "dc5fg1kregj62dbhq400",
+        "request_id": "upload:998f900b6b13b3cb889c979a72a6107a",
+        "url": "https://v3b.fal.media/files/b/0ab44c00/xUK8utDR_s_9EZQQx_6u6_Advertisement_for_Louis_Vuitton_July_1898.jpg",
+        "type": "image",
+        "title": "Louis Vuitton print advertisement from July 1898, engrave...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:26.010Z",
+        "source": "upload",
+        "prompt": "Louis Vuitton print advertisement from July 1898, engraved trunk illustrations and period typography",
+        "width": 788,
+        "height": 1024,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "store-brisbane-interior",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg/1920px-Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fg2sregja86bhqdp0",
+        "vector_id": "dc5fg2sregja86bhqdp0",
+        "request_id": "upload:15c2f2503f35b1e986cdd8246d0499ee",
+        "url": "https://v3b.fal.media/files/b/0ab44c01/KbSvma63JSYU7GRZIInKZ_1920px-Louis_Vuitton_Brisbane_shop%252C_2023%252C_01.jpg",
+        "type": "image",
+        "title": "Louis Vuitton Brisbane boutique interior: white columns, ...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:31.659Z",
+        "source": "upload",
+        "prompt": "Louis Vuitton Brisbane boutique interior: white columns, marble checkerboard floor, mannequins in black and white, holiday display with gift boxes and a vintage delivery car",
+        "width": 1920,
+        "height": 1481,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "store-singapore-marina-bay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg/1920px-Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fg44regj9fc3hqgjg",
+        "vector_id": "dc5fg44regj9fc3hqgjg",
+        "request_id": "upload:62454d8b529f24c6bb310e2bfef2c705",
+        "url": "https://v3b.fal.media/files/b/0ab44c01/7qaeMgy3sS2UAp-a0RQxm_1920px-Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg",
+        "type": "image",
+        "title": "Louis Vuitton Island Maison in Singapore, illuminated gla...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:36.875Z",
+        "source": "upload",
+        "prompt": "Louis Vuitton Island Maison in Singapore, illuminated glass polyhedral pavilion on the water at blue hour with pink clouds",
+        "width": 1920,
+        "height": 1103,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "store-paris-facade",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Tienda_Louis_Vuitton_Par%C3%ADs.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fg5sregja86bhqj4g",
+        "vector_id": "dc5fg5sregja86bhqj4g",
+        "request_id": "upload:a2686f798115aa59f914aff430375e16",
+        "url": "https://v3b.fal.media/files/b/0ab44c02/ZzBsxaGBXPWqMJxMDzHhd_Tienda_Louis_Vuitton_Par%25C3%25ADs.jpg",
+        "type": "image",
+        "title": "Louis Vuitton boutique facade in Paris, stone architectur...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:43.049Z",
+        "source": "upload",
+        "prompt": "Louis Vuitton boutique facade in Paris, stone architecture and window displays",
+        "width": 1200,
+        "height": 1600,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "fondation-foyer",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Louis_Vuitton_Foundation%2C_foyer.jpg/1920px-Louis_Vuitton_Foundation%2C_foyer.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fg7cregja86bhqmh0",
+        "vector_id": "dc5fg7cregja86bhqmh0",
+        "request_id": "upload:6ced7f78299e2c6b01a6b087619f1d4b",
+        "url": "https://v3b.fal.media/files/b/0ab44c02/zjuSDmVnmfIcd-fcldJ9Q_1920px-Louis_Vuitton_Foundation%252C_foyer.jpg",
+        "type": "image",
+        "title": "Foyer of the Fondation Louis Vuitton in Paris (Frank Gehr...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:49.967Z",
+        "source": "upload",
+        "prompt": "Foyer of the Fondation Louis Vuitton in Paris (Frank Gehry), glass sails and timber, art-patronage context",
+        "width": 1920,
+        "height": 1440,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  }
+]

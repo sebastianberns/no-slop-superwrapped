@@ -1,0 +1,327 @@
+[
+  {
+    "id": "logo-primary",
+    "url": "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/favicon-BaeAQNqa.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffhcregja86bhp6jg",
+        "vector_id": "dc5ffhcregja86bhp6jg",
+        "request_id": "upload:8230c17c2f5bb62418a1978de0dbad8c",
+        "url": "https://v3b.fal.media/files/b/0ab44bfa/3wqOEyO8o3zk0RfOkIlT6_favicon-BaeAQNqa.png",
+        "type": "image",
+        "title": "Drake Related mark: black registered-trademark symbol (ci...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:48:21.352Z",
+        "source": "upload",
+        "prompt": "Drake Related mark: black registered-trademark symbol (circled R) on white, 512px PNG favicon",
+        "width": 512,
+        "height": 512,
+        "content_type": "image/png",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "logo-mark-webp",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/favicon.webp",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fficregj9fc3hp80g",
+        "vector_id": "dc5fficregj9fc3hp80g",
+        "request_id": "upload:5bf905ca4458b45ead6fa05988f68d2d",
+        "url": "https://v3b.fal.media/files/b/0ab44bfa/614__8PDcWYuXZuod-iC2_favicon.webp",
+        "type": "image",
+        "title": "Drake Related circled-R mark, black on white (Shopify fil...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:48:25.862Z",
+        "source": "upload",
+        "prompt": "Drake Related circled-R mark, black on white (Shopify files copy, webp)",
+        "width": 512,
+        "height": 512,
+        "content_type": "image/png",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "social-card",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/cover-image_1b6f9254-77d4-4b0a-abdf-e3119f0ff44a.webp",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffjkregj9fc3hpa20",
+        "vector_id": "dc5ffjkregj9fc3hpa20",
+        "request_id": "upload:ffe4a63dec69cba17172e910b637bc31",
+        "url": "https://v3b.fal.media/files/b/0ab44bfa/XXJPf0eXO7I2yHh96tZZW_cover-image_1b6f9254-77d4-4b0a-abdf-e3119f0ff44a.webp",
+        "type": "image",
+        "title": "Isometric 3D render of Drake's recording studio, warm red...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:48:30.918Z",
+        "source": "upload",
+        "prompt": "Isometric 3D render of Drake's recording studio, warm red light, sectional sofa, mixing desk and keyboards; og:image social card",
+        "width": 1200,
+        "height": 630,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "room-front-frozen",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/front_frozen.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffl4regj62dbhpbsg",
+        "vector_id": "dc5ffl4regj62dbhpbsg",
+        "request_id": "upload:bada27c1df8dbe032a324a86255f5672",
+        "url": "https://v3b.fal.media/files/b/0ab44bfb/hurqeC3R_vZEdIDolfW9e_front_frozen.png",
+        "type": "image",
+        "title": "Isometric 3D render of a French-style mansion forecourt f...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:48:36.353Z",
+        "source": "upload",
+        "prompt": "Isometric 3D render of a French-style mansion forecourt frozen over with icicles, snow-covered G-Wagons and Rolls-Royce, warm lantern light at dusk",
+        "width": 1586,
+        "height": 992,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "room-studio-frozen",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/studio_frozen.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffmsregj62dbhpft0",
+        "vector_id": "dc5ffmsregj62dbhpft0",
+        "request_id": "upload:0ea504f7aac2b48e2aa38ab5d141340d",
+        "url": "https://v3b.fal.media/files/b/0ab44bfc/B7VZhD8bu8IMr2VbOGr4P_studio_frozen.png",
+        "type": "image",
+        "title": "Isometric render of a music studio completely frozen in i...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:48:43.458Z",
+        "source": "upload",
+        "prompt": "Isometric render of a music studio completely frozen in ice: sectional sofa, mic stand, mixing desk and synths covered in frost and icicles",
+        "width": 1672,
+        "height": 941,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "room-bedroom-frozen",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/bedroom_frozen.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffokregj62dbhpik0",
+        "vector_id": "dc5ffokregj62dbhpik0",
+        "request_id": "upload:e21a7aed57b42e7d2f7714b07482842c",
+        "url": "https://v3b.fal.media/files/b/0ab44bfc/3zfDNr8NFcmaI8yK1LxIU_bedroom_frozen.png",
+        "type": "image",
+        "title": "Isometric render of a luxury bedroom frozen over, icy blu...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:48:50.242Z",
+        "source": "upload",
+        "prompt": "Isometric render of a luxury bedroom frozen over, icy blue-grey palette, bed, sofa and curtains hung with icicles",
+        "width": 1586,
+        "height": 992,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "room-closet-frozen",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/closet_frozen.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffq4regj62dbhpm20",
+        "vector_id": "dc5ffq4regj62dbhpm20",
+        "request_id": "upload:e7a19a72c4e095c173c4f43817f81349",
+        "url": "https://v3b.fal.media/files/b/0ab44bfd/HLhyIv7lp_qBJMq-CqkjG_closet_frozen.png",
+        "type": "image",
+        "title": "Isometric render of a walk-in sneaker and clothing closet...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:48:56.360Z",
+        "source": "upload",
+        "prompt": "Isometric render of a walk-in sneaker and clothing closet frozen in ice, shelves of sneakers, clothing rack, dark tones with frost",
+        "width": 1586,
+        "height": 992,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "room-pool-frozen",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/pool_frozen.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffrkregj9fc3hpoog",
+        "vector_id": "dc5ffrkregj9fc3hpoog",
+        "request_id": "upload:58f318de33ee64007920ceeb3063e02e",
+        "url": "https://v3b.fal.media/files/b/0ab44bfe/af-R0dqmEB0TKQvRNGLf5_pool_frozen.png",
+        "type": "image",
+        "title": "Overhead isometric render of a frozen swimming pool with ...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:02.633Z",
+        "source": "upload",
+        "prompt": "Overhead isometric render of a frozen swimming pool with pink pool floats locked in ice, striped cabanas, snow-white deck",
+        "width": 1586,
+        "height": 992,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "room-kitchen-frozen",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/kitchen_frozen.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fft4regj62dbhpr1g",
+        "vector_id": "dc5fft4regj62dbhpr1g",
+        "request_id": "upload:1c245dbba39b0de19942efebf19958e4",
+        "url": "https://v3b.fal.media/files/b/0ab44bfe/naK24Xs1KqwBXQg9fkU9v_kitchen_frozen.png",
+        "type": "image",
+        "title": "Isometric render of a marble kitchen island and long dini...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:08.381Z",
+        "source": "upload",
+        "prompt": "Isometric render of a marble kitchen island and long dining table frozen with icicles, pale icy palette",
+        "width": 1586,
+        "height": 992,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "room-air-drake-frozen",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/air_drake_frozen.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5ffukregj9fc3hpu90",
+        "vector_id": "dc5ffukregj9fc3hpu90",
+        "request_id": "upload:f91f8bff6f62727749cbb32f93604716",
+        "url": "https://v3b.fal.media/files/b/0ab44bff/rVbSn3pi9a8roaHHgapeI_air_drake_frozen.png",
+        "type": "image",
+        "title": "Isometric render of a private jet cabin (Air Drake) froze...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:14.592Z",
+        "source": "upload",
+        "prompt": "Isometric render of a private jet cabin (Air Drake) frozen over, armchairs, table and luggage coated in frost",
+        "width": 1586,
+        "height": 992,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "room-el-chico-frozen",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/gallery_frozen.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fg0kregj9fc3hq2c0",
+        "vector_id": "dc5fg0kregj9fc3hq2c0",
+        "request_id": "upload:de4839ae4491c51dc0ceab67b7e2cbc2",
+        "url": "https://v3b.fal.media/files/b/0ab44bff/hxKRT_YWKs1KzM9Ks1MKp_gallery_frozen.png",
+        "type": "image",
+        "title": "Isometric render of the El Chico Studios workshop/gallery...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:22.488Z",
+        "source": "upload",
+        "prompt": "Isometric render of the El Chico Studios workshop/gallery frozen in snow, clothing racks, work tables and bicycle under icicles",
+        "width": 1586,
+        "height": 992,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "product-sss4u-vinyl",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/20250331_SSS4U_VINYL.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fg24regja86bhq5a0",
+        "vector_id": "dc5fg24regja86bhq5a0",
+        "request_id": "upload:b42c0e17f2ad5c26ab35fe28ef72ae8e",
+        "url": "https://v3b.fal.media/files/b/0ab44c00/3FMpJuy0FqravK9CI11un_20250331_SSS4U_VINYL.jpg",
+        "type": "image",
+        "title": "PARTYNEXTDOOR & Drake $ome $exy $ongs 4 U LP, opaque red ...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:28.180Z",
+        "source": "upload",
+        "prompt": "PARTYNEXTDOOR & Drake $ome $exy $ongs 4 U LP, opaque red vinyl product shot",
+        "width": 3200,
+        "height": 3200,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "product-fatd-tee",
+    "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_FRONT.jpg",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fg3kregj62dbhqes0",
+        "vector_id": "dc5fg3kregj62dbhqes0",
+        "request_id": "upload:dd1898626730b143c1270e8a788ed58c",
+        "url": "https://v3b.fal.media/files/b/0ab44c01/ZXJR04ct3OjsG3Rxguokv_FATD_BLACK_FRONT.jpg",
+        "type": "image",
+        "title": "For All The Dogs black t-shirt, front, flat product shot",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:49:34.083Z",
+        "source": "upload",
+        "prompt": "For All The Dogs black t-shirt, front, flat product shot",
+        "width": 2200,
+        "height": 2200,
+        "content_type": "image/jpeg",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  }
+]

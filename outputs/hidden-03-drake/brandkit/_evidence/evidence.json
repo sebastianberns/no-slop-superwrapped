@@ -1,0 +1,377 @@
+{
+  "source_url": "https://drakerelated.com/",
+  "errors": [
+    "render failed, using static HTML: Command '['npx', 'agent-browser', 'open', 'https://drakerelated.com/']' timed out after 60 seconds"
+  ],
+  "final_url": "https://drakerelated.com/rooms/front",
+  "title": "Drake Related \u2013 The Official Website of Drake",
+  "meta": {
+    "og:title": "Drake Related \u2013 The Official Website of Drake",
+    "twitter:title": "Drake Related \u2013 The Official Website of Drake",
+    "og:image": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/cover-image_1b6f9254-77d4-4b0a-abdf-e3119f0ff44a.webp?v=1686597752",
+    "description": "Drake Related is the official website of Drake. Shop Drake products \u2022 Certified Lover Boy \u2022 NOCTA \u2022 Better World Fragrance House \u2022 El Chico Studios",
+    "og:description": "Drake Related is the official website of Drake. Shop Drake products \u2022 Certified Lover Boy \u2022 NOCTA \u2022 Better World Fragrance House \u2022 El Chico Studios",
+    "twitter:description": "Drake Related is the official website of Drake. Shop Drake products \u2022 Certified Lover Boy \u2022 NOCTA \u2022 Better World Fragrance House \u2022 El Chico Studios",
+    "twitter:site": "@drakerelated",
+    "twitter:creator": "@drakerelated",
+    "og:url": "https://drakerelated.com/rooms/front"
+  },
+  "color_frequency": [
+    [
+      "#000",
+      20
+    ],
+    [
+      "#fff",
+      18
+    ],
+    [
+      "rgba(0, 0, 0, 0.2)",
+      4
+    ],
+    [
+      "rgba(0, 0, 0, 0.3)",
+      4
+    ],
+    [
+      "#9da3af",
+      3
+    ],
+    [
+      "#e2e0e1",
+      2
+    ],
+    [
+      "#5e5e5e",
+      2
+    ],
+    [
+      "oklch(26.9% 0 0)",
+      2
+    ],
+    [
+      "#ccc",
+      1
+    ],
+    [
+      "rgb(from red r g b)",
+      1
+    ],
+    [
+      "oklch(63.7% .237 25.331)",
+      1
+    ],
+    [
+      "oklch(57.7% .245 27.325)",
+      1
+    ],
+    [
+      "oklch(70.4% .04 256.788)",
+      1
+    ],
+    [
+      "oklch(87.2% .01 258.338)",
+      1
+    ],
+    [
+      "oklch(55.1% .027 264.364)",
+      1
+    ],
+    [
+      "oklch(87.1% .006 286.286)",
+      1
+    ],
+    [
+      "oklch(92.2% 0 0)",
+      1
+    ],
+    [
+      "oklch(87% 0 0)",
+      1
+    ],
+    [
+      "oklch(70.8% 0 0)",
+      1
+    ]
+  ],
+  "css_variables": {
+    "--tw-translate-x": "100%",
+    "--tw-translate-y": "-50%",
+    "--tw-translate-z": "0",
+    "--tw-scale-x": "-100%",
+    "--tw-scale-y": "1",
+    "--tw-scale-z": "1",
+    "--tw-rotate-x": "initial",
+    "--tw-rotate-y": "initial",
+    "--tw-rotate-z": "initial",
+    "--tw-skew-x": "initial",
+    "--tw-skew-y": "initial",
+    "--tw-space-y-reverse": "0",
+    "--tw-border-style": "none",
+    "--tw-leading": "var(--leading-tight)",
+    "--tw-font-weight": "var(--font-weight-bold)",
+    "--tw-shadow": "0 0 10px 5px var(--tw-shadow-color,#00000040)",
+    "--tw-shadow-color": "color-mix(in oklab,var(--color-neutral-800)var(--tw-shadow-alpha),transparent)",
+    "--tw-shadow-alpha": "100%",
+    "--tw-inset-shadow": "0 0 #0000",
+    "--tw-inset-shadow-color": "initial",
+    "--tw-inset-shadow-alpha": "100%",
+    "--tw-ring-color": "transparent",
+    "--tw-ring-shadow": "var(--tw-ring-inset,)0 0 0 calc(0px + var(--tw-ring-offset-width))var(--tw-ring-color,currentcolor)",
+    "--tw-inset-ring-color": "initial",
+    "--tw-inset-ring-shadow": "0 0 #0000",
+    "--tw-ring-inset": "initial",
+    "--tw-ring-offset-width": "0px",
+    "--tw-ring-offset-color": "#fff",
+    "--tw-ring-offset-shadow": "0 0 #0000",
+    "--tw-blur": "blur(var(--blur-xl))",
+    "--tw-brightness": "initial",
+    "--tw-contrast": "initial",
+    "--tw-grayscale": "initial",
+    "--tw-hue-rotate": "initial",
+    "--tw-invert": "initial",
+    "--tw-opacity": "initial",
+    "--tw-saturate": "initial",
+    "--tw-sepia": "initial",
+    "--tw-drop-shadow": "initial",
+    "--tw-drop-shadow-color": "initial",
+    "--tw-drop-shadow-alpha": "100%",
+    "--tw-drop-shadow-size": "initial",
+    "--tw-duration": ".5s",
+    "--tw-ease": "var(--ease-out)",
+    "--tw-content": "\"\"",
+    "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+    "--color-red-500": "oklch(63.7% .237 25.331)",
+    "--color-red-600": "oklch(57.7% .245 27.325)",
+    "--color-slate-400": "oklch(70.4% .04 256.788)",
+    "--color-gray-300": "oklch(87.2% .01 258.338)",
+    "--color-gray-500": "oklch(55.1% .027 264.364)",
+    "--color-zinc-300": "oklch(87.1% .006 286.286)",
+    "--color-neutral-200": "oklch(92.2% 0 0)",
+    "--color-neutral-300": "oklch(87% 0 0)",
+    "--color-neutral-400": "oklch(70.8% 0 0)",
+    "--color-neutral-800": "oklch(26.9% 0 0)",
+    "--color-black": "#000",
+    "--color-white": "#fff",
+    "--spacing": ".25rem",
+    "--breakpoint-md": "48rem",
+    "--breakpoint-lg": "64rem",
+    "--breakpoint-xl": "80rem",
+    "--container-sm": "24rem",
+    "--container-md": "28rem",
+    "--container-3xl": "48rem",
+    "--container-7xl": "80rem",
+    "--text-xs": ".75rem",
+    "--text-xs--line-height": "calc(1/.75)",
+    "--text-sm": ".875rem",
+    "--text-sm--line-height": "calc(1.25/.875)",
+    "--text-base": "1rem",
+    "--text-base--line-height": "1.5",
+    "--text-lg": "1.125rem",
+    "--text-lg--line-height": "calc(1.75/1.125)",
+    "--text-xl": "1.25rem",
+    "--text-xl--line-height": "calc(1.75/1.25)",
+    "--text-2xl": "1.5rem",
+    "--text-2xl--line-height": "calc(2/1.5)",
+    "--text-3xl": "1.875rem",
+    "--text-3xl--line-height": "1.2",
+    "--text-4xl": "2.25rem",
+    "--text-4xl--line-height": "calc(2.5/2.25)",
+    "--font-weight-normal": "400",
+    "--font-weight-medium": "500",
+    "--font-weight-semibold": "600",
+    "--font-weight-bold": "700",
+    "--leading-tight": "1.25",
+    "--ease-in": "cubic-bezier(.4,0,1,1)",
+    "--ease-out": "cubic-bezier(0,0,.2,1)",
+    "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+    "--animate-pulse": "pulse 2s cubic-bezier(.4,0,.6,1)infinite",
+    "--blur-xl": "24px",
+    "--aspect-video": "16/9",
+    "--default-transition-duration": ".15s",
+    "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+    "--default-font-family": "var(--font-sans)",
+    "--default-mono-font-family": "var(--font-mono)",
+    "--tw-outline-style": "none"
+  },
+  "font_families": [
+    [
+      "Helvetica Neue wf",
+      3
+    ],
+    [
+      "var(--font-sans)",
+      1
+    ],
+    [
+      "var(--font-mono)",
+      1
+    ],
+    [
+      "var(--default-font-family",
+      1
+    ],
+    [
+      "var(--default-mono-font-family",
+      1
+    ],
+    [
+      "Superstudio",
+      1
+    ],
+    [
+      "Helvetica Neue",
+      1
+    ]
+  ],
+  "font_faces": [
+    {
+      "family": "Helvetica Neue wf",
+      "weight": "400",
+      "src": [
+        "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/HelveticaNeueLTPro-Roman-Ss2npeHW.woff2",
+        "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/HelveticaNeueLTPro-Roman-Deki8olo.woff"
+      ]
+    },
+    {
+      "family": "Helvetica Neue wf",
+      "weight": "700",
+      "src": [
+        "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/HelveticaNeueLTPro-Bd-8YaHn8ov.woff2",
+        "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/HelveticaNeueLTPro-Bd-D1ytGhTs.woff"
+      ]
+    },
+    {
+      "family": "Superstudio",
+      "weight": "400",
+      "src": [
+        "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/SuperstudioLLWeb-Regular-D8RE70tW.ttf"
+      ]
+    }
+  ],
+  "google_fonts_links": [],
+  "radius_values": [
+    [
+      "12.5px",
+      4
+    ],
+    [
+      "3.40282e38px",
+      3
+    ],
+    [
+      "0",
+      2
+    ],
+    [
+      ".25rem",
+      1
+    ],
+    [
+      "2px 0 0",
+      1
+    ],
+    [
+      "50%",
+      1
+    ]
+  ],
+  "shadow_values": [
+    [
+      "var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)",
+      6
+    ],
+    [
+      "0 0 10px 0 rgba(0, 0, 0, 0.2)",
+      4
+    ],
+    [
+      "none",
+      1
+    ]
+  ],
+  "font_urls": [
+    {
+      "url": "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/HelveticaNeueLTPro-Roman-Ss2npeHW.woff2",
+      "kind": "font",
+      "family": "Helvetica Neue wf"
+    },
+    {
+      "url": "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/HelveticaNeueLTPro-Bd-8YaHn8ov.woff2",
+      "kind": "font",
+      "family": "Helvetica Neue wf"
+    },
+    {
+      "url": "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/SuperstudioLLWeb-Regular-D8RE70tW.ttf",
+      "kind": "font",
+      "family": "Superstudio"
+    }
+  ],
+  "logos": [
+    {
+      "url": "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/favicon-BaeAQNqa.png",
+      "kind": "icon:icon"
+    },
+    {
+      "url": "https://drakerelated.com/favicon.ico",
+      "kind": "guess"
+    },
+    {
+      "url": "https://drakerelated.com/apple-touch-icon.png",
+      "kind": "guess"
+    },
+    {
+      "kind": "inline-svg",
+      "file": "logos/inline-svg-0.svg",
+      "bytes": 380
+    }
+  ],
+  "imagery": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/cover-image_1b6f9254-77d4-4b0a-abdf-e3119f0ff44a.webp?v=1686597752",
+      "kind": "social",
+      "dims": null
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/front_frozen.png?v=1777936635?w=100",
+      "kind": "img",
+      "dims": null
+    },
+    {
+      "url": "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/arrow-right-BJBcnGbX.svg",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/arrow-left-DMxq9f_n.svg",
+      "kind": "css-bg",
+      "dims": null
+    }
+  ],
+  "embeds": [],
+  "videos": [],
+  "copy": {
+    "button": [
+      "Albums",
+      "Projects",
+      "Explore",
+      "\u00ae",
+      "Menu",
+      "Close",
+      "Cart (",
+      "0",
+      ")",
+      "Cart"
+    ],
+    "h3": [
+      "Explore",
+      "Albums",
+      "Projects",
+      "Shop All"
+    ],
+    "h2": [
+      "Drake Related"
+    ]
+  }
+}

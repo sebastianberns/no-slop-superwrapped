@@ -1,0 +1,102 @@
+[
+  {
+    "id": "logo-36labs",
+    "url": "https://images.lumacdn.com/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fenkregja86bhnr4g",
+        "vector_id": "dc5fenkregja86bhnr4g",
+        "request_id": "upload:9bb18bd877fb8d6dbdb46bcb59e7484b",
+        "url": "https://v3b.fal.media/files/b/0ab44bef/2rXPlhrg-7n8OCqZmqU2S_2d62232d-fa3d-40db-8dc5-cc08edd76779.png",
+        "type": "image",
+        "title": "36 Labs logo: wide extended off-white '36' numerals on a ...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:46:38.806Z",
+        "source": "upload",
+        "prompt": "36 Labs logo: wide extended off-white '36' numerals on a near-black square, the organiser's Luma avatar",
+        "width": 1000,
+        "height": 1000,
+        "content_type": "image/png",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "logo-fal-mark",
+    "url": "https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13abdc166c414048332_fal-icon-favicon.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fep4regj41qbhntq0",
+        "vector_id": "dc5fep4regj41qbhntq0",
+        "request_id": "upload:477eec30a4ef4bc4e29319d50950df08",
+        "url": "https://v3b.fal.media/files/b/0ab44bf0/grv8JMUr1rAZr_wjUg_ds_6adae13abdc166c414048332_fal-icon-favicon.png",
+        "type": "image",
+        "title": "fal symbol: white rounded four-lobed cross with a pink ci...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:46:44.230Z",
+        "source": "upload",
+        "prompt": "fal symbol: white rounded four-lobed cross with a pink circle cut-out, on a pink rounded-square tile",
+        "width": 512,
+        "height": 512,
+        "content_type": "image/png",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "key-art-cover",
+    "url": "https://images.lumacdn.com/uploads/xh/bcdbccdb-f374-479f-a8bb-896d104e978b.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fer4regja86bho17g",
+        "vector_id": "dc5fer4regja86bho17g",
+        "request_id": "upload:5f464393c086eb721798b3674ba2f937",
+        "url": "https://v3b.fal.media/files/b/0ab44bf0/N0WEpn_FSU2qxs-Rk-PZC_bcdbccdb-f374-479f-a8bb-896d104e978b.png",
+        "type": "image",
+        "title": "Event key art, square: white '36 x fal' lockup centred on...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:46:52.087Z",
+        "source": "upload",
+        "prompt": "Event key art, square: white '36 x fal' lockup centred on a flowing halftone-dot gradient band (orange, red, magenta, violet) over grainy black, footer line 'No Slop Allowed \u00b7 Sat 28 Nov \u00b7 Ramen Space, Dalston'",
+        "width": 1200,
+        "height": 1200,
+        "content_type": "image/png",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  },
+  {
+    "id": "social-card",
+    "url": "https://images.lumacdn.com/event-social/ny/456d9450-2e42-4310-b7a6-f18dffc653f7.png",
+    "response": {
+      "asset": {
+        "asset_id": "dc5fescregj41qbho46g",
+        "vector_id": "dc5fescregj41qbho46g",
+        "request_id": "upload:3eb87b227ac60d4e227a445b8d8b4604",
+        "url": "https://v3b.fal.media/files/b/0ab44bf1/6w3g1-tugHJZR_iCjJ8Yv_456d9450-2e42-4310-b7a6-f18dffc653f7.png",
+        "type": "image",
+        "title": "Luma-generated 1200x630 social card: event title in white...",
+        "endpoint": null,
+        "created_at": "2026-11-28T15:46:57.882Z",
+        "source": "upload",
+        "prompt": "Luma-generated 1200x630 social card: event title in white sans on a maroon-to-magenta gradient, the square key art on the right, white RSVP pill",
+        "width": 1200,
+        "height": 630,
+        "content_type": "image/png",
+        "is_favorited": false,
+        "collection_ids": [],
+        "tags": [],
+        "similarity": null
+      }
+    }
+  }
+]

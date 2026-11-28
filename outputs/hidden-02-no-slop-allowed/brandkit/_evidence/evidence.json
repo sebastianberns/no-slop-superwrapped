@@ -1,0 +1,513 @@
+{
+  "source_url": "https://luma.com/x0qhqiyl",
+  "errors": [
+    "css /_next/static/chunks/0ovarg8hab9u0.css: <urlopen error [Errno -2] Name or service not known>",
+    "manifest: <urlopen error [Errno -2] Name or service not known>"
+  ],
+  "final_url": "https://luma.com/x0qhqiyl",
+  "title": "No Slop Allowed: A Creative Harness Hackathon by 36 Labs X fal \u00b7 Luma",
+  "meta": {
+    "description": "36 Labs has partnered with fal for No Slop Allowed - a full day of building at the frontier of creative AI.\nfal is the generative media platform trusted by\u2026",
+    "og:title": "No Slop Allowed: A Creative Harness Hackathon by 36 Labs X fal \u00b7 Luma",
+    "og:description": "36 Labs has partnered with fal for No Slop Allowed - a full day of building at the frontier of creative AI.\nfal is the generative media platform trusted by\u2026",
+    "og:type": "article",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "No Slop Allowed: A Creative Harness Hackathon by 36 Labs X fal \u00b7 Luma",
+    "twitter:description": "36 Labs has partnered with fal for No Slop Allowed - a full day of building at the frontier of creative AI.\nfal is the generative media platform trusted by\u2026",
+    "og:url": "https://luma.com/x0qhqiyl",
+    "og:image:width": "800",
+    "og:image:height": "420",
+    "og:image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ny/456d9450-2e42-4310-b7a6-f18dffc653f7.png",
+    "twitter:image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ny/456d9450-2e42-4310-b7a6-f18dffc653f7.png",
+    "theme-color": "#ffecf0"
+  },
+  "color_frequency": [
+    [
+      "#d53f76",
+      75
+    ],
+    [
+      "#ffe8ed",
+      51
+    ],
+    [
+      "#e05a86",
+      50
+    ],
+    [
+      "#a82d5b",
+      50
+    ],
+    [
+      "#7d1d41",
+      50
+    ],
+    [
+      "#51122a",
+      26
+    ],
+    [
+      "#341720",
+      26
+    ],
+    [
+      "#fef1f4",
+      25
+    ],
+    [
+      "#fde8ed",
+      25
+    ],
+    [
+      "#efbfca",
+      25
+    ],
+    [
+      "#211015",
+      25
+    ],
+    [
+      "#151011",
+      25
+    ],
+    [
+      "#000",
+      6
+    ],
+    [
+      "#ca346e",
+      5
+    ],
+    [
+      "#ab275b",
+      3
+    ],
+    [
+      "#ff5f6d",
+      2
+    ],
+    [
+      "#ffc371",
+      2
+    ],
+    [
+      "#4ca1af",
+      2
+    ],
+    [
+      "#c4e0e5",
+      2
+    ],
+    [
+      "#4568dc",
+      2
+    ],
+    [
+      "#b06ab3",
+      2
+    ],
+    [
+      "#7b4397",
+      2
+    ],
+    [
+      "#dc2430",
+      2
+    ],
+    [
+      "#56ab2f",
+      2
+    ],
+    [
+      "#a8e063",
+      2
+    ],
+    [
+      "#ee9ca7",
+      2
+    ],
+    [
+      "#ffdde1",
+      2
+    ],
+    [
+      "#2193b0",
+      2
+    ],
+    [
+      "#6dd5ed",
+      2
+    ],
+    [
+      "#b4b4b4",
+      2
+    ],
+    [
+      "#757474",
+      2
+    ],
+    [
+      "#ffecf0",
+      2
+    ],
+    [
+      "#d46688",
+      2
+    ],
+    [
+      "#801641",
+      2
+    ],
+    [
+      "#b7b3b4",
+      2
+    ],
+    [
+      "#989495",
+      2
+    ],
+    [
+      "#414141",
+      1
+    ],
+    [
+      "#131313",
+      1
+    ],
+    [
+      "#fcfcfc",
+      1
+    ],
+    [
+      "#f5f5f5",
+      1
+    ]
+  ],
+  "css_variables": {
+    "--side-width": "calc((100% - var(--max-width)) / 2)",
+    "--card-bg-color": "var(--modal-bg-color)!important",
+    "--fb-cover-text": "#ffffffb3",
+    "--fb-cover-border": "#ffffff0d",
+    "--fb-accent-1": "var(--cranberry-30)",
+    "--fb-accent-2": "var(--yellow-40)",
+    "--fb-accent-3": "var(--green-40)",
+    "--fb-highlight-x": "100%",
+    "--pale-brand": "#a82d5b21",
+    "--brand-5": "#fef1f4",
+    "--brand-5-transparent": "#fef1f400",
+    "--brand-5-translucent": "#fef1f440",
+    "--brand-5-thick-translucent": "#fef1f4cc",
+    "--brand-10": "#fde8ed",
+    "--brand-10-transparent": "#fde8ed00",
+    "--brand-10-translucent": "#fde8ed40",
+    "--brand-10-thick-translucent": "#fde8edcc",
+    "--brand-20": "#efbfca",
+    "--brand-20-transparent": "#efbfca00",
+    "--brand-20-translucent": "#efbfca40",
+    "--brand-20-thick-translucent": "#efbfcacc",
+    "--brand-30": "#e05a86",
+    "--brand-30-transparent": "#e05a8600",
+    "--brand-30-translucent": "#e05a8640",
+    "--brand-30-thick-translucent": "#e05a86cc",
+    "--brand-40": "#d53f76",
+    "--brand-40-transparent": "#d53f7600",
+    "--brand-40-translucent": "#d53f7640",
+    "--brand-40-thick-translucent": "#d53f76cc",
+    "--brand-50": "#a82d5b",
+    "--brand-50-transparent": "#a82d5b00",
+    "--brand-50-translucent": "#a82d5b40",
+    "--brand-50-thick-translucent": "#a82d5bcc",
+    "--brand-60": "#7d1d41",
+    "--brand-60-transparent": "#7d1d4100",
+    "--brand-60-translucent": "#7d1d4140",
+    "--brand-60-thick-translucent": "#7d1d41cc",
+    "--brand-70": "#51122a",
+    "--brand-70-transparent": "#51122a00",
+    "--brand-70-translucent": "#51122a40",
+    "--brand-70-thick-translucent": "#51122acc",
+    "--brand-80": "#341720",
+    "--brand-80-transparent": "#34172000",
+    "--brand-80-translucent": "#34172040",
+    "--brand-80-thick-translucent": "#341720cc",
+    "--brand-90": "#211015",
+    "--brand-90-transparent": "#21101500",
+    "--brand-90-translucent": "#21101540",
+    "--brand-90-thick-translucent": "#211015cc",
+    "--brand-100": "#151011",
+    "--brand-100-transparent": "#15101100",
+    "--brand-100-translucent": "#15101140",
+    "--brand-100-thick-translucent": "#151011cc",
+    "--brand-color-high-contrast": "#ffe8ed",
+    "--brand-color-high-contrast-active": "#ffe8ed",
+    "--brand-pale-bg-color-high-contrast": "#ffe8ed21",
+    "--brand-color": "#e05a86",
+    "--brand-content-color": "#d53f76",
+    "--brand-bg-color": "#a82d5b",
+    "--brand-active-color": "#d53f76",
+    "--brand-active-bg-color": "#7d1d41",
+    "--brand-pale-bg-color": "#d53f7621",
+    "--brand-faint-bg-color": "#d53f7614",
+    "--secondary-button-link-color": "var(--opacity-32)",
+    "--name-label-font-size": "var(--font-size-sm)",
+    "--glass-brightness": "brightness(1.025)",
+    "--border-radius": "var(--card-border-radius)",
+    "--gap": "1.25rem",
+    "--card-padding": "1rem",
+    "--gray-100-base-rgb": "38, 35, 36",
+    "--black-base-rgb": "44, 0, 17",
+    "--pale-gray": "#98949521",
+    "--darker-pale-gray": "#98949545",
+    "--faint-gray": "#98949514",
+    "--half-gray": "#a19d9e99",
+    "--gray-5": "#f8f4f5",
+    "--gray-5-transparent": "#f8f4f500",
+    "--gray-5-translucent": "#f8f4f540",
+    "--gray-5-thick-translucent": "#f8f4f5cc",
+    "--gray-10": "#eeeaeb",
+    "--gray-10-transparent": "#eeeaeb00",
+    "--gray-10-translucent": "#eeeaeb40",
+    "--gray-10-thick-translucent": "#eeeaebcc",
+    "--gray-20": "#e4e0e1",
+    "--gray-20-transparent": "#e4e0e100",
+    "--gray-20-translucent": "#e4e0e140",
+    "--gray-20-thick-translucent": "#e4e0e1cc",
+    "--gray-30": "#d7d3d4",
+    "--gray-30-transparent": "#d7d3d400",
+    "--gray-30-translucent": "#d7d3d440",
+    "--gray-30-thick-translucent": "#d7d3d4cc",
+    "--gray-40": "#b7b3b4",
+    "--gray-40-transparent": "#b7b3b400",
+    "--gray-40-translucent": "#b7b3b440",
+    "--gray-40-thick-translucent": "#b7b3b4cc",
+    "--gray-50": "#a19d9e",
+    "--gray-50-transparent": "#a19d9e00",
+    "--gray-50-translucent": "#a19d9e40",
+    "--gray-50-thick-translucent": "#a19d9ecc",
+    "--gray-60": "#989495",
+    "--gray-60-transparent": "#98949500",
+    "--gray-60-translucent": "#98949540",
+    "--gray-60-thick-translucent": "#989495cc",
+    "--gray-70": "#777374",
+    "--gray-70-transparent": "#77737400",
+    "--gray-70-translucent": "#77737440",
+    "--gray-70-thick-translucent": "#777374cc",
+    "--gray-80": "#585455",
+    "--gray-80-transparent": "#58545500",
+    "--gray-80-translucent": "#58545540",
+    "--gray-80-thick-translucent": "#585455cc",
+    "--gray-90": "#302d2e",
+    "--gray-90-transparent": "#302d2e00",
+    "--gray-90-translucent": "#302d2e40",
+    "--gray-90-thick-translucent": "#302d2ecc",
+    "--gray-100": "#262324",
+    "--gray-100-transparent": "#26232400",
+    "--gray-100-translucent": "#26232440",
+    "--gray-100-thick-translucent": "#262324cc",
+    "--opacity-0": "#2c001100",
+    "--opacity-4": "#2c00110a",
+    "--opacity-8": "#2c001114",
+    "--opacity-16": "#2c001129",
+    "--opacity-24": "#2c00113d",
+    "--opacity-32": "#2c001152",
+    "--opacity-48": "#2c00117a",
+    "--opacity-64": "#2c0011a3",
+    "--opacity-80": "#2c0011cc",
+    "--light-button-color": "var(--secondary-color-alpha)",
+    "--nav-bg-color": "#341720",
+    "--tint-color": "var(--secondary-color-alpha)",
+    "--primary-or-tinted-color": "var(--primary-color)",
+    "--secondary-color": "#b7b3b4",
+    "--secondary-color-alpha": "rgba(255, 255, 255, 0.79)",
+    "--tertiary-color": "#989495",
+    "--tertiary-color-alpha": "rgba(255, 255, 255, 0.5)",
+    "--opacity-light": "#51122a0a",
+    "--hover-bg-color": "var(--opacity-light)",
+    "--event-primary-button-bg-color": "#ca346e",
+    "--event-primary-button-hover-bg-color": "#d46688",
+    "--meta-color": "unset",
+    "--elevated-on-secondary-bg-color": "var(--gray-80-translucent)",
+    "--fb-cover-bg": "#fc0b1a\nbackground-image:url(\"https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png\")\nbackground-color:var(--yellow-content)",
+    "--verified-name-font-size": "var(--font-size-md)\n--size:1.5rem",
+    "--cutout-avatar-percentage-visible": "0.5",
+    "--head-margin-percentage": "0.1\nbackground-image:url(\"https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/avatars/gl/203d942e-7b47-4978-9778-ca19e07f6e71.jpg\")\nbackground-color:var(--yellow-content)",
+    "--size": "1.125rem"
+  },
+  "font_families": [
+    [
+      "var(--title-font)",
+      11
+    ]
+  ],
+  "font_faces": [],
+  "google_fonts_links": [],
+  "radius_values": [
+    [
+      "var(--border-radius)",
+      6
+    ],
+    [
+      "var(--small-border-radius)",
+      5
+    ],
+    [
+      "100px",
+      3
+    ],
+    [
+      "1000px",
+      2
+    ],
+    [
+      "var(--size)",
+      2
+    ],
+    [
+      "100%",
+      1
+    ]
+  ],
+  "shadow_values": [
+    [
+      "var(--shadow-modal)",
+      2
+    ],
+    [
+      "inset 0 0 0 .5px var(--divider-color)",
+      2
+    ],
+    [
+      "var(--shadow-lg)",
+      1
+    ],
+    [
+      "inset 0 0 0 .5px #ffffff80,inset 0 1px 3px #ffffff40,0 1px 4px #00000059",
+      1
+    ]
+  ],
+  "font_urls": [],
+  "logos": [
+    {
+      "url": "https://luma.com/favicon.ico",
+      "kind": "icon:shortcut icon"
+    },
+    {
+      "url": "https://luma.com/apple-touch-icon.png",
+      "kind": "icon:apple-touch-icon"
+    },
+    {
+      "kind": "inline-svg",
+      "file": "logos/inline-svg-0.svg",
+      "bytes": 1542
+    }
+  ],
+  "imagery": [
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ny/456d9450-2e42-4310-b7a6-f18dffc653f7.png",
+      "kind": "social",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/height=400/uploads/xh/bcdbccdb-f374-479f-a8bb-896d104e978b.png",
+      "kind": "img",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=%23e89800,quality=75,width=22.5,height=22.5/discovery/london-icon.png",
+      "kind": "img",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/&quot;https:/images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png&quot",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/&quot;https:/images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/avatars/gl/203d942e-7b47-4978-9778-ca19e07f6e71.jpg&quot",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/&quot;https:/images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/f6/dc0a1c69-dc4a-486b-b568-e6a218a73eac.png&quot",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/&quot;https:/images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/ht/633dbcea-aed7-489e-8727-4a067685bb19.jpg&quot",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/&quot;https:/images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/avatars/s6/91ce9351-5977-4a4f-bb18-a1c423993e05.jpg&quot",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/&quot;https:/images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/28/b73b0f4e-530e-455b-8d22-3349aca9481b.jpg&quot",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/&quot;https:/images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/avatars/6p/f44d496b-adda-4e79-8065-29398fa3fa0d.jpg&quot",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://luma.com/&quot;https:/images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=18,height=18/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png&quot",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/avatars/gl/203d942e-7b47-4978-9778-ca19e07f6e71.jpg",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/f6/dc0a1c69-dc4a-486b-b568-e6a218a73eac.png",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/ht/633dbcea-aed7-489e-8727-4a067685bb19.jpg",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/avatars/s6/91ce9351-5977-4a4f-bb18-a1c423993e05.jpg",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/uploads/28/b73b0f4e-530e-455b-8d22-3349aca9481b.jpg",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=24,height=24/avatars/6p/f44d496b-adda-4e79-8065-29398fa3fa0d.jpg",
+      "kind": "css-bg",
+      "dims": null
+    },
+    {
+      "url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,anim=false,background=white,quality=75,width=18,height=18/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png",
+      "kind": "css-bg",
+      "dims": null
+    }
+  ],
+  "embeds": [],
+  "videos": [],
+  "copy": {
+    "h1": [
+      "No Slop Allowed: A Creative Harness Hackathon by 36 Labs X fal"
+    ],
+    "button": [
+      "enter it here"
+    ],
+    "p": [
+      "\u200b"
+    ]
+  }
+}

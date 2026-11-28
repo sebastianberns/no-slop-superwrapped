@@ -1,0 +1,304 @@
+{
+  "brief": {
+    "slug": "hidden-01-louis-vuitton",
+    "name": "Louis Vuitton",
+    "url": "https://www.louisvuitton.com/",
+    "description": "A French fashion house founded in Paris in 1854 as a trunk maker. Its collections include luggage, handbags, clothing, shoes and accessories.",
+    "raw": "# Louis Vuitton\n\nURL: https://www.louisvuitton.com/\n\nA French fashion house founded in Paris in 1854 as a trunk maker. Its collections include luggage, handbags, clothing, shoes and accessories.\n",
+    "path": "/home/wachirandaiga/projects/hackathons/36labs/no-slop-superwrapped/briefs/hidden-01-louis-vuitton.md"
+  },
+  "brand_summary": "Louis Vuitton is the Paris maison founded in 1854 as a trunk maker, now making luggage, handbags, clothing, shoes and accessories. It carries heritage travel craftsmanship (L'Art du Voyage), iconic canvases (Monogram, Damier) and cultural patronage into every surface. Its manner is assured, understated and cinematic: white or warm brown-black grounds, one object per frame, one short poetic line, and a small centred wordmark. Warmth comes only from the products themselves: canvas brown, cognac leather, polished brass.",
+  "brand_kit": {
+    "palette": [
+      "#5A3E2B",
+      "#FFFFFF",
+      "#19110B",
+      "#B8915A",
+      "#F6F5F3",
+      "#6F6A64",
+      "#E1DFDB",
+      "#D9622B",
+      "#C1272D"
+    ],
+    "typography": [
+      "display: Louis Vuitton Web (fallbacks: Jost, Futura, Helvetica Neue, Arial, sans-serif). (from brand knowledge) Proprietary house sans; the wordmark is a Futura-like geometric sans in all caps. Jost is a stand-in for Louis Vuitton Web. Headlines are set in uppercase or sentence case with generous letter-spacing, light-to-regular weight, never bold.",
+      "body: Louis Vuitton Web (fallbacks: Jost, Helvetica Neue, Arial, sans-serif). (from brand knowledge) Same family at small sizes; Jost is a stand-in for Louis Vuitton Web. Font files were not reachable (site blocked)."
+    ],
+    "voice": "Quiet confidence of a 170-year-old maison: short, declarative, evocative lines that let product and craft speak; never shouts, never discounts, never uses urgency. (from brand knowledge); adjectives: assured, understated, heritage-proud, poetic, travel-minded; person: third person about the Maison ('the Maison', 'Louis Vuitton'); second person only in invitations ('Discover'); casing: Title Case for product and collection names; sentence case for body copy; uppercase for the wordmark and some nav labels; examples: \"L'Art du Voyage\" / \"Core Values\" / \"Where will life take you?\" / \"Discover the Collection\" / \"Shop Now\"",
+    "visual_signatures": [
+      "Editorial luxury: high-production campaign photography and film, clean studio still lifes of leather goods, and heritage trunk imagery. (from brand knowledge)",
+      "Natural or soft studio light, rich warm tones (canvas brown, cognac leather, brass), generous negative space, products shown as objects of desire, often full-bleed with a small centred wordmark.",
+      "(from brand knowledge) Square corners on buttons, tiles and inputs.",
+      "Primary button: solid #19110B with white uppercase-ish label; secondary: 1px outline in foreground.",
+      "Header: centred wordmark, minimal icons left/right, white background, hairline divider.",
+      "Full-bleed campaign media with a single short headline and one CTA; product grids on #F6F5F3 tiles with no shadows.",
+      "Lots of white space; low density; one idea per screen.",
+      "Brown Monogram canvas (#5A3E2B) with its exact motifs: LV initials, four-petal flower, four-pointed star, flower in circle",
+      "Damier checkerboard canvas",
+      "Polished brass corners, locks, padlocks and studs catching a highlight",
+      "Flat heritage trunk silhouette, the trunk lid opening to reveal fitted compartments",
+      "Macro of hand-stitching on cognac leather that patinas with use",
+      "Generous white or warm off-white (#F6F5F3) negative space, one object per frame",
+      "Warm brown-black (#19110B) end card with a small centred white LOUIS VUITTON wordmark in a light, wide-tracked geometric sans",
+      "Flagship architecture: the Paris trunk-wrapped facade, Paris stone boutique, Singapore Island Maison at blue hour",
+      "Occasional saffron-orange gift box as an object in frame",
+      "Natural light, slow push-ins and long crossfades"
+    ],
+    "sonic_signatures": [
+      "Close-miked foley of the brass trunk lock: the turn of a key and a soft metallic click",
+      "The lid of a trunk opening, wood and canvas creaking gently",
+      "Leather creak and the slow pull of a brass zip",
+      "Needle and waxed thread passing through leather in a quiet atelier",
+      "Distant travel ambience: a train platform, wind on water, footsteps on Paris stone",
+      "Sparse, elegant score: solo piano or strings, slow tempo, lots of air, building gently to the end card",
+      "Silence or near-silence under the end card; no voiceover shouting, at most one softly spoken French or English line"
+    ],
+    "dos": [
+      "Open on heritage (a trunk, its brass lock) and resolve on a contemporary bag to bridge 1854 and today",
+      "Let the product be the hero: macro craft details, canvas texture, stitching, brass hardware",
+      "Keep backgrounds white, warm off-white or LV brown-black; let products carry the colour",
+      "Use slow, cinematic motion: push-ins, long crossfades, natural light, no fast cuts",
+      "Limit on-screen copy to one short poetic line, e.g. 'The Art of Travel' or 'L'Art du Voyage', plus an optional 'Discover the Collection'",
+      "End on the #19110B card with the small centred wordmark in solid white and ample clear space",
+      "Use Title Case for product names (Monogram, Speedy, Neverfull, Keepall)",
+      "Reproduce the Monogram motifs accurately, or use plain canvas brown if unsure"
+    ],
+    "donts": [
+      "sale",
+      "deal",
+      "cheap",
+      "hurry",
+      "limited time",
+      "must-have",
+      "exclamation marks",
+      "slang",
+      "emoji",
+      "busy collage",
+      "discount badges",
+      "neon or saturated gradients",
+      "cartoon/3D-blob illustration",
+      "logo repeated as wallpaper over people",
+      "fake monogram patterns with wrong motifs",
+      "Don't use sales language, prices, urgency, exclamation marks or emoji",
+      "Don't use gradients, neon, glassmorphism, drop shadows or rounded UI elements in titles",
+      "Don't recolour, outline, animate with bouncy easing, rotate or tile the logo; never brown or gold",
+      "Don't invent or distort Monogram patterns or wallpaper the monogram over people",
+      "Don't set ochre/brass or saffron text on white",
+      "Don't use busy collages, fast montage cutting or springy motion",
+      "Don't explain the basics of the brand; the audience already knows the codes",
+      "Don't use bold display type; keep titles light to regular weight"
+    ]
+  },
+  "products": [
+    {
+      "name": "Heritage trunks (hard-sided luggage)",
+      "description": "The founding craft of the Maison: rigid travel trunks in canvas with wooden slats, lozine trim and brass hardware. Some are fitted inside for a specific purpose, such as shoe trunks and secretary desk trunks.",
+      "key_features": [
+        "Flat, stackable trunk silhouette with brass corners, studs and central lock",
+        "Monogram or striped canvas over a rigid frame with wooden slats",
+        "Fitted interiors revealed on opening: compartments, drawers, a writing surface",
+        "Hand-finished details: lock plate, handles, riveted edges"
+      ],
+      "asset_ids": [
+        "trunk-trianon-antique",
+        "trunk-shoe-1920s",
+        "trunk-desk",
+        "storefront-paris-trunk",
+        "ad-1898"
+      ]
+    },
+    {
+      "name": "Monogram canvas travel bags (e.g. Keepall)",
+      "description": "Soft luggage in the signature Monogram canvas for modern travel, carrying the trunk-maker heritage into everyday journeys.",
+      "key_features": [
+        "Brown Monogram canvas with LV initials, four-petal flower, four-pointed star and flower-in-circle motifs",
+        "Natural cognac leather handles and trim",
+        "Brass zip pulls and padlock",
+        "Hand-stitched seams visible in macro"
+      ],
+      "asset_ids": []
+    },
+    {
+      "name": "Handbags (e.g. Speedy, Neverfull)",
+      "description": "Iconic everyday bags in Monogram and Damier canvas, the most recognised entry into the Maison.",
+      "key_features": [
+        "Monogram and Damier canvas patterns",
+        "Cognac leather straps that patina with use",
+        "Brass hardware and padlock",
+        "Soft, structured silhouettes shot as still-life objects"
+      ],
+      "asset_ids": []
+    },
+    {
+      "name": "Ready-to-wear, shoes and accessories",
+      "description": "Clothing, footwear and small leather goods that extend the Maison's codes beyond luggage.",
+      "key_features": [
+        "Restrained black and white tailoring as seen in boutique displays",
+        "Small leather goods in canvas and leather",
+        "Saffron-orange gift boxes and ribbon as packaging cue"
+      ],
+      "asset_ids": [
+        "store-brisbane-interior"
+      ]
+    }
+  ],
+  "product_truth": "A Louis Vuitton piece is built to travel and to last. Since 1854 the Maison has made objects that are packed, carried, opened and handed on, so the same canvas, brass and stitching can accompany a life's journeys.",
+  "objective": "Brand film: reaffirm Louis Vuitton as the maison of the Art of Travel. Link the 1854 trunk-making heritage to today's bags in one continuous, filmable story of craft and journey, and drive viewers to discover the collection, without any sales push.",
+  "audience": "Affluent, style-literate adults worldwide who already know the Maison's codes and value longevity, craft and story. Secondarily, aspirational buyers who might enter through small leather goods or a first bag.",
+  "assets": [
+    {
+      "id": "logo-primary",
+      "kind": "logo",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/7/76/Louis_Vuitton_logo_and_wordmark.svg",
+      "description": "Louis Vuitton logo lockup: interlocking serif LV monogram above the geometric sans LOUIS VUITTON wordmark, solid black on transparent",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": null,
+      "fal_url": null,
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "logo-primary-png",
+      "kind": "logo",
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Louis_Vuitton_logo_and_wordmark.svg/1920px-Louis_Vuitton_logo_and_wordmark.svg.png",
+      "description": "Primary logo. (from brand knowledge) The LV monogram (interlocking serif L and V) and the all-caps geometric sans wordmark LOUIS VUITTON. On the website the wordmark alone, black #19110B on white, sits centred in the header. Use solid black or solid white only; never recolour, gradient, outline, rotate or add effects. Clear space at least the height of the 'L' of the wordmark on all sides. Minimum wordmark width ~80px on screen. No mark-only file was registered: crop the monogram from logo-primary if needed. Louis Vuitton LV monogram and wordmark lockup, black, 1920px PNG raster of the SVG",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffpkregja86bhpl5g",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfd/gvxYX68N1ruLi5uNOvLTT_1920px-Louis_Vuitton_logo_and_wordmark.svg.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "storefront-paris-trunk",
+      "kind": "lifestyle_image",
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Louis_Vuitton_%40_Paris_%2825741164594%29.jpg/1920px-Louis_Vuitton_%40_Paris_%2825741164594%29.jpg",
+      "description": "Paris building wrapped as a giant Louis Vuitton trunk: white striped canvas, black studded lozine trim, brass corners and lock, against a blue sky between Haussmann facades",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffrcregj9fc3hpo0g",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfd/9FNE2D9IfP2k7raxn-1zk_1920px-Louis_Vuitton_%2540_Paris_%252825741164594%2529.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "trunk-trianon-antique",
+      "kind": "product_image",
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg/1920px-Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg",
+      "description": "Antique Louis Vuitton Trianon canvas trunk with wooden slats and brass hardware, museum display",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffssregj9fc3hpqd0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfe/JZuGr1c-cE3d6FbFqgQOV_1920px-Antique_Louis_Vuitton_Trianon_Luggage%252C_Madrid%252C_Spain%252C_2016.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "trunk-shoe-1920s",
+      "kind": "product_image",
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg/1920px-1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg",
+      "description": "1920s Louis Vuitton monogram canvas shoe trunk, open, with fitted compartments, heritage craftsmanship",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffu4regj62dbhptg0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bff/Eem4VoYU_Z-1DMqP-dBzL_1920px-1920s_Louis_Vuitton_Shoe_Trunk_%25285774633834%2529.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "trunk-desk",
+      "kind": "product_image",
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baul_escritorio_Louis_Vuitton.jpg/1920px-Baul_escritorio_Louis_Vuitton.jpg",
+      "description": "Louis Vuitton secretary desk trunk opened to reveal drawers and writing surface, monogram canvas and brass",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffvsregj9fc3hq0l0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bff/xbYoCXSOWQnWMOSV4kE1B_1920px-Baul_escritorio_Louis_Vuitton.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "ad-1898",
+      "kind": "lifestyle_image",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/8/89/Advertisement_for_Louis_Vuitton_July_1898.jpg",
+      "description": "Louis Vuitton print advertisement from July 1898, engraved trunk illustrations and period typography",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fg1kregj62dbhq400",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44c00/xUK8utDR_s_9EZQQx_6u6_Advertisement_for_Louis_Vuitton_July_1898.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "store-brisbane-interior",
+      "kind": "lifestyle_image",
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg/1920px-Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg",
+      "description": "Louis Vuitton Brisbane boutique interior: white columns, marble checkerboard floor, mannequins in black and white, holiday display with gift boxes and a vintage delivery car",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fg2sregja86bhqdp0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44c01/KbSvma63JSYU7GRZIInKZ_1920px-Louis_Vuitton_Brisbane_shop%252C_2023%252C_01.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "store-singapore-marina-bay",
+      "kind": "lifestyle_image",
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg/1920px-Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg",
+      "description": "Louis Vuitton Island Maison in Singapore, illuminated glass polyhedral pavilion on the water at blue hour with pink clouds",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fg44regj9fc3hqgjg",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44c01/7qaeMgy3sS2UAp-a0RQxm_1920px-Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "store-paris-facade",
+      "kind": "lifestyle_image",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/8/86/Tienda_Louis_Vuitton_Par%C3%ADs.jpg",
+      "description": "Louis Vuitton boutique facade in Paris, stone architecture and window displays",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fg5sregja86bhqj4g",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44c02/ZzBsxaGBXPWqMJxMDzHhd_Tienda_Louis_Vuitton_Par%25C3%25ADs.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "fondation-foyer",
+      "kind": "lifestyle_image",
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Louis_Vuitton_Foundation%2C_foyer.jpg/1920px-Louis_Vuitton_Foundation%2C_foyer.jpg",
+      "description": "Foyer of the Fondation Louis Vuitton in Paris (Frank Gehry), glass sails and timber, art-patronage context",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fg7cregja86bhqmh0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44c02/zjuSDmVnmfIcd-fcldJ9Q_1920px-Louis_Vuitton_Foundation%252C_foyer.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    }
+  ],
+  "assumptions": [
+    "The website was blocked, so all colours, typography, voice, motion and layout come from the kit's brand-knowledge values, not measurement",
+    "The objective (brand film reaffirming the Art of Travel and inviting discovery) is inferred; the brief states no campaign goal",
+    "The audience is inferred from category and price positioning, consistent with the kit's inferred audience",
+    "Named products (Keepall, Speedy, Neverfull, Damier) and their features come from brand knowledge in the kit; no current product pages were captured",
+    "No registered assets show contemporary bags, so the handbag and travel-bag products have no asset_ids and would need new footage or generated imagery",
+    "Heritage trunk features are described from the Wikimedia Commons captions and images in the kit",
+    "All sonic signatures are inferred: no official video or audio was captured, and the kit does not specify a sonic identity",
+    "The product truth (built to travel and to last, handed on) is a creative inference from the 1854 trunk-maker heritage and the kit's 'longevity' audience need",
+    "The on-screen line suggestions reuse the kit's brand-knowledge tagline and CTA, not verified current copy",
+    "Leather patina and hand-stitching as filmable features are assumed from brand knowledge, not measured",
+    "kit gap: The site was blocked by Akamai, so there is no screenshot, CSS, computed styles, rendered HTML or font files.",
+    "kit gap: No videos were captured and none are registered.",
+    "kit gap: fal rejected the SVG logo with HTTP 400. Only its PNG version is registered.",
+    "kit gap: Creating the fal collection failed with HTTP 409 because a collection named 'hidden-01-louis-vuitton' already exists. The assets were registered without a collection, so fal_collection_id is null.",
+    "kit gap: There is no mark-only or white-logo file. The monogram has to be cropped from the lockup.",
+    "kit gap: The real font is proprietary. Jost is used as a stand-in.",
+    "kit gap: The saffron packaging hex is approximate.",
+    "kit gap: The voice examples are not verbatim copy from the live site."
+  ],
+  "brand_guide": "# Louis Vuitton brand guide\n> Source: https://www.louisvuitton.com/ · Captured: 2026-11-28 · Reference extraction; assets belong to their owners.\n\n> **Extraction status: blocked.** louisvuitton.com returned an Akamai \"Access denied\" page to both static fetch (HTTP 403) and the headless browser. Nothing was bypassed. Style values below are **(from brand knowledge)** unless marked inferred; imagery and logo are public Wikimedia Commons files with licences recorded in `brand.json`.\n\n## Overview\nLouis Vuitton is a French fashion house founded in Paris in 1854 as a trunk maker. Its collections include luggage, handbags, clothing, shoes and accessories (from the brief). It is the flagship maison of LVMH and positions itself on heritage travel craftsmanship (\"L'Art du Voyage\"), iconic canvases (Monogram, Damier) and cultural patronage (fashion shows, artist collaborations, Fondation Louis Vuitton) (from brand knowledge).\n\n## Brand vibe and audience\nAssured, understated, heritage-proud, cinematic and travel-minded: a maison that whispers rather than sells. It is deliberately *not* trendy-loud, discount-driven, playful-startup or tech-minimal; every surface feels like a gallery wall for one object. The audience (inferred from category and price points in the thousands) is affluent, style-literate adults worldwide plus aspirational buyers entering through small leather goods; they want status, longevity and the story of craft, and they already know the codes (Monogram, Speedy, Neverfull), so copy never explains the basics.\n\n## Visual theme\nBright white, airy and low-density: a centred black wordmark, full-bleed campaign photography or film, one short line and one call to action per screen. Warmth comes from the products themselves (Monogram brown canvas, cognac leather, brass hardware) rather than from UI colour. Corners are square, shadows absent, typography light and widely spaced (from brand knowledge).\n\n## Logo\n| Asset id | Source URL | Use | Background |\n|---|---|---|---|\n| `logo-primary-png` (primary, registered in fal) | https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Louis_Vuitton_logo_and_wordmark.svg/1920px-Louis_Vuitton_logo_and_wordmark.svg.png | LV monogram above LOUIS VUITTON wordmark, 1920px PNG | White / light |\n| `logo-primary` (alternate, SVG; fal Assets rejected it) | https://upload.wikimedia.org/wikipedia/commons/7/76/Louis_Vuitton_logo_and_wordmark.svg | Same lockup as vector | White / light, or knocked out to white on dark |\n\n- Website header uses the wordmark alone, centred, in #19110B (from brand knowledge). For a mark-only use, crop the interlocking serif LV from `logo-primary`.\n- Clear space: at least the cap height of the wordmark on every side. Minimum wordmark width ~80px.\n- Solid black or solid white only. Never recolour (no brown/gold logos), outline, gradient, rotate, stretch, add shadows, or tile the logo over imagery.\n\n## Color\n| Role | Name | Hex | oklch | Usage |\n|---|---|---|---|---|\n| background | White | #FFFFFF | oklch(100% 0 0) | Page/canvas |\n| surface | Warm off-white | #F6F5F3 | oklch(97.0% 0.003 85) | Product tiles, panels, footer |\n| foreground | LV black | #19110B | oklch(18.6% 0.018 58) | Text, wordmark, primary buttons |\n| muted | Warm grey | #6F6A64 | oklch(52.7% 0.011 73) | Secondary text (inferred) |\n| border | Hairline | #E1DFDB | oklch(90.4% 0.006 85) | 1px dividers (inferred) |\n| accent | Monogram brown | #5A3E2B | oklch(39.1% 0.050 55) | Brand accent from the canvas; sparing |\n| accent-secondary | Monogram ochre / brass | #B8915A | oklch(68.1% 0.086 75) | Motif/hardware details, on dark only |\n| accent-tertiary | Saffron packaging orange | #D9622B | oklch(63.5% 0.164 43) | Gift boxes and bags in imagery, never text |\n| error | Error red | #C1272D | oklch(52.9% 0.189 25) | Form errors (inferred) |\n\nDark mode (end cards, film titles): background #19110B, surface #2A221C, foreground #F6F5F3, muted #A39E97.\n\nContrast (WCAG): foreground/background 18.64 AA; foreground/surface 17.11 AA; muted/background 5.36 AA; accent/background 9.73 AA; accent-secondary/background **2.9 fails** (use on dark: 6.42 AA); accent-tertiary/background **3.66 fails** for text; dark muted/dark background 7.01 AA.\n\nGradients: none. The brand uses flat colour and photography.\n\n## Typography\n- **Display and body:** *Louis Vuitton Web* (proprietary house sans) (from brand knowledge). Stand-in: **Jost** (Google Fonts, Futura-like geometric, matches the wordmark's construction), then Futura, Helvetica Neue, Arial.\n- Weights: 300-400 for headlines, 400 body, 500 at most for small labels. Never bold display.\n- Scale (inferred): h1 32px/1.2 with +0.04em tracking, often uppercase; h2 24px/1.25; body 14px/1.5 +0.02em; captions 12px uppercase +0.06em.\n- Files: none captured (site blocked). Jost: https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap\n- Licence: the house face is proprietary to Louis Vuitton; do not imitate it with traced glyphs.\n\n## Voice and tone\n- Adjectives: assured, understated, heritage-proud, poetic, travel-minded.\n- Person: speaks of itself as \"the Maison\" / \"Louis Vuitton\"; addresses the reader only in invitations (\"Discover\").\n- Casing: Title Case for product and collection names (Monogram, Speedy, Neverfull, Keepall); sentence case body; uppercase nav labels and wordmark.\n- Short declarative lines, no exclamation marks, no urgency, no prices in hero copy.\n- Use: Maison, savoir-faire, the Art of Travel, Monogram canvas, craftsmanship, creations, discover, collection, since 1854.\n- Avoid: sale, deal, cheap, hurry, limited time, must-have, slang, emoji.\n- Examples (from brand knowledge, not captured from the live site): \"L'Art du Voyage\" · \"Core Values\" (campaign) · \"Where will life take you?\" · CTA \"Discover the Collection\" · CTA \"Shop Now\".\n\n## Imagery and video\nStyle: editorial luxury photography and cinematic film; heritage trunks; clean still lifes of leather goods; flagship architecture. Warm tones (canvas brown, cognac, brass), natural or soft studio light, generous negative space, product as hero.\n\nSample gallery (public Wikimedia Commons; licences in `brand.json`):\n- `storefront-paris-trunk`: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Louis_Vuitton_%40_Paris_%2825741164594%29.jpg/1920px-Louis_Vuitton_%40_Paris_%2825741164594%29.jpg (building wrapped as a giant trunk)\n- `trunk-trianon-antique`: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg/1920px-Antique_Louis_Vuitton_Trianon_Luggage%2C_Madrid%2C_Spain%2C_2016.jpg\n- `trunk-shoe-1920s`: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg/1920px-1920s_Louis_Vuitton_Shoe_Trunk_%285774633834%29.jpg\n- `trunk-desk`: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baul_escritorio_Louis_Vuitton.jpg/1920px-Baul_escritorio_Louis_Vuitton.jpg\n- `ad-1898`: https://upload.wikimedia.org/wikipedia/commons/8/89/Advertisement_for_Louis_Vuitton_July_1898.jpg\n- `store-brisbane-interior`: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg/1920px-Louis_Vuitton_Brisbane_shop%2C_2023%2C_01.jpg\n- `store-singapore-marina-bay`: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg/1920px-Marina_Bay_Sands_and_illuminated_polyhedral_building_Louis_Vuitton_over_the_water_at_blue_hour_with_pink_clouds_in_Singapore.jpg\n- `store-paris-facade`: https://upload.wikimedia.org/wikipedia/commons/8/86/Tienda_Louis_Vuitton_Par%C3%ADs.jpg\n- `fondation-foyer`: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Louis_Vuitton_Foundation%2C_foyer.jpg/1920px-Louis_Vuitton_Foundation%2C_foyer.jpg\n\nVideo: none captured (site blocked). Motion (from brand knowledge): slow crossfades, slow push-ins, natural light, travel and atelier close-ups; no bouncy easing.\n\n## Layout and components\n- Radius 0: square buttons, tiles, inputs.\n- Borders 1px hairline #E1DFDB; no drop shadows.\n- 8px spacing grid with very generous section padding; low density, one idea per screen.\n- Header: centred wordmark, sparse icons, white, hairline under it.\n- Primary button: solid #19110B, white label; secondary: 1px #19110B outline, transparent fill.\n- Product cards: image on #F6F5F3, name in Title Case below, price muted, no badges.\n\n## Dos and don'ts\n- Do keep the background white or LV black; let products and photography carry the colour.\n- Do use the logo in solid black or white only, centred, small, with ample clear space.\n- Do show craft: canvas texture, stitching, brass hardware, the trunk heritage.\n- Do keep copy to one short line plus one CTA; Title Case product names.\n- Do use slow, cinematic motion and natural light.\n- Don't use gradients, neon, glassmorphism, rounded pill buttons or drop shadows.\n- Don't invent Monogram patterns (the motif is LV initials, a four-petal flower, a four-pointed star and a flower in a circle); if unsure, use plain canvas brown.\n- Don't use sales language, prices in hero copy, exclamation marks or emoji.\n- Don't put ochre/brass or saffron text on white (fails contrast).\n- Don't recolour the logo brown or gold.\n\n## Agent prompt guide\nPaste-ready: \"Louis Vuitton, the Paris maison founded in 1854 as a trunk maker. Quiet, assured luxury: white or warm brown-black (#19110B) grounds, generous negative space, a small centred black LOUIS VUITTON wordmark in a light geometric sans with wide tracking. Warmth comes only from the products: Monogram canvas brown (#5A3E2B), cognac leather, polished brass hardware, the occasional saffron-orange gift box. Cinematic, natural light, slow camera moves, heritage trunks, travel and atelier craft close-ups. One short, poetic line; no sales language, no gradients, no rounded UI, no logo tiling.\"\n\n```css\n:root {\n  --lv-bg: #FFFFFF;\n  --lv-surface: #F6F5F3;\n  --lv-fg: #19110B;\n  --lv-muted: #6F6A64;\n  --lv-border: #E1DFDB;\n  --lv-accent: #5A3E2B;       /* Monogram brown */\n  --lv-accent-2: #B8915A;     /* ochre / brass, dark bg only */\n  --lv-accent-3: #D9622B;     /* saffron packaging, imagery only */\n  --lv-radius: 0px;\n  --lv-font: \"Louis Vuitton Web\", \"Jost\", \"Futura\", \"Helvetica Neue\", Arial, sans-serif;\n}\n```\n\nExample prompts:\n1. \"Slow push-in on a vintage Louis Vuitton Monogram canvas trunk on a stone floor in soft morning Paris light, brass corners catching a highlight, white negative space above, 35mm film look, no text.\"\n2. \"Macro shot of hand-stitching on cognac leather beside brown Monogram canvas in an atelier, warm natural window light, shallow depth of field, calm and precise.\"\n3. \"End card: warm brown-black #19110B background, small centred white LOUIS VUITTON wordmark, one line beneath in light wide-tracked sans: 'The Art of Travel'.\"\n\n## Provenance\n- **Measured:** nothing from louisvuitton.com (Akamai block: HTTP 403 static; \"Access denied\" page in headless browser, reference ID logged in session). Measured: logo and imagery URLs exist and render (fetched from Wikimedia Commons and viewed; inspection copies in `_evidence/inspect/`), their licences (Commons API), and the oklch/contrast maths for the palette.\n- **From brand knowledge:** all colours, typography, voice examples, layout and motion rules, tagline.\n- **Inferred:** muted, border, error and dark surface/muted colours; type scale; audience.\n- **fal registration:** 10 of 11 assets registered; the SVG logo was rejected (HTTP 400), its PNG raster is registered and is the primary logo. Collection creation returned 409 (a collection named `hidden-01-louis-vuitton` already exists), so assets were registered without a collection.\n- **Gaps:** no site screenshot, CSS, computed styles or font files; no official videos; no mark-only or white logo file; proprietary font (Jost is a stand-in); saffron packaging hex is approximate. Re-run extraction from an unblocked network or supplied HTML/screenshots to replace brand-knowledge values with measurements.\n",
+  "brandkit_dir": "/home/wachirandaiga/projects/hackathons/36labs/no-slop-superwrapped/outputs/hidden-01-louis-vuitton/brandkit"
+}

@@ -1,0 +1,352 @@
+{
+  "brief": {
+    "slug": "hidden-03-drake",
+    "name": "Drake",
+    "url": "https://drakerelated.com/",
+    "description": "A Toronto rapper, singer and songwriter whose music spans hip-hop, R&B and pop. His albums include Take Care, Views and Scorpion.",
+    "raw": "# Drake\n\nURL: https://drakerelated.com/\n\nA Toronto rapper, singer and songwriter whose music spans hip-hop, R&B and pop. His albums include Take Care, Views and Scorpion.\n",
+    "path": "/home/wachirandaiga/projects/hackathons/36labs/no-slop-superwrapped/briefs/hidden-03-drake.md"
+  },
+  "brand_summary": "Drake Related is the official website of Drake, the Toronto rapper, singer and songwriter whose music spans hip-hop, R&B and pop. It is a Shopify store built as an explorable photoreal isometric 3D render of his house. Visitors move through rooms (Front, Studio, Bedroom, Closet, El Chico Studios, Air Drake, Pool, Kitchen) and shop album-era merch, vinyl and partner lines: Certified Lover Boy, NOCTA, OVO / October's Very Own, Better World Fragrance House and El Chico Studios. The current version of the house is entirely frozen: frost, icicles, snow-covered G-Wagons and a pool locked in ice, in cool blue-grey with small warm lamp glows. The tone is quiet luxury with an inside joke. It is understated, deadpan and insider. The house stands in for the artist, and the store shows you around instead of selling at you.",
+  "brand_kit": {
+    "palette": [
+      "#8fa6c4",
+      "#ffffff",
+      "#000000",
+      "#c8402f",
+      "#000000",
+      "#5e5e5e",
+      "#d4d4d4",
+      "#ffffff",
+      "#9da3af",
+      "#e2e0e1",
+      "#fb2c36"
+    ],
+    "typography": [
+      "display: Helvetica Neue LT Pro (fallbacks: Inter Tight, Helvetica, Arial, sans-serif). Proprietary (Linotype). Wordmark and nav are Helvetica Neue 16px at 600-700, not large display type. Inter Tight is a stand-in for Helvetica Neue only when the licensed face is unavailable.",
+      "body: Helvetica Neue LT Pro (fallbacks: Inter Tight, Helvetica, Arial, sans-serif). body{font-family:Helvetica Neue wf,Helvetica,Arial,sans-serif!important}. Licensed font; files referenced for reference only."
+    ],
+    "voice": "Almost wordless. The site lets the place speak: a tour of Drake's house with nav labels (Albums, Projects, Shop All, Explore) and room names (Studio, Closet, Air Drake, Pool). Copy is factual and short; personality lives in product and song names ($ome $exy $ongs 4 U, Anita Max Wynn, Hotline Bling Pool Float, Someone in Toronto Hoodie), not in marketing sentences.; adjectives: understated, deadpan, insider, flex-without-saying-it, lowercase-cool by omission; person: third person about Drake ('Drake's eighth studio album is here'); 'you'/'your' only in utility copy (FAQ, subscribe); casing: Title Case for nav and product names; ALL CAPS for some merch (SCORPION HOODIE, VIEWS SWEATPANT); sentence case for descriptions; examples: \"Drake Related – The Official Website of Drake\" / \"Drake's eighth studio album is here–with SZA, Bad Bunny, J. Cole, and more.\" / \"Add to Cart (Vinyl)\" / \"Someone in Toronto Hoodie\" / \"Receive email updates about launches, new product info, exclusive access, and more.\"",
+    "visual_signatures": [
+      "Photoreal isometric 3D renders of Drake's house, seen from a high three-quarter angle like a dollhouse cutaway. The current season is fully frozen: every surface glazed in frost and hung with icicles, cool blue-grey palette with small warm lamp glows. The earlier/cover version is warm red studio light.",
+      "full-bleed, edge to edge, no frames or rounded corners; slow blur-to-sharp load (blur 24px fade); white UI overlaid directly on the render; product shots plain on pale stone #e2e0e1",
+      "One full-bleed render fills the viewport; everything else floats on top of it.",
+      "UI is four corners: nav top-left, wordmark top-centre, cart top-right, Explore bottom-left and ® bottom-right.",
+      "All UI text is 16px Helvetica Neue semibold/bold, white over imagery. No hierarchy by size.",
+      "Navigation through space: small circular arrow hotspots placed on doors move you between rooms.",
+      "No cards, no gradients, no colour fills in UI; the render supplies all colour.",
+      "A single photoreal isometric 3D render filling the frame edge to edge, seen from a high three-quarter dollhouse angle",
+      "The frozen house: frost on every surface, long icicles, snow-covered G-Wagons and Rolls-Royce in the forecourt, pink pool floats locked in a frozen pool",
+      "Cool blue-grey grade around frost blue #8fa6c4, broken by a few small warm amber lamp glows",
+      "One warm counterpoint in studio ember red #c8402f, e.g. the red $$$4U vinyl or a glimpse of the warm red studio",
+      "Slow, steady camera drift or a door-to-door move between rooms, mimicking the site's hotspot navigation",
+      "Small white circular arrow hotspots on doors with a soft shadow",
+      "Blur-to-sharp reveal: frames open 24px-blurred and resolve into focus",
+      "Minimal white Helvetica Neue 16px labels pinned to the corners: 'Drake Related' top-centre, 'Explore' bottom-left, '®' bottom-right",
+      "End card: the 'Drake Related' text wordmark (optionally blinking, like the site loader) on white or over a dark area of the render; the circled-R mark",
+      "Product moments shot flat on pale stone #e2e0e1 with black Helvetica Neue text, matching the shop pages"
+    ],
+    "sonic_signatures": [
+      "Near-silence of a frozen house: low air, distant wind against windows",
+      "Ice foley: soft creaks, a hairline crack across the frozen pool, an icicle tick or drip",
+      "Muffled bass and vocal bleed heard through walls as the camera nears the Studio, as if music is playing in another room",
+      "Vinyl foley: needle drop and surface crackle on the red $$$4U LP",
+      "Faint electrical hum of a warm lamp as a warm sonic point against the cold",
+      "Restrained, moody, minimal R&B/hip-hop bed with sparse keys and sub bass, unhurried tempo, no hype drops",
+      "One small, dry interface-style tick on each room transition or hotspot press",
+      "No voiceover, or at most one deadpan third-person line"
+    ],
+    "dos": [
+      "Let one full-bleed isometric render carry each shot; keep the UI to small white corner labels",
+      "Use the frozen-mansion world as the hero and move through it room by room like a tour",
+      "Grade cool blue-grey and keep a few warm lamp points; allow at most one ember-red highlight",
+      "Set all type in Helvetica Neue (Inter Tight stand-in) at one small size; build hierarchy with weight and position",
+      "Keep copy short, factual, Title Case and third person; let product and room names (Air Drake, Hotline Bling Pool Float, Someone in Toronto Hoodie) carry the wit",
+      "Place white text only over darker parts of the render",
+      "Use black on white or pale stone for product and commerce frames",
+      "End on the 'Drake Related' text wordmark and ® mark, with 'Explore' or 'Shop All' as the only call to action",
+      "Keep pacing slow and assured; for 15-20s, plan about 4-6 rooms or product beats at most"
+    ],
+    "donts": [
+      "hype adjectives",
+      "exclamation-heavy sales copy",
+      "'unleash', 'elevate', 'iconic'",
+      "explaining the joke",
+      "straight-on stage/concert photography as the main idea",
+      "glossy stock lifestyle shots",
+      "neon gradients",
+      "heavy graphic overlays on the renders",
+      "faces front and centre (the house stands in for the artist)",
+      "Don't show Drake's face or any person as the hero; the house stands in for him",
+      "Don't use concert or stage photography, glossy stock lifestyle shots or fan-page collage",
+      "Don't add gradients, glows, neon, coloured buttons or heavy graphic overlays",
+      "Don't use giant display headlines or enlarge the wordmark into a headline",
+      "Don't use hype language, exclamation marks, countdown urgency or words like 'elevate', 'unleash' or 'iconic'",
+      "Don't explain the jokes or references",
+      "Don't put white text on light frost areas (white on frost blue is 2.5:1)",
+      "Don't recolour, outline or add effects to the ® mark or wordmark; don't substitute the OVO owl or other sub-brand marks for the Drake Related logo",
+      "Don't use the generic indigo/purple tech palette",
+      "Don't use loud, punchy trailer sound design or obvious bass drops"
+    ]
+  },
+  "products": [
+    {
+      "name": "The House (Drake Related site experience)",
+      "description": "The explorable isometric 3D mansion that serves as the storefront. Each room is a full-bleed render with small white corner labels and circular arrow hotspots on doors that move you between rooms.",
+      "key_features": [
+        "Dollhouse-style high three-quarter isometric view, full-bleed",
+        "Eight rooms: Front, Studio, Bedroom, Closet, El Chico Studios, Air Drake, Pool, Kitchen",
+        "Current frozen era: frost, icicles, snow-dusted G-Wagons and Rolls-Royce, frozen pool",
+        "Minimal white UI in the corners: Albums · Projects · Shop All, 'Drake Related' centred top, Cart ( 0 ), Explore, ®",
+        "Circular white arrow hotspots for moving room to room",
+        "Rooms load blurred and sharpen into focus"
+      ],
+      "asset_ids": [
+        "room-front-frozen",
+        "room-studio-frozen",
+        "room-bedroom-frozen",
+        "room-closet-frozen",
+        "room-pool-frozen",
+        "room-kitchen-frozen",
+        "room-air-drake-frozen",
+        "room-el-chico-frozen",
+        "social-card"
+      ]
+    },
+    {
+      "name": "$ome $exy $ongs 4 U Vinyl (PARTYNEXTDOOR & Drake)",
+      "description": "An album LP pressed on opaque red vinyl, part of the album-era vinyl range, which sells for around $40.",
+      "key_features": [
+        "Opaque red vinyl, shot flat on pale stone",
+        "'$' replaces 'S' in the title ($$$4U)",
+        "Red disc echoes the Studio ember warm accent against the ice",
+        "CTA style: 'Add to Cart (Vinyl)'"
+      ],
+      "asset_ids": [
+        "product-sss4u-vinyl"
+      ]
+    },
+    {
+      "name": "For All The Dogs Tee",
+      "description": "A black t-shirt from the For All The Dogs era. The album is described on site as Drake's eighth studio album, with SZA, Bad Bunny, J. Cole and more.",
+      "key_features": [
+        "Black tee, front, flat product shot on pale stone",
+        "Album-as-era merch",
+        "Fits the album eras from So Far Gone to $ome $exy $ongs 4 U"
+      ],
+      "asset_ids": [
+        "product-fatd-tee"
+      ]
+    },
+    {
+      "name": "In-joke merch (Someone in Toronto Hoodie, Hotline Bling Pool Float, Anita Max Wynn Hat)",
+      "description": "Merch whose product names carry the brand's personality through song and meme references that are left unexplained.",
+      "key_features": [
+        "Names are the joke: shown as plain Title Case labels, never explained",
+        "Pool floats can appear locked in the frozen pool",
+        "Most items are limited and often SOLD OUT"
+      ],
+      "asset_ids": [
+        "room-pool-frozen"
+      ]
+    },
+    {
+      "name": "Partner lines: NOCTA, OVO / October's Very Own, Better World Fragrance House, El Chico Studios",
+      "description": "The wider Drake empire sold through the house. The El Chico Studios line has its own room. Fragrance is priced around $54-195.",
+      "key_features": [
+        "El Chico Studios workshop/gallery room with clothing racks, work tables and a bicycle under icicles",
+        "Sneakers and clothing racks in the frozen Closet",
+        "Each sub-brand appears as a product or room, never replacing the Drake Related identity"
+      ],
+      "asset_ids": [
+        "room-el-chico-frozen",
+        "room-closet-frozen"
+      ]
+    }
+  ],
+  "product_truth": "Drake Related lets you walk through Drake's house, room by room, and take a piece of it home. The world, the eras and the in-jokes are things you explore, not things you're sold.",
+  "objective": "Invite fans into the current frozen era of the house and drive them to explore the rooms and shop the latest drops (vinyl, era merch, partner lines) on drakerelated.com. The film ends on the site's own corner UI ('Drake Related', 'Explore', 'Shop All', ®).",
+  "audience": "Drake fans and OVO/NOCTA collectors aged roughly 18-35. They already know the catalogue (Take Care, Views, Scorpion, For All The Dogs, $$$4U) and catch references like 'Anita Max Wynn' or 'Hotline Bling Pool Float' without explanation. They buy limited drops quickly, and they respond to quiet confidence and insider detail, not hype.",
+  "assets": [
+    {
+      "id": "logo-primary",
+      "kind": "logo",
+      "uri": "https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/favicon-BaeAQNqa.png",
+      "description": "Primary logo. The site has no image wordmark. The mark is a plain circled-R (®), used as the favicon and as the bottom-right '®' menu button. The wordmark is live text 'Drake Related' set in Helvetica Neue Bold 16px, centred at the top of the header (h1). Use white text over imagery, black over white. Keep clear space of at least 1x cap height around it; don't stylise, outline or colour the mark. Drake Related mark: black registered-trademark symbol (circled R) on white, 512px PNG favicon",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffhcregja86bhp6jg",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfa/3wqOEyO8o3zk0RfOkIlT6_favicon-BaeAQNqa.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "logo-mark-webp",
+      "kind": "logo",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/favicon.webp",
+      "description": "Drake Related circled-R mark, black on white (Shopify files copy, webp)",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fficregj9fc3hp80g",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfa/614__8PDcWYuXZuod-iC2_favicon.webp",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "social-card",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/cover-image_1b6f9254-77d4-4b0a-abdf-e3119f0ff44a.webp",
+      "description": "Isometric 3D render of Drake's recording studio, warm red light, sectional sofa, mixing desk and keyboards; og:image social card",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffjkregj9fc3hpa20",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfa/XXJPf0eXO7I2yHh96tZZW_cover-image_1b6f9254-77d4-4b0a-abdf-e3119f0ff44a.webp",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "room-front-frozen",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/front_frozen.png",
+      "description": "Isometric 3D render of a French-style mansion forecourt frozen over with icicles, snow-covered G-Wagons and Rolls-Royce, warm lantern light at dusk",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffl4regj62dbhpbsg",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfb/hurqeC3R_vZEdIDolfW9e_front_frozen.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "room-studio-frozen",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/studio_frozen.png",
+      "description": "Isometric render of a music studio completely frozen in ice: sectional sofa, mic stand, mixing desk and synths covered in frost and icicles",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffmsregj62dbhpft0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfc/B7VZhD8bu8IMr2VbOGr4P_studio_frozen.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "room-bedroom-frozen",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/bedroom_frozen.png",
+      "description": "Isometric render of a luxury bedroom frozen over, icy blue-grey palette, bed, sofa and curtains hung with icicles",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffokregj62dbhpik0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfc/3zfDNr8NFcmaI8yK1LxIU_bedroom_frozen.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "room-closet-frozen",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/closet_frozen.png",
+      "description": "Isometric render of a walk-in sneaker and clothing closet frozen in ice, shelves of sneakers, clothing rack, dark tones with frost",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffq4regj62dbhpm20",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfd/HLhyIv7lp_qBJMq-CqkjG_closet_frozen.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "room-pool-frozen",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/pool_frozen.png",
+      "description": "Overhead isometric render of a frozen swimming pool with pink pool floats locked in ice, striped cabanas, snow-white deck",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffrkregj9fc3hpoog",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfe/af-R0dqmEB0TKQvRNGLf5_pool_frozen.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "room-kitchen-frozen",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/kitchen_frozen.png",
+      "description": "Isometric render of a marble kitchen island and long dining table frozen with icicles, pale icy palette",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fft4regj62dbhpr1g",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bfe/naK24Xs1KqwBXQg9fkU9v_kitchen_frozen.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "room-air-drake-frozen",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/air_drake_frozen.png",
+      "description": "Isometric render of a private jet cabin (Air Drake) frozen over, armchairs, table and luggage coated in frost",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5ffukregj9fc3hpu90",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bff/rVbSn3pi9a8roaHHgapeI_air_drake_frozen.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "room-el-chico-frozen",
+      "kind": "lifestyle_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/gallery_frozen.png",
+      "description": "Isometric render of the El Chico Studios workshop/gallery frozen in snow, clothing racks, work tables and bicycle under icicles",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fg0kregj9fc3hq2c0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44bff/hxKRT_YWKs1KzM9Ks1MKp_gallery_frozen.png",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "product-sss4u-vinyl",
+      "kind": "product_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/20250331_SSS4U_VINYL.jpg",
+      "description": "PARTYNEXTDOOR & Drake $ome $exy $ongs 4 U LP, opaque red vinyl product shot",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fg24regja86bhq5a0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44c00/3FMpJuy0FqravK9CI11un_20250331_SSS4U_VINYL.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    },
+    {
+      "id": "product-fatd-tee",
+      "kind": "product_image",
+      "uri": "https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_FRONT.jpg",
+      "description": "For All The Dogs black t-shirt, front, flat product shot",
+      "owner": "brand",
+      "local_path": null,
+      "fal_asset_id": "dc5fg3kregj62dbhqes0",
+      "fal_url": "https://v3b.fal.media/files/b/0ab44c01/ZXJR04ct3OjsG3Rxguokv_FATD_BLACK_FRONT.jpg",
+      "fal_vector_id": null,
+      "fal_character_id": null
+    }
+  ],
+  "assumptions": [
+    "The brief gives no campaign objective; the objective (drive exploration of the frozen era and shopping of drops) is inferred from the site's structure and copy.",
+    "The audience (Drake fans and OVO/NOCTA collectors, 18-35) is taken from the kit, which itself marks it as inferred.",
+    "The frozen theme is treated as the current era or campaign signature, as the kit infers; it may change.",
+    "The frost blue (#8fa6c4) and studio ember (#c8402f) accents were eyeballed from the renders in the kit, not taken from CSS.",
+    "No audio or video was captured from the site, so all sonic signatures are inferred to fit the visual mood and voice.",
+    "Licensed Drake tracks may not be available; the music bed is described by character, and audible bleed through walls assumes clearance or an original track in that style.",
+    "Prices (vinyl about $40, fragrance $54-195) and SOLD OUT status come from the kit at capture time and may have changed.",
+    "Only two product images were captured ($$$4U vinyl, FATD tee); other products (hoodies, hat, pool float, fragrance, NOCTA/OVO items) have no asset ids and would need new or generated imagery.",
+    "The pink pool floats in the frozen pool render are assumed to be usable as a nod to the Hotline Bling Pool Float without being labelled as that product.",
+    "Camera motion through the house (drifts and door-to-door moves) is an extrapolation from static renders and the site's hotspot navigation; the site itself has no video.",
+    "Using the blinking loader wordmark as an end-card device is adapted from the site's loader motion.",
+    "The music genre description (hip-hop, R&B, pop) and the albums Take Care, Views and Scorpion come from the brief; era framing comes from the kit.",
+    "kit gap: No image wordmark exists: 'Drake Related' is live text. The only logo files are the circled-R favicon (PNG and webp).",
+    "kit gap: No hero or product video on the home or room pages. Album pages list music videos, but no video files were captured.",
+    "kit gap: Superstudio is declared with @font-face, but no selector using it was found on the home page.",
+    "kit gap: Helvetica Neue LT Pro and Superstudio are commercial fonts; their URLs are recorded for reference only.",
+    "kit gap: Plain curl of the sub-pages hit a Cloudflare 'Verifying your connection' page; those responses are saved in _evidence/inspect/. Sub-pages were read through the real browser session instead, with nothing bypassed, so no '(from brand knowledge)' fallback was needed.",
+    "kit gap: The fal collection 'hidden-03-drake' already existed (HTTP 409), so fal_collection_id is not set for this run.",
+    "kit gap: _evidence/logos/inline-svg-0.svg (a hotspot arrow, not a logo) was left in place because deleting files was not allowed. brand.json does not reference it.",
+    "kit gap: Contrast issues: cool grey #9da3af on white (2.53:1) and white on frost blue (2.49:1) fail WCAG AA."
+  ],
+  "brand_guide": "# Drake Related brand guide\n> Source: https://drakerelated.com/ · Captured: 2026-11-28 · Reference extraction; assets belong to their owners (Drake / OVO / Drake Related).\n\n## Overview\nDrake Related is \"the official website of Drake\": a Shopify store presented as an explorable 3D house. Visitors move between rooms (Front, Studio, Bedroom, Closet, El Chico Studios, Air Drake, Pool, Kitchen) and shop album merch, vinyl and partner lines (Certified Lover Boy, NOCTA, OVO, October's Very Own, Better World Fragrance House, El Chico Studios). Albums are organised as eras from *So Far Gone* to *$ome $exy $ongs 4 U*. Drake himself is a Toronto rapper, singer and songwriter (from the brief).\n\n## Brand vibe and audience\nQuiet luxury with an inside joke: cool, private, assured, and a little playful. It shows you around the house and doesn't sell at you. It is deliberately *not* loud hype-merch, not a concert-photo fan page, and not neon streetwear. The current version of the house is entirely frozen, an icy, cinematic mood (inferred to be an era/campaign theme). The audience (inferred) is Drake fans and OVO/NOCTA collectors, 18-35. They already know the catalogue, recognise references like \"Anita Max Wynn\" or \"Hotline Bling Pool Float\" without explanation, and buy limited drops (most items are SOLD OUT; vinyl around $40, fragrance $54-195).\n\n## Visual theme\nA single photoreal isometric 3D render fills the screen edge to edge, like a dollhouse cutaway of a mansion. Right now everything is frozen over: frost, icicles, snow-covered G-Wagons, a pool locked in ice, all in cool blue-grey with small warm lamp glows. The interface stays nearly invisible: white 16px Helvetica Neue labels in the four corners and small circular arrow hotspots. Shop and product pages switch to plain white with black text.\n\n## Logo\nThere is no image wordmark. The wordmark is live text **\"Drake Related\"** in Helvetica Neue Bold 16px, centred at the top. The mark is a plain circled R (®), used as the favicon and as the bottom-right menu button.\n\n| Asset id | Source URL | Use | Background |\n|---|---|---|---|\n| `logo-primary` | https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/favicon-BaeAQNqa.png | circled-R mark, 512px PNG | white (black mark) |\n| `logo-mark-webp` | https://cdn.shopify.com/s/files/1/0454/5616/2972/files/favicon.webp | same mark, webp | white |\n\n- Wordmark: set \"Drake Related\" in Helvetica Neue Bold, same size as surrounding UI. Use white over imagery and black on white.\n- Clear space: at least the cap height on all sides. Minimum size: 16px text / 16px mark.\n- Misuse: don't add colour, gradients, outlines or effects; don't enlarge the wordmark into a giant headline; don't swap in OVO owl or other sub-brand marks as the Drake Related logo.\n\n## Color\nThe UI is pure black and white. All chromatic colour comes from the renders.\n\n| Role | Name | Hex | oklch | Usage |\n|---|---|---|---|---|\n| background | White | `#ffffff` | oklch(100% 0 0) | page/loader background (`body{background:#fff}`) |\n| surface | Black | `#000000` | oklch(0% 0 0) | room-viewer wrapper behind renders |\n| foreground | Black | `#000000` | oklch(0% 0 0) | body text on white |\n| foreground-on-image | White | `#ffffff` | oklch(100% 0 0) | nav, wordmark, hotspot arrows over renders |\n| muted | Graphite | `#5e5e5e` | oklch(48.2% 0 0) | secondary text |\n| muted-light | Cool grey | `#9da3af` | oklch(71.4% 0.019 264.4) | form labels only |\n| border | Neutral 300 | `#d4d4d4` | oklch(87% 0 0) | mobile Cart/Menu button border |\n| surface-alt | Pale stone | `#e2e0e1` | oklch(90.9% 0.003 345.2) | product tile backgrounds |\n| accent | Frost blue | `#8fa6c4` | oklch(71.8% 0.051 255.2) | *derived from imagery*: dominant hue of the frozen renders; use as a grade/tint |\n| accent-secondary | Studio ember | `#c8402f` | oklch(56.5% 0.175 30.4) | *derived from imagery*: warm red of the og:image studio; one warm highlight |\n| error | Red 500 | `#fb2c36` | oklch(63.7% 0.237 25.3) | validation errors only |\n\n**Dark mode:** the room viewer is effectively dark mode, with black `#000` behind a full-bleed render and white type.\n\n**Contrast:** black on white 21:1 (AA); graphite on white 6.48:1 (AA); cool grey on white 2.53:1 (**fails**, labels only); black on pale stone 15.98:1 (AA); black on frost blue 8.42:1 (AA); white on frost blue 2.49:1 (**fails**); white on ember 4.96:1 (AA).\n\n**Gradients:** none. White text over the renders relies on the image's darker areas and a soft `0 0 10px rgba(0,0,0,.2)` shadow.\n\n## Typography\n- **Primary (everything): Helvetica Neue LT Pro** (CSS family `Helvetica Neue wf`), Roman 400 and Bold 700. Nav uses 600, wordmark 700. Fallbacks: Helvetica, Arial, sans-serif. Stand-in when unlicensed: **Inter Tight** (stand-in for Helvetica Neue).\n  - Files: [Roman woff2](https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/HelveticaNeueLTPro-Roman-Ss2npeHW.woff2), [Bold woff2](https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/HelveticaNeueLTPro-Bd-8YaHn8ov.woff2)\n- **Secondary (optional): Superstudio** (Lineto), declared via `@font-face` ([ttf](https://cdn.shopify.com/oxygen-v2/27038/49697/104294/3591016/assets/SuperstudioLLWeb-Regular-D8RE70tW.ttf)), but no rule on the home page uses it. Stand-in: Space Grotesk.\n- **Scale:** almost flat. UI is 16px/1.5 throughout; small 14px, xs 12px; largest token 36px (`--text-4xl`). Hierarchy comes from position and weight, not size.\n- Licence: both faces are commercial. The file URLs are for reference only.\n\n## Voice and tone\n- **Adjectives:** understated, deadpan, insider, confident without saying so.\n- **Person:** third person about Drake (\"Drake's eighth studio album is here\"). \"You\" appears only in utility copy (FAQ, subscribe).\n- **Casing:** Title Case for nav and product names; ALL CAPS on some merch (SCORPION HOODIE, VIEWS SWEATPANT); sentence case for descriptions. Uses `$` for S in *$ome $exy $ongs 4 U* / \"$$$4U\".\n- **Use:** Explore, Shop All, Projects, Albums, room names, Toronto, song/meme references left unexplained.\n- **Avoid:** hype adjectives, exclamation marks, \"elevate/unleash/iconic\", explaining the joke.\n- **Verbatim examples:**\n  - \"Drake Related – The Official Website of Drake\"\n  - \"Drake's eighth studio album is here–with SZA, Bad Bunny, J. Cole, and more.\"\n  - \"Add to Cart (Vinyl)\"\n  - \"Someone in Toronto Hoodie\" · \"Hotline Bling Pool Float\" · \"Anita Max Wynn Hat\"\n  - \"Receive email updates about launches, new product info, exclusive access, and more.\"\n\n## Imagery and video\n**Style:** photoreal isometric 3D renders of Drake's house, seen from a high three-quarter \"dollhouse\" angle. In the current frozen era, every surface has frost and icicles, the palette is cool blue-grey, and a few warm lamps glow. The og:image shows the earlier warm red studio. **Treatment:** full-bleed with no frames or radius. Images load blurred (24px) and sharpen. Product shots sit flat on pale stone.\n\nGallery (source URLs, asset ids):\n- `room-front-frozen`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/front_frozen.png (home hero, mansion forecourt with frozen G-Wagons)\n- `social-card`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/cover-image_1b6f9254-77d4-4b0a-abdf-e3119f0ff44a.webp (warm red studio, og:image)\n- `room-studio-frozen`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/studio_frozen.png\n- `room-bedroom-frozen`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/bedroom_frozen.png\n- `room-closet-frozen`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/closet_frozen.png\n- `room-pool-frozen`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/pool_frozen.png\n- `room-kitchen-frozen`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/kitchen_frozen.png\n- `room-air-drake-frozen`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/air_drake_frozen.png\n- `room-el-chico-frozen`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/gallery_frozen.png\n- `product-sss4u-vinyl`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/20250331_SSS4U_VINYL.jpg\n- `product-fatd-tee`: https://cdn.shopify.com/s/files/1/0454/5616/2972/files/FATD_BLACK_FRONT.jpg\n\n**Video:** none on the home or room pages. Album pages list music videos (e.g. \"8AM in Charlotte\", \"Another Late Night ft. Lil Yachty\"), but no files were captured.\n\n## Layout and components\n- **Radius:** 0 on imagery and buttons; 50% on circular arrow hotspots (12.5px).\n- **Borders:** none on desktop; 1px `#d4d4d4` around mobile Cart/Menu.\n- **Shadow:** only `0 0 10px rgba(0,0,0,.2)` behind white hotspots.\n- **Spacing:** Tailwind 4px base; generous empty space, with UI pinned to the four corners.\n- **Nav:** top-left \"Albums · Projects · Shop All\"; top-centre wordmark; top-right \"Cart ( 0 )\"; bottom-left \"Explore\"; bottom-right \"®\".\n- **Buttons/cards:** text-only buttons, no fills. Product grid tiles have no card chrome.\n\n## Dos and don'ts\n- Do let one full-bleed isometric render carry the frame; keep the UI to small white corner labels.\n- Do use the frozen-mansion world (frost, icicles, cool blue-grey, warm lamp points) as the current visual signature.\n- Do set all type in Helvetica Neue (or Inter Tight stand-in) at one size; build hierarchy with weight and position.\n- Do keep copy short, factual and in-joke-literate; product names carry the personality.\n- Do use black on white for commerce/info screens.\n- Don't add gradients, glows, neon or coloured buttons; colour comes only from the imagery.\n- Don't use giant display headlines or the generic indigo/purple tech palette.\n- Don't use hype language or exclamation marks.\n- Don't put white text on light frost areas (white on frost blue is 2.5:1). Place it over darker parts of the render.\n- Don't show the artist's face as the hero; the house stands in for him.\n\n## Agent prompt guide\nPaste-ready brief:\n\n> Drake Related look: a single photoreal isometric 3D render of a luxury mansion interior or exterior, seen from a high three-quarter dollhouse angle and completely frozen over: frost on every surface, long icicles, snow-dusted supercars and furniture, a cool blue-grey palette (#8fa6c4 frost) with a few warm amber lamp glows. Cinematic, quiet, expensive. Interface overlay is minimal: white Helvetica Neue 16px semibold labels pinned to the corners (\"Albums\", \"Projects\", \"Shop All\", \"Drake Related\" centred top, \"Explore\" bottom-left, \"®\" bottom-right). No gradients, no neon, no big headlines, no people in focus. Copy is short and deadpan, Title Case, with insider references.\n\n```css\n:root {\n  --dr-bg: #ffffff;\n  --dr-surface: #000000;\n  --dr-fg: #000000;\n  --dr-fg-on-image: #ffffff;\n  --dr-muted: #5e5e5e;\n  --dr-border: #d4d4d4;\n  --dr-surface-alt: #e2e0e1;\n  --dr-accent: #8fa6c4;        /* frost, from imagery */\n  --dr-accent-2: #c8402f;      /* studio ember, from imagery */\n  --dr-error: #fb2c36;\n  --dr-font: \"Helvetica Neue LT Pro\", \"Helvetica Neue\", \"Inter Tight\", Helvetica, Arial, sans-serif;\n  --dr-text: 16px;\n  --dr-radius: 0;\n  --dr-ease: cubic-bezier(.4,0,.2,1);\n}\n```\n\nExample prompts:\n1. \"Isometric 3D render, high three-quarter view, of a private recording studio entirely frozen in ice: sectional sofa, mixing desk, mic stand and synths covered in frost and icicles, cool blue-grey light with one warm amber lamp, photoreal, ultra-detailed, no people.\"\n2. \"Slow isometric camera drift across a frozen mansion forecourt at dusk: snow-covered G-Wagon and Rolls-Royce, icicles on French limestone facade, lanterns glowing warm, white small sans-serif text 'Drake Related' centred at top, nothing else on screen.\"\n3. \"Overhead isometric render of a luxury pool frozen solid, pink striped pool floats locked in ice, striped cabanas, snow-white deck, soft blue light, end card with white Helvetica Neue text 'Shop All' bottom-left and a small ® bottom-right.\"\n\n## Provenance\n**Measured:** the page rendered via agent-browser (the static harvest timed out on the first try). The following come from CSS and computed styles: colors `#fff`/`#000`/`#5e5e5e`/`#9da3af`/`#d4d4d4`/`#e2e0e1`/`#fb2c36`, fonts (Helvetica Neue LT Pro and Superstudio `@font-face`, `body` font-family), the 16px/600-700 nav and wordmark sizes, radius, shadow, motion tokens and the loader animation. Room render URLs came from each `/rooms/*` page, fetched in the browser session. Product images and copy came from `/collections/shop-all`, `/collections/for-all-the-dogs` and `/pages/faqs`. Logo candidates were viewed: both favicons are the circled-R; the inline SVG was a hotspot arrow and was discarded. Screenshot: `_evidence/screenshot.png`.\n\n**Inferred:** the accent (#8fa6c4) and accent-secondary (#c8402f) were eyeballed from the render images, not from CSS. The \"frozen\" theme being a campaign/era, and the audience description, are also inferred.\n\n**Gaps:** no image wordmark exists (live text only). No hero video on the site. Superstudio usage was not located. Plain `curl` of sub-pages hits a Cloudflare \"Verifying your connection\" check (saved in `_evidence/inspect/`), so sub-pages were read through the real browser session; nothing was bypassed. The fonts are proprietary.\n",
+  "brandkit_dir": "/home/wachirandaiga/projects/hackathons/36labs/no-slop-superwrapped/outputs/hidden-03-drake/brandkit"
+}
