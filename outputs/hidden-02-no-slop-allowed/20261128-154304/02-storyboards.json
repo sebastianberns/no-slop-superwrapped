@@ -1,0 +1,1281 @@
+{
+  "enhanced": {
+    "brief": {
+      "slug": "hidden-02-no-slop-allowed",
+      "name": "No Slop Allowed",
+      "url": "https://luma.com/x0qhqiyl",
+      "description": "A one-day creative AI hackathon from 36 Labs and fal at Ramen Space in Dalston, London. Teams build systems that turn briefs into finished videos and compete for $4,000 in prizes.",
+      "raw": "# No Slop Allowed\n\nURL: https://luma.com/x0qhqiyl\n\nA one-day creative AI hackathon from 36 Labs and fal at Ramen Space in Dalston, London. Teams build systems that turn briefs into finished videos and compete for $4,000 in prizes.\n",
+      "path": "/home/wachirandaiga/projects/hackathons/36labs/no-slop-superwrapped/briefs/hidden-02-no-slop-allowed.md"
+    },
+    "brand_summary": "No Slop Allowed is a one-day creative AI hackathon co-hosted by 36 Labs, a seed-stage AI startup improving how models reason about creative decisions, and fal, the generative media platform that puts image, video and audio models behind one API. It runs Saturday 28 November 2026, 09:00–18:00, at Ramen Space in Dalston, London. Teams build a creative harness, a system that turns a brief into content worth paying attention to. The harness explores ideas, chooses how to bring them to life, critiques its own output and makes it better. Teams compete for $4,000 in prizes, and winners can fast-track interviews at 36 Labs. The identity is the white '36 × fal' lockup on grainy near-black with one liquid halftone gradient band (orange → red → magenta → violet). It feels like a risograph club flyer for engineers: hot, graphic, underground and craft-proud. The name is a stance against generic AI output.",
+    "brand_kit": {
+      "palette": [
+        "#d53f76",
+        "#151011",
+        "#fef1f4",
+        "#ff7a1a",
+        "#211015",
+        "#b7b3b4",
+        "#341720",
+        "#e0189a",
+        "#7b2cf0",
+        "#ff1f3d",
+        "#ca346e",
+        "#f580c4"
+      ],
+      "typography": [
+        "display: 36 Labs wordmark (custom wide extended grotesk) (fallbacks: Unbounded, Archivo Expanded, sans-serif). The '36' mark is drawn lettering. Unbounded stands in for it. Use it for short display words and numerals only.",
+        "body: Inter (fallbacks: system-ui, -apple-system, Helvetica Neue, Arial, sans-serif). The key-art footer and Luma page title are set in a neutral grotesk that looks like Inter (from brand knowledge: Luma uses Inter). The --title-font variable did not resolve because CSS was unreachable.",
+        "mono: JetBrains Mono (fallbacks: ui-monospace, monospace). Not observed. Optional, for code or harness UI when showing the 'builder' side."
+      ],
+      "voice": "Confident and plain-spoken invitation to builders. It frames creative AI as a craft problem: taste, judgement and self-critique, not prompting. Short declarative challenge lines, then practical logistics.; adjectives: direct, ambitious, builder-to-builder, anti-slop, warm; person: we/you (\"We'll provide starting briefs; you bring your approach.\"); casing: Sentence case for body copy. Title Case in the event name ('No Slop Allowed', 'Creative Harness Hackathon'). Lowercase 'fal' always.; examples: \"No Slop Allowed\" / \"Your challenge: build a creative harness that turns a brief into content worth paying attention to.\" / \"Build a system that explores ideas, chooses how to bring them to life, critiques its own output and makes it better.\" / \"Your job is to build the intelligence that makes something worth watching.\" / \"36 Labs has partnered with fal for No Slop Allowed - a full day of building at the frontier of creative AI.\"",
+      "visual_signatures": [
+        "Bold abstract graphic. A single flowing liquid band of hot gradient (orange to red to magenta to violet), rendered as a halftone dot screen with a white-hot fringe, on grainy near-black. Print and risograph texture rather than glossy 3D.",
+        "Halftone dots, film grain, high saturation against deep black, lots of negative space, centred white type",
+        "Dark first: grain-black ground, white type, one saturated gradient element",
+        "Centre the lockup and leave most of the frame empty or gradient",
+        "Metadata goes in one small line separated by middots (·)",
+        "Pill-shaped white or pink CTA buttons",
+        "Rounded cards (~12px) with hairline borders, not heavy shadows",
+        "Near-black grainy ground (#0d0d0d–#151011) with visible film grain",
+        "A single liquid gradient band, Flare Orange #ff7a1a → Signal Red #ff1f3d → Hot Magenta #e0189a → Electric Violet #7b2cf0, rendered as a coarse halftone dot screen",
+        "A soft white-hot fringe where the gradient meets black",
+        "Centred white type in vast negative space, with a risograph or printed-flyer texture",
+        "Wide extended display type (Unbounded 700/800) for single words and numerals only: 'NO SLOP', '4,000', '36'",
+        "Inter for lines and the middot metadata line 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'",
+        "White '36 × fal' lockup on one baseline as the end card, with clear space at least the height of the '36'",
+        "Optional JetBrains Mono harness or terminal snippets showing the critique loop: brief in, draft, reject, refine",
+        "Slow, liquid drift of the band with a subtle halftone and grain shimmer, punctuated by confident hard cuts",
+        "Optional white or RSVP Pink #ca346e pill CTA"
+      ],
+      "sonic_signatures": [
+        "Low, warm sub-bass pulse with a club-flyer, underground electronic feel: minimal and restrained, not EDM drops",
+        "Dry analogue texture: tape hiss and vinyl or print crackle to mirror the grain and halftone",
+        "Crisp percussive hits synced to hard cuts and to each verb of explore / choose / critique / improve",
+        "A short glitch or detuned 'slop' sound being cut off, then clean silence, as the anti-slop beat",
+        "Soft risograph or printer roll foley under the halftone reveals",
+        "A clean, confident final tone landing on the 36 × fal lockup with no riser cliché",
+        "Optional sparse voiceover in a calm, plain-spoken London voice reading verbatim lines, with no announcer hype"
+      ],
+      "dos": [
+        "Keep every frame dark, with only one hot gradient element per frame",
+        "Render gradients as halftone dots with grain and a white-hot fringe, never as smooth vector fills",
+        "Use verbatim copy: 'No Slop Allowed', 'build a creative harness that turns a brief into content worth paying attention to.', 'Your job is to build the intelligence that makes something worth watching.'",
+        "Speak builder-to-builder in short, confident sentences addressed to 'you'",
+        "Dramatise the critique loop of explore, choose, critique and make it better as the narrative spine",
+        "Show '$4,000' and the middot date and venue line clearly before the end",
+        "End on the white '36 × fal' lockup with lowercase fal and generous clear space",
+        "Use #e05a86 or white for any small accent text",
+        "Cut hard and with confidence, and let the band drift slowly between cuts"
+      ],
+      "donts": [
+        "revolutionary",
+        "unleash",
+        "game-changing",
+        "magic",
+        "AI-generated (as a selling point)",
+        "emoji-heavy hype",
+        "glossy 3D blobs",
+        "purple-on-white SaaS gradients",
+        "stock photos of people at laptops",
+        "robot or brain clichés",
+        "AI-art fantasy scenes",
+        "lens flares",
+        "Don't use purple-on-white or indigo SaaS gradients, glossy 3D blobs or lens flares",
+        "Don't use stock photos of people at laptops, robots, brains or fantasy AI art",
+        "Don't use hype words (revolutionary, unleash, game-changing, magic) or exclamation marks",
+        "Don't sell 'AI-generated' as a virtue, since the point is judgement and taste",
+        "Don't recolor the logos or fill them with the gradient",
+        "Don't capitalise 'fal' or set 'No Slop Allowed' as a logo",
+        "Don't add the Luma wordmark",
+        "Don't place small Cranberry #d53f76 text on black",
+        "Don't use bouncy easing, busy multi-gradient frames or overcrowded type",
+        "Don't explain what AI or an API is to this expert audience"
+      ]
+    },
+    "products": [
+      {
+        "name": "No Slop Allowed: A Creative Harness Hackathon by 36 Labs × fal",
+        "description": "A one-day, in-person hackathon where teams build systems that turn a brief into a finished video worth watching. Starting briefs are provided and teams bring their own approach.",
+        "key_features": [
+          "The challenge line on screen: 'build a creative harness that turns a brief into content worth paying attention to.'",
+          "The four-verb loop shown as kinetic type: explores ideas · chooses · critiques its own output · makes it better",
+          "'$4,000' in prizes set in wide extended display type (Unbounded 800)",
+          "One day, one place: 'Sat 28 Nov · Ramen Space, Dalston' as a single middot line",
+          "Winners can fast-track interviews at 36 Labs",
+          "Food and drink provided",
+          "Co-hosted by 36 Labs × fal, shown as the white lockup end card"
+        ],
+        "asset_ids": [
+          "key-art-cover",
+          "social-card"
+        ]
+      },
+      {
+        "name": "fal",
+        "description": "The generative media platform trusted by millions of developers. It puts leading image, video and audio models within reach through one API. fal is the model layer teams build their harnesses on.",
+        "key_features": [
+          "Image, video and audio models through one API",
+          "fal symbol: white four-lobed cross with a circle cut-out",
+          "Always written lowercase 'fal'",
+          "fal pink #f580c4 tile, used only when fal appears alone"
+        ],
+        "asset_ids": [
+          "logo-fal-mark"
+        ]
+      },
+      {
+        "name": "36 Labs",
+        "description": "A seed-stage AI startup improving how models reason about creative decisions. It is the organiser and is hiring.",
+        "key_features": [
+          "Wide extended '36' numerals mark",
+          "Focus on creative decisions: taste and judgement in models",
+          "Fast-track interviews for winners"
+        ],
+        "asset_ids": [
+          "logo-36labs"
+        ]
+      }
+    ],
+    "product_truth": "Anyone can generate content. This day is about building the judgement that critiques the output and makes it worth watching. On screen, that looks like rough output being rejected and refined, a loop of explore, choose, critique and improve, until something sharp survives.",
+    "objective": "Drive RSVPs and sign-ups from strong London builders for No Slop Allowed on Sat 28 Nov. The film should position the event as a craft-first challenge about taste and self-critique, not prompting, and signal the $4,000 in prizes and the 36 Labs hiring fast-track.",
+    "audience": "London AI engineers, creative technologists and founders who can already wire up models. They want to prove they have taste and judgement, win prizes and get noticed by an AI startup that is hiring. They are expert and allergic to hype, so the film should not explain basics to them.",
+    "assets": [
+      {
+        "id": "logo-36labs",
+        "kind": "logo",
+        "uri": "https://images.lumacdn.com/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png",
+        "description": "36 Labs logo: wide extended off-white '36' numerals on a near-black square, the organiser's Luma avatar",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fenkregja86bhnr4g",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bef/2rXPlhrg-7n8OCqZmqU2S_2d62232d-fa3d-40db-8dc5-cc08edd76779.png",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "logo-fal-mark",
+        "kind": "logo",
+        "uri": "https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13abdc166c414048332_fal-icon-favicon.png",
+        "description": "fal symbol: white rounded four-lobed cross with a pink circle cut-out, on a pink rounded-square tile",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fep4regj41qbhntq0",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bf0/grv8JMUr1rAZr_wjUg_ds_6adae13abdc166c414048332_fal-icon-favicon.png",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "key-art-cover",
+        "kind": "logo",
+        "uri": "https://images.lumacdn.com/uploads/xh/bcdbccdb-f374-479f-a8bb-896d104e978b.png",
+        "description": "Primary logo. The event has no standalone logo file. Its identity is the co-brand lockup '36 x fal' in white, shown in the key art: the 36 Labs wide numerals, a light multiplication sign, then the fal symbol and lowercase 'fal' wordmark, all on one baseline at roughly equal cap height. The event name 'No Slop Allowed' is set small in a plain white sans, never as a logo. Put both marks on dark or saturated gradient backgrounds only, in white. Keep clear space of at least the height of the '36' numerals around the lockup. Do not recolor the marks, put them on the pink fal tile and the 36 square together, or add the Luma wordmark. Event key art, square: white '36 x fal' lockup centred on a flowing halftone-dot gradient band (orange, red, magenta, violet) over grainy black, footer line 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fer4regja86bho17g",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bf0/N0WEpn_FSU2qxs-Rk-PZC_bcdbccdb-f374-479f-a8bb-896d104e978b.png",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      },
+      {
+        "id": "social-card",
+        "kind": "lifestyle_image",
+        "uri": "https://images.lumacdn.com/event-social/ny/456d9450-2e42-4310-b7a6-f18dffc653f7.png",
+        "description": "Luma-generated 1200x630 social card: event title in white sans on a maroon-to-magenta gradient, the square key art on the right, white RSVP pill",
+        "owner": "brand",
+        "local_path": null,
+        "fal_asset_id": "dc5fescregj41qbho46g",
+        "fal_url": "https://v3b.fal.media/files/b/0ab44bf1/6w3g1-tugHJZR_iCjJ8Yv_456d9450-2e42-4310-b7a6-f18dffc653f7.png",
+        "fal_vector_id": null,
+        "fal_character_id": null
+      }
+    ],
+    "assumptions": [
+      "The objective, driving RSVPs and sign-ups, is inferred because the brief gives no campaign goal.",
+      "The audience is taken from the kit's own inference based on copy and venue, not from stated data.",
+      "The sonic signatures are entirely inferred because the page has no audio or video. The music direction is extrapolated from the club-flyer, underground visual vibe.",
+      "The motion language (liquid drift, grain shimmer, hard cuts) is inferred from the kit's motion notes; no motion was observed.",
+      "The gradient hexes and fal pink were estimated by eye (±10%).",
+      "Unbounded is a stand-in for the custom 36 Labs lettering, and Inter is assumed for body type.",
+      "Showing harness or terminal UI in JetBrains Mono is an optional extension. The official art contains no product UI.",
+      "The 'rough output rejected and refined' visualisation of the product truth is a creative interpretation of the verbatim challenge copy.",
+      "The brief says teams build systems that turn briefs into finished videos; the kit says 'content'. The film's focus on video follows the brief.",
+      "Treating fal and 36 Labs as secondary 'products' is a framing choice; the event itself is the main product.",
+      "Voiceover casting (calm London voice) is a suggestion, not a brand requirement.",
+      "kit gap: The page CSS chunk and manifest could not be fetched because harvest.py's urllib could not resolve luma.com. As a result, computed styles and --title-font are unresolved and no font files were captured.",
+      "kit gap: There is no standalone event logo. logo.primary points to the key art, which contains the 36 × fal lockup. There is no fal wordmark file either, only the symbol icon.",
+      "kit gap: Only 2 imagery samples exist (the key art and the social card), below the 6-12 target, because the page has a single cover image. There are no videos.",
+      "kit gap: Fal collection creation returned HTTP 409 because a collection with that name already exists. register.py then registered all 4 assets without a collection, so fal_collection_id is not set.",
+      "kit gap: _evidence/logos/inline-svg-0.svg is Luma UI chrome. It is unused and was left in place because deleting files was not allowed.",
+      "kit gap: Small cranberry accent text fails AA on the dark background (4.31). The kit recommends #e05a86 (5.36) instead."
+    ],
+    "brand_guide": "# No Slop Allowed brand guide\n> Source: https://luma.com/x0qhqiyl · Captured: 2026-11-28 · Reference extraction; assets belong to their owners (36 Labs, fal, Luma).\n\n## Overview\n**No Slop Allowed: A Creative Harness Hackathon by 36 Labs X fal** is a one-day creative AI hackathon, held Saturday 28 November 2026, 09:00–18:00, at Ramen Space, Dalston, London. It is co-branded by two hosts:\n- **36 Labs** is \"a seed-stage AI startup improving how models reason about creative decisions\".\n- **fal** is \"the generative media platform trusted by millions of developers, putting leading image, video and audio models within reach through one API\".\n\nThe challenge: \"build a creative harness that turns a brief into content worth paying attention to.\" There are $4,000 in prizes, food and drink are provided, and winners can fast-track interviews at 36 Labs.\n\n## Brand vibe and audience\n**Vibe:** hot, graphic, underground and craft-proud. It reads like a club flyer for engineers, with halftone gradient on grainy black and white type. It is deliberately *not* corporate SaaS: no indigo-on-white gradients, no glossy 3D, no hype words. The name itself is a stance against generic AI output. **Audience (inferred from copy and venue):** London AI engineers, creative technologists and founders. They can wire up models already. They want to prove they have taste and judgement, win prizes and get noticed by an AI startup that is hiring. They are expert, so do not explain basics to them.\n\n## Visual theme\nDark, high-contrast and sparse. Use a near-black grainy ground with one liquid band of saturated gradient (orange → red → magenta → violet), rendered as halftone dots with a white-hot fringe. White type sits centred in the negative space. It should feel printed and tactile rather than digital-glossy, and confident rather than busy.\n\n## Logo\nThe event has no standalone logo. Its identity is the white co-brand lockup **36 × fal**.\n\n| asset id | source URL | use | background |\n|---|---|---|---|\n| `key-art-cover` (primary) | https://images.lumacdn.com/uploads/xh/bcdbccdb-f374-479f-a8bb-896d104e978b.png | Full lockup \"36 × fal\" in context: key art and end card | grainy black + gradient |\n| `logo-36labs` (mark) | https://images.lumacdn.com/uploads/o4/2d62232d-fa3d-40db-8dc5-cc08edd76779.png | 36 Labs wide \"36\" numerals | near-black square |\n| `logo-fal-mark` (alternate) | https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13abdc166c414048332_fal-icon-favicon.png | fal symbol on pink tile | fal pink #f580c4 |\n\n- **Lockup:** the 36 numerals, then a thin \"×\", then the fal symbol and the lowercase \"fal\" wordmark. Set everything in white on one baseline at matched height.\n- **Clear space:** at least the height of the \"36\" on every side. Minimum width is 160px for the full lockup.\n- **Misuse:** do not recolor the marks to gradient, add the Luma wordmark, set \"No Slop Allowed\" as a logo (it is a small sans line), or capitalise \"fal\".\n\n## Color\n| role | name | hex | oklch | usage |\n|---|---|---|---|---|\n| background | Grain Black | #151011 | oklch(18.0% 0.009 4) | Main ground; key art uses #0d0d0d with grain (`--brand-100`) |\n| surface | Wine Black | #211015 | oklch(19.9% 0.030 1) | Cards and panels (`--brand-90`) |\n| foreground | Blush White | #fef1f4 | oklch(96.9% 0.015 2) | Text and logos; pure #ffffff in key art (`--brand-5`) |\n| muted | Ash | #b7b3b4 | oklch(77.0% 0.005 0) | Secondary text (`--secondary-color`) |\n| border | Deep Plum | #341720 | oklch(25.0% 0.048 1) | Dividers, nav (`--nav-bg-color`) |\n| accent | Cranberry | #d53f76 | oklch(60.0% 0.190 3) | UI accent (`--brand-40`, most frequent) |\n| accent-secondary | Flare Orange | #ff7a1a | oklch(72.4% 0.187 49) | Gradient warm edge (estimated from key art) |\n| accent-tertiary | Hot Magenta | #e0189a | oklch(60.6% 0.245 348) | Gradient middle (estimated) |\n| accent-quaternary | Electric Violet | #7b2cf0 | oklch(53.0% 0.261 293) | Gradient core (estimated) |\n| signal-red | Signal Red | #ff1f3d | oklch(63.9% 0.246 23) | Gradient between orange and magenta (estimated) |\n| button | RSVP Pink | #ca346e | oklch(56.9% 0.190 2) | Primary button, hover #d46688 |\n| fal-pink | fal Pink | #f580c4 | oklch(75.1% 0.162 346) | fal tile only |\n\n**Light mode:** Luma's light tint is #ffe8ed (theme-color #ffecf0). Use dark for anything video- or social-facing.\n\n**Contrast:** foreground on background 17.15:1 (AA); muted on background 9.08:1 (AA); white on button 4.97:1 (AA); accent #d53f76 on background 4.31:1 is large text only, so use #e05a86 (5.36:1) for small accent text. Flare orange on background is 7.23:1.\n\n**Gradients:**\n- Key-art band: `linear-gradient(100deg, #ff7a1a 0%, #ff1f3d 30%, #e0189a 60%, #7b2cf0 100%)`, shown as a halftone dot screen with a soft white fringe where it meets black.\n- Social-card backdrop (Luma generated): `linear-gradient(120deg, #51122a, #a82d5b, #b0208f)`.\n\n## Typography\n- **Display:** the 36 Labs \"36\" is custom wide extended lettering. Use **Unbounded** 700/800 as a stand-in, with Archivo Expanded as a fallback. Use it for single words and numerals only (\"36\", \"4,000\", \"NO SLOP\").\n- **Body:** **Inter** 400/500/600, falling back to system-ui. The key-art footer \"No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston\" is set in this kind of neutral grotesk. Luma's own UI uses Inter (from brand knowledge).\n- **Mono (optional, not observed):** JetBrains Mono, for harness or code UI.\n- **Scale:** H1 ~32px/1.15 semibold; body 16px/1.5; caption 13–14px.\n- **Files:** no font files were captured because the CSS was unreachable. Use the Google Fonts URLs in brand.json. The brand's own faces may be licensed.\n\n## Voice and tone\n- **Adjectives:** direct, ambitious, builder-to-builder, anti-slop, warm.\n- **Person:** we/you, as in \"We'll provide starting briefs; you bring your approach.\"\n- **Casing:** sentence case for copy; Title Case for the event name; always lowercase **fal**; \"36 Labs\" with a space.\n- **Rhythm:** a short challenge line, then a verb list (\"explores ideas, chooses how to bring them to life, critiques its own output and makes it better\"). Plain hyphen for asides. No exclamation marks.\n- **Use:** creative harness, brief, worth watching, worth paying attention to, builders, frontier, creative decisions, slop.\n- **Avoid:** revolutionary, unleash, game-changing, magic, emoji-heavy hype, \"AI-generated\" as a selling point.\n- **Verbatim:**\n  - \"No Slop Allowed\"\n  - \"Your challenge: build a creative harness that turns a brief into content worth paying attention to.\"\n  - \"Build a system that explores ideas, chooses how to bring them to life, critiques its own output and makes it better.\"\n  - \"Your job is to build the intelligence that makes something worth watching.\"\n  - \"a full day of building at the frontier of creative AI.\"\n\n## Imagery and video\n- **Style:** an abstract liquid gradient band with a halftone dot screen and film grain on near-black. It is saturated and hot, with a lot of negative space.\n- **Subjects:** abstract flow, the co-brand lockup and a single metadata line. There are no people and no product UI in the official art.\n- **Treatment:** halftone, grain, a white-hot fringe and centred white type.\n- **Avoid:** glossy 3D blobs, purple-on-white SaaS gradients, stock laptop photos, robots and brains, fantasy AI art, lens flares.\n\nGallery:\n- `key-art-cover`: https://images.lumacdn.com/uploads/xh/bcdbccdb-f374-479f-a8bb-896d104e978b.png (square key art)\n- `social-card`: https://images.lumacdn.com/event-social/ny/456d9450-2e42-4310-b7a6-f18dffc653f7.png (1200×630 Luma card)\n\n**Video:** none on the page.\n\n## Layout and components\n- **Radius:** cards ~12px; buttons are full pills.\n- **Borders:** 0.5px inset hairlines.\n- **Shadows:** soft glass (`inset 0 0 0 .5px #ffffff80, inset 0 1px 3px #ffffff40, 0 1px 4px #00000059`).\n- **Spacing:** gap 1.25rem, card padding 1rem.\n- **Posture:** dark ground, a centred lockup and one gradient element per frame. Put metadata in a single middot-separated line. CTAs are pills, white or RSVP pink.\n\n## Dos and don'ts\n- Do keep frames dark (#0d0d0d–#151011) with a single hot gradient element.\n- Do render gradients with a halftone dot texture and grain, not smooth vector fills.\n- Do set the lockup in white: \"36 × fal\", lowercase fal.\n- Do write in short, confident sentences that speak to builders (\"you\").\n- Do use the middot line for date and venue: \"Sat 28 Nov · Ramen Space, Dalston\".\n- Don't use purple-on-white or indigo SaaS gradients, glossy 3D or stock photos.\n- Don't recolor the logos or put the gradient inside the logo shapes.\n- Don't use hype words or exclamation marks. The name already carries the attitude.\n- Don't put small cranberry text on black. Use #e05a86 or white.\n- Don't add the Luma wordmark to event creative.\n\n## Agent prompt guide\nPaste-ready: \"No Slop Allowed, a creative AI hackathon by 36 Labs × fal in Dalston, London. The look is a near-black grainy background (#0d0d0d) with a single flowing liquid band of hot gradient (orange #ff7a1a → red #ff1f3d → magenta #e0189a → violet #7b2cf0), rendered as a coarse halftone dot screen with a soft white-hot fringe. Add lots of negative space and centred white sans typography, so it feels like a risograph club flyer. Avoid glossy 3D, stock photography, robots and purple-on-white SaaS gradients. The tone is confident, builder-to-builder and anti-slop.\"\n\n```css\n:root {\n  --bg: #151011; --bg-deep: #0d0d0d; --surface: #211015;\n  --fg: #fef1f4; --muted: #b7b3b4; --border: #341720;\n  --accent: #d53f76; --accent-text: #e05a86; --button: #ca346e;\n  --flare-orange: #ff7a1a; --signal-red: #ff1f3d; --hot-magenta: #e0189a; --electric-violet: #7b2cf0;\n  --gradient-band: linear-gradient(100deg, #ff7a1a 0%, #ff1f3d 30%, #e0189a 60%, #7b2cf0 100%);\n  --font-display: \"Unbounded\", \"Archivo Expanded\", sans-serif;\n  --font-body: \"Inter\", system-ui, sans-serif;\n  --radius-card: 12px; --radius-pill: 1000px;\n}\n```\n\nExample prompts:\n1. \"Macro shot of a liquid ribbon of orange-to-violet light flowing across pure black, printed as a coarse halftone dot screen with film grain, white-hot edge glow, vast negative space, risograph texture, 9:16.\"\n2. \"End card: grainy black frame, centred white '36 × fal' lockup, a single halftone gradient band (orange, red, magenta, violet) sweeping behind it, small white line 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'.\"\n3. \"Kinetic type: the words 'NO SLOP' in wide extended white letters on black, a halftone gradient wave wipes through them, grain overlay, confident hard cut, no glossy 3D.\"\n\n## Provenance\n**Measured** (from the event page HTML, fetched via DNS-over-HTTPS because luma.com did not resolve locally):\n- Luma theme CSS variables: --brand-5…100, --event-primary-button-bg-color, gray scale, radius, shadow, gap.\n- Theme \"grain-dark\" and theme-color #ffecf0.\n- Event copy (all voice examples are verbatim), date, venue, hosts and prizes.\n- The cover and social image URLs, and the 36 Labs avatar.\n- The fal icon URL, taken from fal.ai `<link rel=icon>`.\n\n**Estimated by eye:** the key-art gradient colors (orange, red, magenta, violet) and fal pink. No pixel sampler was available, so treat these hexes as ±10%.\n\n**Inferred:** the audience, the vibe, the display-font stand-in (Unbounded) and motion notes. The body font is Inter (from brand knowledge).\n\n**Gaps:**\n- The page stylesheet could not be fetched (DNS), so computed styles and --title-font are unresolved.\n- No font files were found.\n- There is no standalone event logo, no fal wordmark file (only the symbol) and no video.\n- Only 2 imagery samples exist, below the 6–12 target, because the page has just one key art.\n- `_evidence/logos/inline-svg-0.svg` is Luma UI chrome and is not used.\n",
+    "brandkit_dir": "/home/wachirandaiga/projects/hackathons/36labs/no-slop-superwrapped/outputs/hidden-02-no-slop-allowed/brandkit"
+  },
+  "storyboards": [
+    {
+      "concept": {
+        "id": "c1",
+        "title": "A deadpan 16mm fly-on-the-wall film in a dark ramen kitchen, where bowl after bowl of grey slop goes straight into the bin until one bowl comes out clean enough to hold the brand's hot gradient in its broth.",
+        "logline": "Generating is easy; binning the slop is the job. An observational kitchen film where rejection is the method and the last bowl survives.",
+        "territory": {
+          "format": "16mm_documentary: Grainy 16mm, handheld, natural light, observational framing (no faces in close-up)",
+          "tone": "disgust_played_for_comedy",
+          "structure": "transformation",
+          "emotional_arc": null
+        },
+        "hook": "Mid-wide in a near-black ramen kitchen at night, lit only by a single gas ring burning hot orange-magenta-violet under a steel stockpot. A ladle rises out of the pot holding grey gelatinous slop. It doesn't drip; it slides off in one quivering lump and lands back with a slap. Render: i2v. Keyframe: grainy 16mm, deep black kitchen, one hot coloured flame as the only colour, steel pot, ladle of grey sludge, no people in frame. Motion: ladle lifts, lump slides off and drops, flame flickers.",
+        "rationale": "Brand device: The 'slop cut': a wet, detuned gloop sound slammed off by a steel bin lid into dead silence. It repeats on every rejection and is absent on the final bowl, where the hot orange-to-violet halftone glow arrives in its place.",
+        "detail": {
+          "concept_id": "c1",
+          "constraints": {
+            "style": "16mm_documentary",
+            "emotion": "disgust_played_for_comedy",
+            "narrative_shape": "transformation"
+          },
+          "idea": "A deadpan 16mm fly-on-the-wall film in a dark ramen kitchen, where bowl after bowl of grey slop goes straight into the bin until one bowl comes out clean enough to hold the brand's hot gradient in its broth.",
+          "logline": "Generating is easy; binning the slop is the job. An observational kitchen film where rejection is the method and the last bowl survives.",
+          "brand_device": "The 'slop cut': a wet, detuned gloop sound slammed off by a steel bin lid into dead silence. It repeats on every rejection and is absent on the final bowl, where the hot orange-to-violet halftone glow arrives in its place.",
+          "beats": [
+            {
+              "t": "0-2s",
+              "visual": "Mid-wide in a near-black ramen kitchen at night, lit only by a single gas ring burning hot orange-magenta-violet under a steel stockpot. A ladle rises out of the pot holding grey gelatinous slop. It doesn't drip; it slides off in one quivering lump and lands back with a slap. Render: i2v. Keyframe: grainy 16mm, deep black kitchen, one hot coloured flame as the only colour, steel pot, ladle of grey sludge, no people in frame. Motion: ladle lifts, lump slides off and drops, flame flickers.",
+              "camera": "Handheld 16mm, slight drift, observational, pot framed off-centre with lots of black negative space",
+              "sound": "Room tone, tape hiss, gas hiss. A thick wet SLAP as the lump lands, then a low warm sub-bass pulse starts underneath.",
+              "type": "none",
+              "needs_product_ref": false
+            },
+            {
+              "t": "2-5s",
+              "visual": "A ceramic bowl of the same grey slop is slid along a steel pass into frame. A spoon stands bolt upright in it, then very slowly keels over. Render: i2v. Keyframe: dark steel kitchen pass, single bowl of grey sludge with a spoon standing upright, edge light from the warm flame, 16mm grain, no hands or faces. Motion: bowl slides to a stop, spoon slowly tips and rests on the rim.",
+              "camera": "Handheld, locked-ish at bowl height, deadpan hold, wide enough to keep the whole bowl and pass in context",
+              "sound": "Ceramic scrape on steel. A tiny wet creak as the spoon tips. A sparse, slightly sour two-note melodic motif on a muted Rhodes enters, like a shrug.",
+              "type": "none",
+              "needs_product_ref": false
+            },
+            {
+              "t": "5-9s",
+              "visual": "Montage on a rule: three bowls tipped into a steel bin, one per shot, each matched on the same circular bowl shape and the same tipping direction. Each bowl is less awful than the last: grey sludge, beige paste, cloudy broth with a stray lump. Render: three i2v shots. Keyframe: top-down into a dark steel bin, a bowl tilting over it, contents mid-pour, 16mm grain, warm flame spill as the only colour. Motion: contents slop out and fall, bowl pulls away.",
+              "camera": "Handheld top-down, bowl rim matched in the same frame position across all three cuts (graphic rhyme), quick hard cuts on the beat",
+              "sound": "Each tip: wet gloop, then the 'slop cut' as the bin lid bangs it into half a beat of silence. Crisp percussive hits on each cut, read as explore, choose, critique. The melody climbs one note per bowl.",
+              "type": "none",
+              "needs_product_ref": false
+            },
+            {
+              "t": "9-12s",
+              "visual": "Mid-wide: the stockpot is tipped out into a floor drain in one long grey glug. Cut to a fresh, empty pot on the gas ring. The flame flares a little hotter, orange through magenta to violet, filling the dark. Render: two i2v shots. Keyframe A: steel pot pouring grey liquid into a drain, dark kitchen, 16mm. Keyframe B: clean empty stockpot on a hot gradient-coloured gas flame, deep black around it. Motion: pour; flame swells and steadies.",
+              "camera": "Handheld, a touch closer and calmer than before; the second shot holds still longer",
+              "sound": "A long, gross descending glug down the drain (the biggest laugh beat), then the slop cut. Gas whoosh as the flame swells. Sub-bass sustains.",
+              "type": "none",
+              "needs_product_ref": false
+            },
+            {
+              "t": "12-15s",
+              "visual": "The turn. A single bowl is set down on the pass: clear, glossy broth, still and clean, with a faint wisp of steam. On its surface the reflected light of the flame reads as a liquid band of orange, red, magenta and violet, broken into coarse halftone-like dots by the 16mm grain, with a white-hot fringe. Nothing is binned. Render: i2v. Keyframe: dark kitchen pass, one ceramic bowl of clear amber broth reflecting a flowing orange-to-violet light band, white-hot edge glow, grainy 16mm, vast black negative space. Motion: gentle steam rise, the reflected band drifts slowly across the broth surface.",
+              "camera": "For the first time the handheld settles almost to stillness. The money shot is held for 3 seconds.",
+              "sound": "Half a second of total silence where the slop cut would be. Then the melody resolves in full: warm, simple, four notes over the sub-bass. A soft printer-roll crackle as the reflection appears.",
+              "type": "Overlay at 13.5-15s, small white Unbounded 800 numerals in negative space above the bowl: '$4,000'. Finishing layer only.",
+              "needs_product_ref": false
+            },
+            {
+              "t": "15-19s",
+              "visual": "End frame, built in code from the key art: a grainy near-black ground with the halftone gradient band drifting slowly behind the white '36 × fal' lockup.",
+              "camera": "Static with slow liquid drift of the band and a grain shimmer. Hard cut in from the bowl.",
+              "sound": "One clean, confident final tone landing on the cut to the lockup, with no riser. Tape hiss tails out.",
+              "type": "Finishing: lockup from asset key-art-cover, centred with clear space ≥ the '36' height, lowercase fal, never recoloured. One small Inter line in white below: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'. Held 3s or more.",
+              "needs_product_ref": false
+            }
+          ],
+          "sound_plan": "Music: a minimal underground electronic piece with a low warm sub-bass pulse and a sparse muted Rhodes melody. It starts sour and shrugging, climbs one note with each rejected bowl, and resolves into a warm four-note phrase on the clean bowl. It is melodic, never just a beat bed, and has no EDM drop. Foley carries the comedy and the disgust: the ladle slap, the creak of the spoon tipping, three escalating wet gloops into the bin, and the long descending drain glug. The ownable 'slop cut' is a detuned wet gloop slammed off by a steel bin lid into half a beat of silence, repeated on every rejection. Silence: the big drop comes at 12s, where the slop cut is expected and doesn't arrive. Texture: tape hiss and print crackle throughout to match the grain. Gas hiss and whoosh tie the flame to the gradient. No voiceover; the joke works without words. All cuts land on percussive accents.",
+          "end_frame": "Grainy near-black (#0d0d0d) with a slowly drifting halftone band (#ff7a1a → #ff1f3d → #e0189a → #7b2cf0) and a white-hot fringe. The white '36 × fal' lockup from key-art-cover is centred with generous clear space. Beneath it sits one small white Inter line: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'. It holds for 3s or more, with no CTA button and no URL.",
+          "risks": [
+            "Constraint fit: 16mm natural-light documentary could drift towards a bright, warm kitchen. Mitigation: every keyframe prompt specifies a near-black night kitchen lit only by the gradient-coloured gas flame, so each frame stays dark with one hot element, as the brand requires. The constraint set was accepted, not rejected, because 16mm grain rhymes with the brand's grain and risograph texture.",
+            "Disgust slop physics (sliding lump, pours, glug) could render as unconvincing liquid. Fallback: favour short clips with the moment of motion near the start, lean on foley to sell the texture, and accept slightly stylised gloop since slop is meant to look wrong. If a pour fails, cut it and keep the matched bowl-tip graphic rhyme with fewer frames.",
+            "The spoon-tipping beat relies on a subtle physical action. Fallback: keep the spoon standing upright in a static deadpan hold. That still lands as a visual gag.",
+            "Hands and faces are excluded by design: bowls slide in and tip from out of frame. If the model adds a hand, crop it or regenerate with 'no people, no hands'.",
+            "The reflected gradient in the broth could read as a glossy 3D blob or a lens flare (both brand don'ts). Mitigation: prompt for a coarse grain-broken reflection, flat light and no flare, and grade it down in finishing. Fallback: render the clean bowl on its own and let the hard cut to the halftone end frame carry the colour payoff.",
+            "Generated frames must contain no text or logos: no labels on pots, no signage. Add 'no text, no writing, no labels' to every keyframe prompt.",
+            "Uniform handheld wobble across independently generated clips risks a stitched-clip feel. Mitigation: use the same lens, grain, flame colour and light direction in every prompt, and settle the camera only at the turn, as a deliberate authored change.",
+            "Assumption: the '$4,000' super over the bowl is the only mid-film type, to meet the brand's 'show $4,000 before the end' while honouring minimal words. The hiring fast-track and the challenge copy are left to the RSVP page rather than crowding a 19s film."
+          ]
+        },
+        "critique": {
+          "stage": "concept",
+          "item_id": "c1",
+          "scores": {
+            "idea": 4,
+            "originality": 4,
+            "emotion": 4,
+            "right_brain": 4,
+            "hook": 4,
+            "structure": 4,
+            "format_and_style_fit": 3,
+            "brand_authorship": 4
+          },
+          "evidence": {
+            "idea": "The idea is easy to retell: bowls of slop get binned until one clean bowl survives. The jokes are visible without performance, in the spoon standing upright and then keeling over (2-5s) and the bin-tip rhyme (5-9s).",
+            "originality": "Setting a fly-on-the-wall 16mm kitchen film in the actual venue (Ramen Space) is a borrowed genre a juror wouldn't expect from a hackathon spot, and it avoids the category's abstract-gradient cliché.",
+            "emotion": "Comic disgust is pushed and escalated through foley: the ladle slap, three worsening gloops, and the long drain glug at 9-12s billed as the biggest laugh beat.",
+            "right_brain": "There is a strong sense of place (the night ramen kitchen), an unfolding story of rejection, and implicit meaning (slop equals bad AI output) with no voiceover. Agency is only implied because the bowls move from off-frame.",
+            "hook": "The 0-2s ladle of quivering grey slop sliding off into the pot is a deliberate surprise/disgust hook that could only open a film called No Slop Allowed at a ramen venue.",
+            "structure": "Escalation runs through three improving bowls and the pot dump. The turn lands at 12s of 19 (~63%) with the withheld slop cut and silence, and the film pays off on an image: the clean broth reflecting the gradient.",
+            "format_and_style_fit": "Hands and faces are excluded, but the film leans heavily on generated liquid physics: the sliding lump, three pours and the drain glug. The handheld 16mm look also risks a stitched-clip feel across 8+ separate clips.",
+            "brand_authorship": "The gas flame carries the brand gradient throughout and becomes the reflection in the surviving bowl, so the brand colour arrives as the payoff rather than as a sticker."
+          },
+          "hard_fails": [],
+          "soft_penalties": [],
+          "top_fix": "Lower the physics risk in 5-12s:\n- Replace the three mid-pour bin shots with matched top-down holds of each bowl at the bin rim, so the cut lands on the tip and the gloop and lid-slam foley carry the dump.\n- Replace the drain pour with a single static shot of the empty, dripping pot.\nThis keeps the comedy in the edit and sound rather than in generated liquid.",
+          "weighted_total": 72.5,
+          "pass_threshold": 65,
+          "verdict": "pass"
+        }
+      },
+      "aspect_ratio": "16:9",
+      "music_brief": "Minimal underground electronic at 96 BPM, about 1.5s per bar. Instrumentation: a low, warm analogue sub-bass pulse, a sparse muted Rhodes, dry tight percussion, constant tape hiss and print crackle. No EDM drop and no riser. 0-2.5s: sub-bass enters on the ladle slap. 2.5s: a sour, shrugging two-note Rhodes motif. 5.5s and 8.5s: each rejection lands on a crisp percussive hit, and the motif climbs one note each time. Every rejection ends with the ownable 'slop cut': a detuned wet gloop slammed off by a steel bin lid into half a beat of dead silence. 11.5s: the expected slop cut is withheld for 0.5s of total silence. The Rhodes then resolves into a warm, simple four-note phrase over the sub-bass, with a soft printer-roll crackle as the reflection appears. 15s: one clean, confident final tone lands on the hard cut to the lockup, and tape hiss tails out to 18.5s. All cuts land on percussive accents.",
+      "shots": [
+        {
+          "id": "c1-s1",
+          "duration_s": 2.5,
+          "purpose": "hook",
+          "render": "i2v",
+          "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. A dented brushed steel stockpot sits off-centre right on a single gas ring flame burning orange to magenta to violet, the only light and the only colour in the frame. A battered steel ladle hangs just above the pot rim, holding one thick quivering lump of dull grey gelatinous slop. Brushed steel surfaces catch thin edge highlights of the flame; everything else falls into deep black negative space filling the left two-thirds of the frame. Mid-wide observational framing at counter height, 16mm lens feel, heavy organic film grain, slightly lifted blacks, matte texture, no lens flare. No people, no hands, no text, no labels.",
+          "motion_prompt": "In the first second, the grey lump slides off the ladle in one piece, without dripping, and drops back into the pot with a heavy wobble. The gas flame flickers. Subtle handheld drift, slow and observational, with no push-in.",
+          "framing": "Mid-wide, pot off-centre right, vast black negative space left",
+          "camera": "Handheld 16mm, slight observational drift",
+          "lighting": "Single gas-flame source from below, orange-magenta-violet, deep black falloff",
+          "palette": [
+            "#151011",
+            "#211015",
+            "#ff7a1a",
+            "#e0189a",
+            "#7b2cf0",
+            "#b7b3b4"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": "Grade: crush blacks toward #151011, keep flame saturated, add matched 16mm grain plate used on every shot.",
+          "audio": "Room tone, tape hiss, gas hiss. A thick wet SLAP as the lump lands, with the low warm sub-bass pulse starting right underneath it.",
+          "transition_out": "hard cut on percussive accent",
+          "continuity_anchors": [
+            "grainy 16mm documentary film still",
+            "near-black night ramen kitchen",
+            "single gas ring flame burning orange to magenta to violet",
+            "brushed steel surfaces",
+            "no people, no hands, no text, no labels"
+          ]
+        },
+        {
+          "id": "c1-s2",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. A long brushed steel kitchen pass runs across the frame at bowl height. On it sits one plain off-white ceramic bowl filled to the brim with dense grey sludge, a steel spoon standing bolt upright in the middle of it. Out of frame to the right, a single gas ring flame burning orange to magenta to violet throws a warm coloured edge light across the bowl rim and the brushed steel surfaces. The rest is deep black negative space. Deadpan, slightly wide composition with the whole bowl and pass in context and the bowl left of centre. 16mm lens feel, heavy organic film grain, matte texture, no lens flare. No people, no hands, no text, no labels.",
+          "motion_prompt": "The bowl slides a short distance along the steel pass and stops. The spoon stays upright for a beat, then very slowly keels over and comes to rest on the rim. The camera holds almost still with faint handheld breathing.",
+          "framing": "Bowl-height mid shot, bowl left of centre, pass running across frame",
+          "camera": "Handheld, near-locked deadpan hold",
+          "lighting": "Warm flame edge light from frame right, deep black elsewhere",
+          "palette": [
+            "#151011",
+            "#211015",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#b7b3b4",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": "Same grade and grain plate as s1.",
+          "audio": "Ceramic scrape on steel. A tiny wet creak as the spoon tips. The sour, shrugging two-note muted Rhodes motif enters. The shot ends on the first 'slop cut': a detuned wet gloop slammed off by a steel bin lid, then half a beat of silence.",
+          "transition_out": "hard cut on the bin-lid slam",
+          "continuity_anchors": [
+            "grainy 16mm documentary film still",
+            "near-black night ramen kitchen",
+            "single gas ring flame burning orange to magenta to violet",
+            "brushed steel surfaces",
+            "plain off-white ceramic bowl",
+            "no people, no hands, no text, no labels"
+          ]
+        },
+        {
+          "id": "c1-s3",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. A top-down view straight into a dark open brushed steel bin. A plain off-white ceramic bowl, centred in the frame, is held tilted at the bin rim with its circular rim forming a bold ellipse in the middle of the image. The bowl is full of cloudy beige broth with one stray grey lump, still inside the bowl and not yet poured. Warm spill from a single gas ring flame burning orange to magenta to violet, just out of frame, grazes the brushed steel surfaces and the bowl rim. Everything else is deep black negative space. 16mm lens feel, heavy organic film grain, matte texture, no lens flare. No people, no hands, no text, no labels.",
+          "motion_prompt": "The bowl tilts slowly further toward the bin, and the broth creeps to the lip but does not pour on camera. A light handheld top-down sway. The shot is meant to be cut just as the tip begins.",
+          "framing": "Top-down, bowl rim centred as a bold circle (graphic rhyme with the s5 bowl)",
+          "camera": "Handheld top-down, minimal sway",
+          "lighting": "Warm flame spill from one side, black bin interior",
+          "palette": [
+            "#151011",
+            "#211015",
+            "#ff7a1a",
+            "#e0189a",
+            "#b7b3b4",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": "Same grade and grain plate. Editor cuts on the start of the tip so the dump happens in sound only.",
+          "audio": "A crisp percussive hit on the cut in, and the Rhodes motif climbs one note. On the tip comes an escalating wet gloop off-screen, then the 'slop cut' bin-lid slam into half a beat of silence.",
+          "transition_out": "hard cut on the bin-lid slam",
+          "continuity_anchors": [
+            "grainy 16mm documentary film still",
+            "near-black night ramen kitchen",
+            "single gas ring flame burning orange to magenta to violet",
+            "brushed steel surfaces",
+            "plain off-white ceramic bowl",
+            "no people, no hands, no text, no labels"
+          ]
+        },
+        {
+          "id": "c1-s4",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. A dented brushed steel stockpot, emptied, sits centred on a single gas ring flame burning orange to magenta to violet. A few slow strings of grey residue cling to and hang from its rim, and the inside is dark and empty. The flame is the only light and the only colour, licking up the pot's brushed steel surfaces. Calm mid shot, a touch closer than before, with deep black negative space all around. 16mm lens feel, heavy organic film grain, matte texture, no lens flare. No people, no hands, no text, no labels.",
+          "motion_prompt": "A single slow drip of grey residue falls from the pot rim. Then the gas flame swells and flares a little hotter, filling more of the dark with orange, magenta and violet, and steadies. The camera holds almost static, calmer than the earlier shots.",
+          "framing": "Mid shot, pot centred, black all around",
+          "camera": "Near-static, calmer handheld",
+          "lighting": "Gas flame swelling, the only source",
+          "palette": [
+            "#151011",
+            "#211015",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#b7b3b4"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": "Same grade and grain plate.",
+          "audio": "Opens on the tail of a long, gross descending glug draining off-screen (the biggest laugh beat), then the final 'slop cut'. A gas whoosh as the flame swells. The sub-bass sustains, and the Rhodes climbs a third note.",
+          "transition_out": "hard cut into silence",
+          "continuity_anchors": [
+            "grainy 16mm documentary film still",
+            "near-black night ramen kitchen",
+            "single gas ring flame burning orange to magenta to violet",
+            "brushed steel surfaces",
+            "no people, no hands, no text, no labels"
+          ]
+        },
+        {
+          "id": "c1-s5",
+          "duration_s": 3.5,
+          "purpose": "payoff",
+          "render": "i2v",
+          "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. One plain off-white ceramic bowl sits low-centre on a dark brushed steel kitchen pass, filled with perfectly clear, still, amber broth and a faint wisp of steam. On the broth surface lies a single flowing reflected band of light shading orange to red to magenta to violet, broken into coarse halftone-like dots by heavy film grain, with a soft white-hot fringe where the colour meets the dark. The light comes from a single gas ring flame burning orange to magenta to violet, out of frame. Vast black negative space fills the upper two-thirds of the frame. Still, composed, matte rather than glossy, with no lens flare and no 3D sheen. 16mm lens feel. No people, no hands, no text, no labels.",
+          "motion_prompt": "A gentle wisp of steam rises. The reflected colour band drifts slowly and liquidly across the broth surface, and the grain shimmers. The camera is completely still for the first time.",
+          "framing": "Bowl low-centre, vast negative space above for type",
+          "camera": "Locked off, stillness as the turn",
+          "lighting": "Off-screen flame reflected in the broth, white-hot fringe, deep black",
+          "palette": [
+            "#151011",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": "$4,000",
+          "finishing": "From 1.5s into the shot, set '$4,000' small in white Unbounded 800 in the negative space above the bowl, hard on with no easing, held to the cut. Grade the reflection down to keep it matte and halftone-like. Same grain plate.",
+          "audio": "Half a second of total silence where the slop cut should be. Then the Rhodes resolves into a warm, simple four-note phrase over the sub-bass, with a soft printer-roll crackle as the reflection drifts.",
+          "transition_out": "hard cut on the final tone",
+          "continuity_anchors": [
+            "grainy 16mm documentary film still",
+            "near-black night ramen kitchen",
+            "single gas ring flame burning orange to magenta to violet",
+            "brushed steel surfaces",
+            "plain off-white ceramic bowl",
+            "no people, no hands, no text, no labels"
+          ]
+        },
+        {
+          "id": "c1-s6",
+          "duration_s": 3.5,
+          "purpose": "endcard",
+          "render": "i2v",
+          "keyframe_prompt": "Bold abstract graphic in the style of a risograph club flyer. A grainy near-black ground with visible film grain. A single flowing liquid band of hot gradient, orange to red to magenta to violet, crosses the frame horizontally through the centre, rendered as a coarse halftone dot screen with a soft white-hot fringe where the colour meets the black. Printed, matte texture, no glossy 3D, no lens flare. Generous empty black above and below the band. 16:9 composition. No text, no logos, no letters.",
+          "motion_prompt": "The halftone gradient band drifts slowly and liquidly sideways, with a subtle halftone and grain shimmer. No camera movement.",
+          "framing": "Centred band, clear space for the centred lockup",
+          "camera": "Static",
+          "lighting": "Flat, printed graphic",
+          "palette": [
+            "#151011",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [
+            "key-art-cover"
+          ],
+          "overlay_text": "No Slop Allowed · Sat 28 Nov · Dalston",
+          "finishing": "Composite the white '36 × fal' lockup from asset key-art-cover, centred, with clear space at least the height of the '36', lowercase fal, never recoloured or gradient-filled. Below it, set one small white Inter line, 'No Slop Allowed · Sat 28 Nov · Dalston' (7 words, cut from 11 for reading time; the venue name goes to the RSVP page). Hard cut in, hold the full 3.5s, no CTA, no URL, no easing.",
+          "audio": "One clean, confident final tone lands on the hard cut, with no riser. The sub-bass decays, and tape hiss and print crackle tail out.",
+          "transition_out": "end",
+          "continuity_anchors": [
+            "grainy near-black ground with visible film grain",
+            "coarse halftone dot screen with a soft white-hot fringe",
+            "orange to red to magenta to violet"
+          ]
+        }
+      ],
+      "scores": {
+        "concept": 72.5
+      },
+      "critique_notes": [
+        "concept verdict: pass",
+        "top fix: Lower the physics risk in 5-12s:\n- Replace the three mid-pour bin shots with matched top-down holds of each bowl at the bin rim, so the cut lands on the tip and the gloop and lid-slam foley carry the dump.\n- Replace the drain pour with a single static shot of the empty, dripping pot.\nThis keeps the comedy in the edit and sound rather than in generated liquid."
+      ]
+    },
+    {
+      "concept": {
+        "id": "c5",
+        "title": "Behind a paper screen lit by the No Slop Allowed gradient, cardboard shadow puppets act out every AI-ad cliché builders know by heart, and a pair of scissors snips each one out of the light until only the clean band is left.",
+        "logline": "A shadow-puppet show of familiar slop, cut down one snip at a time. Then someone steps up to make the one thing worth keeping.",
+        "territory": {
+          "format": "silhouette_shadow_play: Shadow puppetry and silhouettes against light",
+          "tone": "defiance",
+          "structure": "recognition_montage",
+          "emotional_arc": null
+        },
+        "hook": "Hook (sensory and recognition). A taut, slightly creased rice-paper shadow screen fills the frame on grainy near-black. Behind it, the brand's liquid gradient band (orange #ff7a1a to red to magenta to violet violet #7b2cf0) snaps on as backlight. It shows through the paper as a coarse halftone dot glow with a white-hot fringe, colour taken from the key-art-cover reference. A crude black cardboard puppet rises into the light on thin sticks: a product box on a plinth, with cut-paper sparkle stars wobbling on wires. It is AI-ad cliché number one, rendered earnestly in flat silhouette.",
+        "rationale": "Brand device: The snip-to-silence: a crisp scissor snip cuts off each puppet's cheesy detuned sound and leaves dead silence under the hot halftone light. The sound is the critic saying no, and it returns as the clean final tone on the lockup.",
+        "detail": {
+          "concept_id": "c5",
+          "constraints": {
+            "style": "silhouette_shadow_play",
+            "emotion": "defiance",
+            "narrative_shape": "recognition_montage"
+          },
+          "idea": "Behind a paper screen lit by the No Slop Allowed gradient, cardboard shadow puppets act out every AI-ad cliché builders know by heart, and a pair of scissors snips each one out of the light until only the clean band is left.",
+          "logline": "A shadow-puppet show of familiar slop, cut down one snip at a time. Then someone steps up to make the one thing worth keeping.",
+          "brand_device": "The snip-to-silence: a crisp scissor snip cuts off each puppet's cheesy detuned sound and leaves dead silence under the hot halftone light. The sound is the critic saying no, and it returns as the clean final tone on the lockup.",
+          "beats": [
+            {
+              "t": "0-2s",
+              "visual": "Hook (sensory and recognition). A taut, slightly creased rice-paper shadow screen fills the frame on grainy near-black. Behind it, the brand's liquid gradient band (orange #ff7a1a to red to magenta to violet violet #7b2cf0) snaps on as backlight. It shows through the paper as a coarse halftone dot glow with a white-hot fringe, colour taken from the key-art-cover reference. A crude black cardboard puppet rises into the light on thin sticks: a product box on a plinth, with cut-paper sparkle stars wobbling on wires. It is AI-ad cliché number one, rendered earnestly in flat silhouette.",
+              "camera": "Locked-off frontal on the screen, slightly wide, the screen edges just visible. Rendered as i2v: the light flickers on in the first 6 frames and the puppet rises slowly and shakily on its sticks.",
+              "sound": "Tape hiss and print crackle. A tungsten-style hum as the light comes on. A cheap, detuned shimmer-whoosh swells as the plinth rises.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "2-4s",
+              "visual": "Same screen, same backlight. The large, sharp silhouette of a pair of tailor's scissors enters from frame right and closes on the puppet's sticks. The plinth puppet drops straight out of the bottom of the light. The paper screen is left glowing and empty for a beat.",
+              "camera": "Same locked frontal framing, keeping light direction and grain continuous. i2v: the scissors close once and the puppet falls.",
+              "sound": "Shimmer-whoosh is cut dead by one crisp, close-miked scissor snip. Half a second of total silence, then the sub-bass pulse starts underneath.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "4-6s",
+              "visual": "Cliché two rises into the light: a cardboard silhouette of an epic sunrise over jagged mountains, sun rays cut as paper spikes, pushed up on sticks with pompous slowness. The gradient behind it reads as an accidental 'golden hour'. Scissors silhouette snips at 5.5s and the whole landscape drops away.",
+              "camera": "Locked frontal, slightly tighter than the opening. i2v: slow rise, then a sharp drop.",
+              "sound": "A swelling stock 'epic choir' pad, slightly out of tune, cut by the snip on the downbeat. Silence.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "6-8s",
+              "visual": "Cliché three: a jointed cardboard shadow-puppet horse with too many legs (clearly cut with six legs) gallops across the screen on rods, legs flailing out of sync. It is the slop-tell played as deadpan comedy, readable in a single still. Snip. The horse's rod is cut and it collapses out of frame mid-stride.",
+              "camera": "Locked frontal. i2v: the horse travels left to right on its rod, so motion direction carries into the next cut.",
+              "sound": "Clip-clop foley played on a cheap preset, slightly too fast and flanged. Snip, silence.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "8-11s",
+              "visual": "Escalation. The snips come faster, pacing quick to quick. A cut-paper swirl of 'glowing particles' spins up from below and a melting blob shape morphs on a wire. A scissors silhouette meets each one as it enters, then pieces of snipped black card flutter down through the backlit screen like ash.",
+              "camera": "Locked frontal. i2v: card fragments fall and tumble through the light in flat silhouette.",
+              "sound": "Two quick slop sounds (a sparkle riser, a wet morph squelch), each cut short by a snip landing exactly on the sub-bass pulse. Snip, snip, snip, rising in tempo, then the falling paper rustles.",
+              "type": "none",
+              "needs_product_ref": true
+            },
+            {
+              "t": "11-14s",
+              "visual": "The turn, at 65%. The snipping stops. The full-body silhouette of a person steps between the light and the screen, a large, slightly soft-edged shadow seen from the waist up, unhurried and defiant. They lift a plain sheet of black card into the light and begin cutting slowly and deliberately with the same scissors. The halftone glow pulses gently around their outline.",
+              "camera": "Locked frontal, then a very slight push-in during the last second (the only camera move in the film). i2v: the figure steps in and starts cutting. Hands are only ever seen as distant silhouette.",
+              "sound": "Half-second drop to total silence as the figure steps in. Then a warm, melodic analogue synth line (four notes, minor-to-major lift) enters over the sub pulse. Slow, careful snips play in rhythm with the melody, with the soft roll of paper.",
+              "type": "Your job is to build the intelligence that makes something worth watching. (Inter 500, white, centred lower third, on beat at 11.6s, out at 13.9s)",
+              "needs_product_ref": true
+            },
+            {
+              "t": "14-16s",
+              "visual": "Payoff. The figure lowers the card away and steps out of frame. Nothing is left between light and paper: the clean liquid gradient band drifts across the screen in coarse halftone with grain and a white-hot fringe, unobstructed, in vast dark negative space. The light itself is what survived.",
+              "camera": "Locked frontal, matching the opening frame exactly so the last image rhymes with the first. i2v: slow liquid drift of the band, with halftone and grain shimmer.",
+              "sound": "The melody resolves. Soft risograph printer-roll foley runs under the band. The sub pulse warms.",
+              "type": "$4,000 (Unbounded 800, white, centred, cut in hard on a melody accent at 14.3s)",
+              "needs_product_ref": true
+            },
+            {
+              "t": "16-19s",
+              "visual": "End frame plate: the same clean band drifting low across grainy near-black, with the upper two thirds left empty for the lockup (generated plate, i2v slow drift).",
+              "camera": "Locked frontal, continuous with the previous shot.",
+              "sound": "One final scissor snip, then a single clean, confident tone that holds and decays naturally. No riser.",
+              "type": "Finishing: white '36 × fal' lockup composited from key-art-cover (with logo-36labs and logo-fal-mark as reference for fidelity), lowercase fal, clear space of at least the '36' height. Below it, one small Inter line in white: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'. Held 2.5s.",
+              "needs_product_ref": true
+            }
+          ],
+          "sound_plan": "The structure is the critique loop made audible. Every slop puppet arrives with its own cheap, detuned cliché sound (shimmer-whoosh, epic choir pad, flanged gallop, sparkle riser, wet morph squelch), and each one is killed by a crisp, dry, close-miked scissor snip into dead silence. Under it all runs a restrained, warm sub-bass pulse with tape hiss and print crackle. The snips accelerate on the pulse through the montage (8-11s). At the turn there is a half-second of total silence as the figure steps in, then a warm melodic analogue synth line (right-brain, club-flyer, not EDM) enters, and slow, deliberate snips play in rhythm with it. Risograph printer-roll foley sits under the clean band reveal. The film ends on one last snip and one clean, held tone on the lockup, with no riser and no voiceover.",
+          "end_frame": "Grainy near-black frame with the single halftone liquid gradient band (orange → red → magenta → violet, white-hot fringe) drifting low across it, echoing the opening light. The white '36 × fal' lockup is composited from key-art-cover in post, centred in the upper negative space with full clear space and lowercase fal. Under it sits one small white Inter line: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'. The hold is 2.5s with a clean final tone.",
+          "risks": [
+            "No clash with brand assets: shadow play keeps every frame dark with exactly one hot gradient element (the backlight), which fits the brand. No reason to resample.",
+            "Continuity across independently generated shots (screen texture, light colour, framing): every keyframe_prompt repeats the same locked frontal description (creased rice-paper screen, halftone orange-to-violet backlight, grain) and is conditioned on key-art-cover. Fallback: grade all clips to one LUT and add a shared grain and halftone overlay in post.",
+            "The backlight may render as a smooth glossy gradient rather than halftone, which is a brand don't. Prompt explicitly for 'coarse halftone dot screen visible through paper'. Fallback: add a halftone texture pass in finishing.",
+            "Scissors cutting the sticks is a contact-physics risk. Fallback: generate the scissors closing and the puppet falling as one motion with no visible stick contact, and let the hard cut plus the snip sound do the work.",
+            "The six-legged horse may render with four legs, which loses the gag. Prompt it as a flat jointed cardboard puppet with six legs drawn as cut card. Fallback: swap in a cardboard sunrise-on-a-plinth duplicate or a melting-clock cutout, where the absurdity is in the shape.",
+            "Slop puppets could themselves read as slop: keep them crude, flat cardboard in pure silhouette, never glossy or glowing, so the joke is visible and authored.",
+            "Human figure and hands are an AI weak spot: the figure is shown only as a large, soft full silhouette from waist up, with no face or finger detail. Fallback: show only the card and scissors being raised into the light.",
+            "Robot and brain clichés were deliberately left out of the puppet roster because the brand bans them even as parody.",
+            "Generated frames must contain no readable text. All type ($4,000, challenge line, lockup, middot line) is added in finishing only."
+          ]
+        },
+        "critique": {
+          "stage": "concept",
+          "item_id": "c5",
+          "scores": {
+            "idea": 4,
+            "originality": 4,
+            "emotion": 4,
+            "right_brain": 3,
+            "hook": 4,
+            "structure": 4,
+            "format_and_style_fit": 4,
+            "brand_authorship": 4
+          },
+          "evidence": {
+            "idea": "The idea is easy to retell: shadow puppets of AI-ad clichés are snipped out of the light until only the clean band remains. The gags (product on plinth, six-legged horse) work as single silhouette stills without performance.",
+            "originality": "Parodying the audience's own slop vocabulary in handmade shadow play is a fresh, in-camera-feeling craft choice, in line with the jury's pull toward puppetry and practical craft.",
+            "emotion": "Defiance is built through the snip-to-silence on each cheesy cliché sound and culminates in the figure stepping in unhurried at 11s.",
+            "right_brain": "Play, recognition, metaphor and agency (the scissors, the cutting figure) are strong. However, the on-screen line at 11-14s explains the point, and the place is a flat screen rather than a world.",
+            "hook": "Opening on a puppet of the product-on-plinth cliché deliberately turns an AI-slop opening pattern into the brand's joke. The light snapping on and the puppet rising move from frame one.",
+            "structure": "The snips accelerate through 8-11s, the turn lands at 11s of 19 (~58-65%) with silence and the figure's entrance, and the last frame rhymes with the first.",
+            "format_and_style_fit": "Silhouette avoids faces, hands detail and text, and suits the dark one-hot-element brand rule. The scissors' contact with the sticks and the waist-up human silhouette are modest risks, and fallbacks are given.",
+            "brand_authorship": "The brand gradient is the backlight and the thing that survives, and the snip device recurs into the lockup tone. The event's own 'no slop' stance authors every gag."
+          },
+          "hard_fails": [],
+          "soft_penalties": [
+            "Explanatory challenge line on screen at the turn (11.6-13.9s)"
+          ],
+          "top_fix": "Remove the challenge line at 11-14s and make the figure's slow cut the payoff image instead: lift the finished card into the light to reveal it is the band's flowing shape cut out, so the light through the cutout becomes the clean band. That shows authorship rather than stating it.",
+          "weighted_total": 71.2,
+          "pass_threshold": 65,
+          "verdict": "pass"
+        }
+      },
+      "aspect_ratio": "16:9",
+      "music_brief": "A minimal, underground club-flyer electronic piece at 100 BPM, with no EDM drop and no riser. A warm low sub-bass pulse on every beat (0.6s spacing) under dry tape hiss and print crackle runs the whole film. 0-12s, the slop montage: each cardboard cliché arrives with its own cheap, detuned stock sound (shimmer-whoosh at 0.4s, an out-of-tune epic choir pad at 3.2s, a flanged too-fast preset gallop at 6.6s, a sparkle riser at 9.4s and a wet morph squelch at 10.3s). Each is killed by a crisp, dry, close-miked tailor's scissor snip landing on the pulse (2.4s, 5.8s, 8.4s, 10.0s, 10.9s, 11.4s), followed by dead silence before the pulse resumes. The snips accelerate from one per 3s to one per half-second, then paper fragments rustle. 12.0-12.5s: total silence, with the sub pulse cut too. 12.5s: the melody enters, a warm analogue mono synth line of four notes that lifts from minor to major (A minor to C major colour), with slow deliberate snips in time with the melody. 14.5s: the melody's resolving accent lands exactly as the band-shaped cutout lights up. 15.0s: a hard accent for the $4,000 cut-in. Soft risograph printer-roll foley runs under the band from 14.5s to 20s. 17.0s: one last scissor snip, then a single clean, confident sine-and-tape tone that holds and decays naturally to 20s. No voiceover.",
+      "shots": [
+        {
+          "id": "c5-s1",
+          "duration_s": 3.0,
+          "purpose": "hook",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade shadow-play theatre photographed for a print-texture art film. A taut creased rice-paper shadow screen fills a 16:9 landscape frame in a locked frontal wide view, with the screen edges just visible and a thin dark wooden frame around it, set in a grainy near-black surround #151011. Behind the paper, one flowing gradient band of backlight crosses the screen horizontally: a coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe where it meets the dark. The rest of the paper is deep shadow. Rising into the glow from the bottom edge is a flat black cardboard silhouette puppet on thin sticks: a crude product box standing on a pedestal plinth, with five cut-paper sparkle stars dangling on thin wires around it. It is pure flat silhouette, crude scissor-cut edges, earnest and slightly wobbly. Visible film grain, risograph print texture, high saturation against deep black, lots of negative space. 35mm lens, eye level, centred composition. Matte, not glossy. No text, no lettering, no logos, no people.",
+          "motion_prompt": "The backlight flickers on in the first fraction of a second, like a tungsten lamp catching, then holds steady with a faint halftone shimmer. The cardboard plinth puppet rises slowly and shakily on its sticks into the glow, and the sparkle stars wobble on their wires. In the last half-second, the large dark silhouette of tailor's scissors slides in from frame right and closes near the base of the puppet. The puppet drops straight down out of the light with no visible stick contact. The camera is completely locked off.",
+          "framing": "Locked frontal wide view, screen edges just visible, puppet centred in the gradient band",
+          "camera": "Static tripod, 35mm, eye level",
+          "lighting": "Single backlight behind the paper, read as a halftone gradient band with a white-hot fringe. Everything else near-black.",
+          "palette": [
+            "#151011",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": "Shared grade LUT and halftone and grain overlay matched across s1-s6 to lock continuity. No type.",
+          "audio": "Tape hiss and print crackle from frame 1. A tungsten hum swells as the light snaps on. A cheap, detuned shimmer-whoosh rises with the plinth and is cut dead at 2.4s by one crisp, close-miked scissor snip, followed by 0.6s of silence. The first sub-bass pulse lands on the cut.",
+          "transition_out": "hard cut on the pulse",
+          "continuity_anchors": [
+            "taut creased rice-paper shadow screen",
+            "locked frontal wide view, screen edges just visible",
+            "grainy near-black surround #151011",
+            "one flowing gradient band of backlight",
+            "coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe",
+            "flat black cardboard silhouette puppet on thin sticks",
+            "silhouette of tailor's scissors",
+            "visible film grain, risograph print texture"
+          ]
+        },
+        {
+          "id": "c5-s2",
+          "duration_s": 3.5,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade shadow-play theatre photographed for a print-texture art film. A taut creased rice-paper shadow screen fills a 16:9 landscape frame in a locked frontal wide view, screen edges just visible, slightly tighter than a full wide, in a grainy near-black surround #151011. Behind the paper, one flowing gradient band of backlight crosses the screen: a coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe. Rising from below is a flat black cardboard silhouette puppet on thin sticks: a pompous epic landscape of jagged mountain peaks with a half-circle sun above them, its rays cut as long spiky paper triangles. It is crude, scissor-cut and deadpan, and the orange part of the gradient sits behind it like an accidental golden hour. Visible film grain, risograph print texture, deep black, negative space above. 35mm lens, eye level, centred. Matte flat silhouette, not glossy. No text, no lettering, no logos, no people.",
+          "motion_prompt": "The cardboard mountain-and-sunrise puppet rises with slow, pompous dignity on its sticks and the paper sun rays tremble slightly. Near the end, the large dark silhouette of tailor's scissors enters from frame right and snaps shut beside the puppet's base. The whole landscape drops straight out of the bottom of the light in one motion, leaving the glowing band empty. The camera is locked off throughout.",
+          "framing": "Locked frontal, slightly tighter than s1, puppet centred",
+          "camera": "Static tripod, 35mm",
+          "lighting": "Same single halftone gradient backlight through paper, white-hot fringe, near-black surround",
+          "palette": [
+            "#151011",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": "Shared grade LUT and halftone and grain overlay. No type.",
+          "audio": "A swelling stock 'epic choir' pad, slightly out of tune, under the rise. A scissor snip on the downbeat at 5.8s cuts it dead, followed by silence. The sub pulse resumes.",
+          "transition_out": "hard cut on the pulse",
+          "continuity_anchors": [
+            "taut creased rice-paper shadow screen",
+            "locked frontal wide view, screen edges just visible",
+            "grainy near-black surround #151011",
+            "one flowing gradient band of backlight",
+            "coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe",
+            "flat black cardboard silhouette puppet on thin sticks",
+            "silhouette of tailor's scissors",
+            "visible film grain, risograph print texture"
+          ]
+        },
+        {
+          "id": "c5-s3",
+          "duration_s": 5.5,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade shadow-play theatre photographed for a print-texture art film. A taut creased rice-paper shadow screen fills a 16:9 landscape frame in a locked frontal wide view, screen edges just visible, in a grainy near-black surround #151011. Behind the paper, one flowing gradient band of backlight crosses the screen: a coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe. In the left third of the band is a flat black cardboard silhouette puppet on thin sticks: a crude jointed cut-card horse in side profile with exactly six legs, clearly cut as six separate card legs with brass-pin joints, held mid-gallop on a horizontal rod. The comedy is deadpan, readable as a single still. Small torn scraps of black card hang in the air near the bottom of the light. Visible film grain, risograph print texture, deep black, generous negative space. 35mm lens, eye level. Matte flat silhouette, not glossy. No text, no lettering, no logos, no people.",
+          "motion_prompt": "The six-legged cardboard horse is pushed left to right across the band on its rod, its legs flailing out of sync like a jointed puppet. At the centre, the silhouette of tailor's scissors closes from frame right and the horse collapses down out of the light mid-stride. A crude cut-paper spiral of 'particles' then spins up from below and the scissors silhouette snaps at it. A lumpy blob shape on a wire wobbles in and is snapped too. Dozens of small fragments of snipped black card flutter and tumble down through the glowing band like ash. The camera is locked off.",
+          "framing": "Locked frontal wide view, action travelling left to right through the band",
+          "camera": "Static tripod, 35mm",
+          "lighting": "Same single halftone gradient backlight, white-hot fringe, near-black surround",
+          "palette": [
+            "#151011",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": "Shared grade LUT and halftone and grain overlay. Edit note: if the six legs fail to render, swap in the cardboard melting-clock fallback from the concept risks. No type.",
+          "audio": "Clip-clop foley on a cheap preset, slightly too fast and flanged, cut by a snip at 8.4s. A sparkle riser is cut by a snip at 10.0s. A wet morph squelch is cut by a snip at 10.9s. A final snip lands at 11.4s, the snips accelerating on the sub pulse. Paper fragments rustle as they fall, then everything stops at 12.0s.",
+          "transition_out": "hard cut into total silence",
+          "continuity_anchors": [
+            "taut creased rice-paper shadow screen",
+            "locked frontal wide view, screen edges just visible",
+            "grainy near-black surround #151011",
+            "one flowing gradient band of backlight",
+            "coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe",
+            "flat black cardboard silhouette puppet on thin sticks",
+            "silhouette of tailor's scissors",
+            "visible film grain, risograph print texture"
+          ]
+        },
+        {
+          "id": "c5-s4",
+          "duration_s": 3.0,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade shadow-play theatre photographed for a print-texture art film. A taut creased rice-paper shadow screen fills a 16:9 landscape frame in a locked frontal wide view, screen edges just visible, in a grainy near-black surround #151011. Behind the paper, one flowing gradient band of backlight crosses the screen: a coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe. Standing between the light and the paper is the large, slightly soft-edged full silhouette of a calm person seen from the waist up in side profile, unhurried and upright. They hold a plain sheet of black card raised into the light at chest height, and the silhouette of tailor's scissors is halfway along a long, slow, curving cut through the card. The hands and arms merge into one simple dark shape, with no finger detail and no face detail. The person's shadow covers the centre of the band, and the hot gradient glows only around their outline. Visible film grain, risograph print texture, deep black. 35mm lens, eye level, centred. Matte flat silhouette. No text, no lettering, no logos.",
+          "motion_prompt": "The silhouetted figure stays almost still and steadily guides the scissors along one long, flowing curve through the black card, slowly and deliberately. Small offcuts curl away and drop. The halftone glow around the figure's outline pulses gently. In the final second the camera makes a very slight, slow push-in toward the card, the only camera move in the film.",
+          "framing": "Locked frontal wide view, figure silhouette centred, card held in the band",
+          "camera": "Static, then a very slight slow push-in during the last second",
+          "lighting": "Same halftone gradient backlight, mostly blocked by the figure, with the white-hot fringe tracing their outline",
+          "palette": [
+            "#151011",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#211015"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "finishing": "Edit: open the shot on 0.5s of the figure already in place, in silence. Shared grade LUT and halftone and grain overlay. No type (the challenge line is removed per the critic's top fix, so the image carries the meaning).",
+          "audio": "12.0-12.5s: total silence, with the sub pulse cut too. At 12.5s a warm analogue mono synth melody enters, four notes lifting from minor to major, and the sub pulse returns softly beneath. Slow, careful scissor snips play in time with the melody, with the soft roll and curl of paper.",
+          "transition_out": "hard cut on the melody's resolving note",
+          "continuity_anchors": [
+            "taut creased rice-paper shadow screen",
+            "locked frontal wide view, screen edges just visible",
+            "grainy near-black surround #151011",
+            "one flowing gradient band of backlight",
+            "coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe",
+            "silhouette of tailor's scissors",
+            "visible film grain, risograph print texture"
+          ]
+        },
+        {
+          "id": "c5-s5",
+          "duration_s": 2.0,
+          "purpose": "payoff",
+          "render": "i2v",
+          "keyframe_prompt": "Handmade shadow-play theatre photographed for a print-texture art film. A taut creased rice-paper shadow screen fills a 16:9 landscape frame in a locked frontal wide view, screen edges just visible, in a grainy near-black surround #151011. Almost the entire screen is deep black shadow cast by a large sheet of black card held flat against the light. A single long, flowing, liquid band shape has been hand-cut out of the card, with slightly irregular scissor-cut edges. Through that cutout alone pours one flowing gradient band of backlight: a coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe along the cut edges. The band sweeps across the middle of the frame, clean and unobstructed, in vast dark negative space. Visible film grain, risograph print texture, high saturation against deep black. 35mm lens, eye level, centred composition. No text, no lettering, no logos, no people visible.",
+          "motion_prompt": "The cut card is held steady. The light behind it swells gently, so the halftone gradient inside the band-shaped cutout brightens and drifts slowly like liquid within its edges. The halftone dots and grain shimmer subtly. The camera is locked off.",
+          "framing": "Locked frontal wide view, band-shaped cutout sweeping across the centre",
+          "camera": "Static tripod, 35mm",
+          "lighting": "Halftone gradient backlight visible only through the cutout, with a white-hot fringe on the cut edges. Everything else black.",
+          "palette": [
+            "#151011",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [
+            "key-art-cover"
+          ],
+          "overlay_text": "$4,000",
+          "finishing": "Overlay '$4,000' in Unbounded 800, white, centred in the dark space above the band, cut in hard on the melody accent at 15.0s with no easing, held to the end of the shot. Shared grade LUT and halftone and grain overlay. Key-art-cover conditions only the band's colour and halftone; check that no lockup or lettering leaks into the frame.",
+          "audio": "The melody resolves as the cutout lights up. A hard, crisp percussive accent lands with the $4,000 cut-in. Soft risograph printer-roll foley starts under the band and the sub pulse warms.",
+          "transition_out": "hard cut",
+          "continuity_anchors": [
+            "taut creased rice-paper shadow screen",
+            "locked frontal wide view, screen edges just visible",
+            "grainy near-black surround #151011",
+            "one flowing gradient band of backlight",
+            "coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe",
+            "visible film grain, risograph print texture"
+          ]
+        },
+        {
+          "id": "c5-s6",
+          "duration_s": 3.0,
+          "purpose": "endcard",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Bold abstract print-texture plate in 16:9 landscape. A grainy near-black surround #151011 fills the frame, with faint texture of a taut creased rice-paper shadow screen. One flowing gradient band of backlight drifts low across the bottom third of the frame: a liquid, curving ribbon rendered as a coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe where it meets the dark. The upper two thirds of the frame are empty dark negative space. Visible film grain, risograph print texture, high saturation against deep black. Locked frontal view, 35mm lens. No text, no lettering, no logos, no people, no objects.",
+          "motion_prompt": "Near-static. An extremely slow lateral drift across the band, with a subtle halftone and grain shimmer. No zoom bounce.",
+          "framing": "Locked frontal, band in the lower third, upper two thirds empty for the lockup",
+          "camera": "Static plate with a very slow lateral drift",
+          "lighting": "Halftone gradient band glow with a white-hot fringe on near-black",
+          "palette": [
+            "#151011",
+            "#ff7a1a",
+            "#ff1f3d",
+            "#e0189a",
+            "#7b2cf0",
+            "#fef1f4"
+          ],
+          "reference_asset_ids": [
+            "key-art-cover"
+          ],
+          "overlay_text": "No Slop Allowed · 28 Nov · Ramen Space",
+          "finishing": "Composite the white '36 × fal' lockup from key-art-cover, checked against logo-36labs and logo-fal-mark for fidelity. Keep it on one baseline with lowercase fal, not recoloured and not on the pink tile. Centre it in the upper negative space with clear space of at least the '36' height on all sides. Below it, set the shortened middot line 'No Slop Allowed · 28 Nov · Ramen Space' (7 words, about 2.1s reading time) in small white Inter 500, centred. Both cut in hard on the final snip at 17.0s, no easing, held the full 3s. Shared grade LUT and halftone and grain overlay.",
+          "audio": "One last crisp scissor snip at 17.0s, then a single clean, confident tone that holds and decays naturally over tape hiss and soft printer-roll foley. No riser, no voiceover.",
+          "transition_out": "cut to black at 20.0s",
+          "continuity_anchors": [
+            "taut creased rice-paper shadow screen",
+            "grainy near-black surround #151011",
+            "one flowing gradient band of backlight",
+            "coarse halftone dot glow, orange #ff7a1a to red #ff1f3d to magenta #e0189a to violet #7b2cf0, with a white-hot fringe",
+            "visible film grain, risograph print texture"
+          ]
+        }
+      ],
+      "scores": {
+        "concept": 71.2
+      },
+      "critique_notes": [
+        "concept verdict: pass",
+        "top fix: Remove the challenge line at 11-14s and make the figure's slow cut the payoff image instead: lift the finished card into the light to reveal it is the band's flowing shape cut out, so the light through the cutout becomes the clean band. That shows authorship rather than stating it.",
+        "[reading-time] c5-s6 overlay has 9 words for 3.0s; cut copy"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "c4",
+      "title": "A riso press calmly prints the halftone gradient band onto black paper all night, and the neat output pile turns out to be a mountain of rejects, with one perfect sheet kept.",
+      "logline": "In a quiet Dalston print room after midnight, a risograph press feeds out sheet after sheet of the hot halftone band, each one slightly wrong. We think we are watching a print run. Then the camera rises and shows that everything we watched was thrown away, and only one sheet made it to the drying line. No Slop Allowed is about building the judgement that keeps the one.",
+      "territory": {
+        "format": "risograph_print: Riso-printed 2-3 spot colours, grain, misregistration, animated print frames",
+        "tone": "calm",
+        "structure": "reversal",
+        "emotional_arc": null
+      },
+      "hook": "Hook (sensory). Riso-print illustration, rendered as an animated print frame. In extreme close-up, a sheet of black paper slides out from under a rolling ink drum, and the liquid gradient band appears on it as a coarse halftone dot screen (fluoro orange, hot magenta, violet) with a soft white-hot fringe. The three ink layers are visibly misregistered. Heavy grain, flat spot colour, no glossy sheen. Keyframe prompt: 'risograph-printed illustration, extreme close-up of a rotating ink drum releasing a sheet of black paper, a flowing halftone dot band in fluorescent orange, magenta and violet printed on the sheet with offset misregistered layers, white-hot fringe, heavy paper grain, flat spot inks, dark, no text'. Motion prompt: 'drum turns once, the sheet slides out toward camera, halftone dots shimmer slightly, steady and unhurried'. Render: i2v. Refs: key-art-cover.",
+      "rationale": "Brand device: The snap into register. Throughout the film the three spot-ink layers of the band (orange, magenta, violet) sit visibly offset, misregistered by a few millimetres. On the single kept sheet they slide into perfect alignment with a dry 'clack', followed by half a second of silence. The end-frame lockup lands to the same clack. It is the critique loop shown as one gesture and one sound.",
+      "detail": {
+        "concept_id": "c4",
+        "constraints": {
+          "style": "risograph_print",
+          "emotion": "calm",
+          "narrative_shape": "reversal"
+        },
+        "idea": "A riso press calmly prints the halftone gradient band onto black paper all night, and the neat output pile turns out to be a mountain of rejects, with one perfect sheet kept.",
+        "logline": "In a quiet Dalston print room after midnight, a risograph press feeds out sheet after sheet of the hot halftone band, each one slightly wrong. We think we are watching a print run. Then the camera rises and shows that everything we watched was thrown away, and only one sheet made it to the drying line. No Slop Allowed is about building the judgement that keeps the one.",
+        "brand_device": "The snap into register. Throughout the film the three spot-ink layers of the band (orange, magenta, violet) sit visibly offset, misregistered by a few millimetres. On the single kept sheet they slide into perfect alignment with a dry 'clack', followed by half a second of silence. The end-frame lockup lands to the same clack. It is the critique loop shown as one gesture and one sound.",
+        "beats": [
+          {
+            "t": "0-2s",
+            "visual": "Hook (sensory). Riso-print illustration, rendered as an animated print frame. In extreme close-up, a sheet of black paper slides out from under a rolling ink drum, and the liquid gradient band appears on it as a coarse halftone dot screen (fluoro orange, hot magenta, violet) with a soft white-hot fringe. The three ink layers are visibly misregistered. Heavy grain, flat spot colour, no glossy sheen. Keyframe prompt: 'risograph-printed illustration, extreme close-up of a rotating ink drum releasing a sheet of black paper, a flowing halftone dot band in fluorescent orange, magenta and violet printed on the sheet with offset misregistered layers, white-hot fringe, heavy paper grain, flat spot inks, dark, no text'. Motion prompt: 'drum turns once, the sheet slides out toward camera, halftone dots shimmer slightly, steady and unhurried'. Render: i2v. Refs: key-art-cover.",
+            "camera": "Locked macro at drum height, shallow depth. The sheet moves, the camera does not.",
+            "sound": "Soft mechanical drum roll and paper whisper from frame one. Low warm sub-bass pulse begins at about 70 bpm. Faint tape hiss.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "2-5s",
+            "visual": "World and rule. A wide riso illustration of a small, empty print room at night with exposed brick, one warm lamp over a squat duplicator press and a dark window. Sheets glide out one by one onto an outfeed tray in an unhurried rhythm, each printed with a band of a different, slightly wrong shape. No people. Two spot inks plus black paper, with visible misregistration on everything. Keyframe prompt: 'risograph-printed illustration, wide shot of a quiet small print room at night, single warm lamp over a compact duplicator press, exposed brick, dark window, sheets of black paper stacked on an outfeed tray each with a halftone orange-magenta-violet band, two-colour fluorescent riso inks, grain, misregistration, no people, no text, no signage'. Motion prompt: 'press runs steadily, sheets slide out one after another onto the tray, lamp light flickers faintly, calm'. Render: i2v. Refs: key-art-cover.",
+            "camera": "Static wide, slightly low and side-on. Calm framing with a lot of dark negative space above the press.",
+            "sound": "The press's thunk-roll becomes the rhythm, on the beat with the sub-bass. A three-note melodic motif enters on a warm detuned analogue synth and stays unresolved, ending on a suspended note.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "5-9s",
+            "visual": "Escalation, in two cut-together shots of about 2s each. Shot A, top-down on the tray: a sheet lands with a muddy, over-inked band where the dots have bled into brown. Shot B: a sheet lands whose band is a smooth, glossy, plastic-looking blob, clearly the slop sheet, wrong in both texture and soul. Each lands on top of the last. Match cut: the band's flow direction runs left to right across both shots. Keyframe prompts: 'risograph illustration, top-down view of black paper sheets landing on a stack, newest sheet has a muddy over-inked halftone band with bled dots, grain, flat spot inks, no text' and 'risograph illustration, top-down view of a sheet landing on a stack, its band is a smooth glossy plastic gradient blob that looks wrong among halftone prints, grain, no text'. Motion prompt: 'one sheet drifts down and settles flat on the stack, slight paper flutter, calm'. Render: i2v for both. Refs: key-art-cover.",
+            "camera": "Locked overhead, both shots framed identically so the landings rhyme.",
+            "sound": "Each landing is a soft paper slap on the beat. The glossy sheet carries a tiny detuned glitch smear that is cut off dead. The synth motif repeats and still does not resolve.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "9-11.5s",
+            "visual": "The keeper. Back at the drum macro from beat 1, with the same framing as a visual rhyme. A sheet slides out and this band is right: crisp coarse halftone, a clean white-hot fringe and a liquid flow. Its three ink layers start offset, then slide into perfect register. The press slows to a stop. Keyframe prompt: 'risograph-printed illustration, extreme close-up of an ink drum releasing a sheet of black paper with a crisp, beautiful halftone band in fluorescent orange, red, magenta and violet, clean white-hot fringe, grain, dark, no text'. Motion prompt: 'sheet slides out slowly, the drum decelerates and stops, the printed colour layers ease into alignment'. Render: i2v. Refs: key-art-cover.",
+            "camera": "Same locked macro as 0-2s, held a beat longer than any other shot so far.",
+            "sound": "The press winds down. Dry 'clack' as the layers lock into register. Everything drops out for 0.5s of silence with only tape hiss left.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "11.5-14.5s",
+            "visual": "The turn and reversal, at about 64% of the running time. A slow rise reveals that the tray we watched was the top of a towering, slumping heap of rejected sheets that fills the room to the ceiling and spills across the floor: hundreds of wrong bands. The tiny press sits dwarfed beside it. On the far side, in clear dark negative space, one sheet hangs alone, pegged to a drying line under the lamp. Scale play, deadpan and calm. Keyframe prompt: 'risograph-printed illustration, wide high-angle view of a small night print room where a huge heap of discarded black paper sheets with misprinted halftone bands fills most of the room, a tiny duplicator press beside it, a single sheet with a perfect halftone gradient band hanging alone on a drying line under a warm lamp in empty dark space, grain, two-colour fluorescent inks, misregistration, no people, no text'. Motion prompt: 'camera rises slowly and pulls back, a few sheets slide gently down the heap, the hanging sheet sways slightly'. Render: i2v. Refs: key-art-cover.",
+            "camera": "Slow vertical crane up and back. The only camera move in the film, which is why it lands.",
+            "sound": "After the silence the synth motif finally resolves to its home note, warm and sustained. A few paper whispers sliding off the heap. The sub-bass returns softly underneath.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "14.5-16.5s",
+            "visual": "Near-static beat. The kept sheet fills the frame, the halftone band glows on black paper, and grain shimmers. Keyframe prompt: 'risograph-printed illustration, a single sheet of black paper filling the frame, a flowing halftone dot gradient band from orange through red and magenta to violet with soft white-hot fringe, coarse grain, large empty dark area at centre-top, no text'. Render: image_kenburns (very slow push of about 3%, drift only).",
+            "camera": "Frontal, centred, almost still.",
+            "sound": "Resolved motif sustains. Faint risograph roll foley under it. The sub-bass breathes.",
+            "type": "Finishing (post overlay, white, centred in negative space, cut on the beat with no bouncy easing): '$4,000' in Unbounded 800, and below it in Inter 500 white the verbatim line 'Your job is to build the intelligence that makes something worth watching.'",
+            "needs_product_ref": true
+          },
+          {
+            "t": "16.5-19s",
+            "visual": "End frame, built entirely in post. Grain-black #0d0d0d ground with the halftone band from the kept sheet drifting slowly behind, the single gradient element. The white '36 × fal' lockup arrives as three faint white offset ghosts that clack into register as one clean white mark. Lockup from key-art-cover, 36 mark from logo-36labs, fal symbol from logo-fal-mark, all white, never recoloured. Held at least 2s.",
+            "camera": "Static.",
+            "sound": "One clean, confident final tone on the register clack (the same clack as 11s), then tape hiss tailing out. No riser.",
+            "type": "Finishing (post): white '36 × fal' lockup centred with clear space at least the height of the '36'. One small Inter line below in white: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'.",
+            "needs_product_ref": true
+          }
+        ],
+        "sound_plan": "Calm and melodic, not EDM. A warm low sub-bass pulse at about 70 bpm, locked to the press's thunk-roll so the machine is the rhythm section. Over it, a three-note motif on a slightly detuned analogue synth with tape saturation repeats unresolved through every reject and resolves to its home note only at the reveal, so the melody carries the reversal. Key foley: drum roll, paper whisper, soft paper slaps on the beat for each reject, a tiny detuned glitch smear on the glossy slop sheet cut off dead, risograph roll under the halftone frames, and constant tape hiss and print crackle. Silence: 0.5s of near-silence (hiss only) right after the register 'clack' at about 11s, before the crane reveal. The clack returns on the lockup as the sonic device. No voiceover; the image does the explaining.",
+        "end_frame": "Grain-black #0d0d0d with the kept sheet's halftone band (orange → red → magenta → violet, white-hot fringe) drifting slowly behind. The white '36 × fal' lockup (lowercase fal) clacks into register at centre with generous clear space, and one small Inter line below reads 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'. Held for at least 2s.",
+        "risks": [
+          "Constraint check: no clash. Riso print is native to this brand (the kit calls it a risograph club flyer), and calm plus reversal suits an audience allergic to hype. Printing fluoro inks on black stock keeps every frame dark, as the dos require.",
+          "Halftone fidelity: image models drift toward smooth or glossy gradients. Mitigation: condition every keyframe on key-art-cover, repeat 'coarse halftone dot screen, flat spot inks, grain, no glossy sheen' in each prompt, and regenerate any non-reject frame that comes out smooth. The glossy look is wanted only on the beat 5-9s slop sheet.",
+          "Continuity across independently generated shots (press design, room, lamp): the flat riso illustration style hides small differences, and the press is described identically in every prompt as a 'compact duplicator press, single warm lamp, exposed brick'. Fallback: drop the wide 2-5s shot and stay in macro and overhead, so the room appears only in the reveal.",
+          "Paper physics (sliding, landing, heap slumping) could morph or float. Keep motion minimal: one sheet per shot, the slow settle allowed as stylised print-frame motion. If the heap reveal morphs, regenerate with a shorter rise, or use a static wide keyframe of the heap with a slight pull-back.",
+          "The register snap (layers sliding into alignment) may not render as intended. Fallback: the 9-11.5s shot just shows a crisp, aligned band, and the clack plus silence carry the beat in sound. The end frame snap is done in post, where it is controllable.",
+          "Generated text and signage: the print room could sprout labels or posters with garbled text. Every prompt says 'no text, no signage'; reject and regenerate any frame with letterforms. All type is post-only.",
+          "The reveal only lands if the rejects read as clearly worse than the keeper. Make the failures obvious (muddy bleed, glossy blob, smeared double-print) and keep the keeper visibly crisper with a white-hot fringe.",
+          "Copy load: '$4,000' plus the verbatim line in 2s is tight. If the line will not fit legibly, show '$4,000' alone on the kenburns beat and move the verbatim line to the end frame above the middot line. The hiring fast-track is left to the RSVP page to keep the film to one idea (assumption)."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c4",
+        "scores": {
+          "idea": 4,
+          "originality": 3,
+          "emotion": 3,
+          "right_brain": 4,
+          "hook": 4,
+          "structure": 4,
+          "format_and_style_fit": 4,
+          "brand_authorship": 5
+        },
+        "evidence": {
+          "idea": "Calm print run → the crane reveals that the neat pile is a mountain of rejects with one sheet kept. It is a retellable reversal that shows the product truth through scale play, with no claim stated.",
+          "originality": "The diorama-like riso illustration and the reject-heap reveal are fresh in execution. However, it shares the print-room/halftone world with c3, and 'the pile was rejects' is a known misread→reveal mechanism.",
+          "emotion": "Calm is held consistently through the 70 bpm press rhythm and the single camera move. The emotional peak at the 11.5s heap reveal is wry rather than strongly felt, so the commitment is moderate.",
+          "right_brain": "It has place (the brick night print room with one lamp), an unfolding story and implicit meaning revealed by image. Both are undercut at 14.5-16.5s by the verbatim explanatory line on screen.",
+          "hook": "The 0-2s drum releasing a misregistered halftone band onto black paper is a deliberate sensory hook that only this brand's riso visual system could own.",
+          "structure": "The turn lands at 11.5s of 19 (~60%) as a crane reveal, with a beat-1 rhyme in the keeper shot. The film ends on the lone hanging sheet before the lockup.",
+          "format_and_style_fit": "Flat riso illustration is native to the brand kit, hides cross-shot inconsistency and avoids faces and text. The paper landings and heap slump are the main physics risk, and fallbacks are given.",
+          "brand_authorship": "The register-clack device is the critique loop as a single gesture. It recurs on the keeper sheet and again as the lockup snapping into register, so the brand's own print language authors the film."
+        },
+        "hard_fails": [],
+        "soft_penalties": [
+          "Verbatim explanatory line on screen at 14.5-16.5s (rule 12, rule 28)"
+        ],
+        "top_fix": "Delete the verbatim line 'Your job is to build the intelligence…' from 14.5-16.5s. Hold the lone sheet on the drying line beside the heap with only '$4,000', and let the reveal image carry the meaning.",
+        "weighted_total": 68.8,
+        "pass_threshold": 65,
+        "verdict": "pass"
+      }
+    },
+    {
+      "id": "c3",
+      "title": "In extreme macro inside a risograph print room, every sheet of halftone print that comes out muddy, misregistered or bleeding is destroyed by a machine the instant it appears, until one sheet comes out sharp and nothing touches it.",
+      "logline": "Rule: every shot ends in a rejection. A cold print room judges each smeared halftone sheet in under two seconds, by guillotine, shredder, scraper and crush, while a detuned note keeps trying to resolve and keeps getting cut. Then the room goes silent, one perfect orange-to-violet halftone band slides out, the note finally lands, and the 36 × fal lockup arrives. Anyone can print. The judgement is the job.",
+      "territory": {
+        "format": "macro_tactile: Extreme macro of surfaces, materials and mechanisms; shallow focus; product as landscape",
+        "tone": "tension",
+        "structure": "montage_on_a_rule",
+        "emotional_arc": null
+      },
+      "hook": "Extreme macro of near-black paper stock under a single hard raking light from top-left. Fluorescent orange, red, magenta and violet halftone dots, still wet, swell and bleed into each other and pool into a muddy brown smear. The halftone grid is collapsing. A dark steel guillotine blade edge drops in from the top of frame and the shot cuts on contact.",
+      "rationale": "Brand device: The Cut: a detuned, wobbling 'slop' synth note sliced off mid-wobble by a dry mechanical thunk, followed by about 300ms of dead air. It repeats on every rejection. At the payoff it is withheld, and the same note resolves cleanly into the final tone on the lockup.",
+      "detail": {
+        "concept_id": "c3",
+        "constraints": {
+          "style": "macro_tactile",
+          "emotion": "tension",
+          "narrative_shape": "montage_on_a_rule"
+        },
+        "idea": "In extreme macro inside a risograph print room, every sheet of halftone print that comes out muddy, misregistered or bleeding is destroyed by a machine the instant it appears, until one sheet comes out sharp and nothing touches it.",
+        "logline": "Rule: every shot ends in a rejection. A cold print room judges each smeared halftone sheet in under two seconds, by guillotine, shredder, scraper and crush, while a detuned note keeps trying to resolve and keeps getting cut. Then the room goes silent, one perfect orange-to-violet halftone band slides out, the note finally lands, and the 36 × fal lockup arrives. Anyone can print. The judgement is the job.",
+        "brand_device": "The Cut: a detuned, wobbling 'slop' synth note sliced off mid-wobble by a dry mechanical thunk, followed by about 300ms of dead air. It repeats on every rejection. At the payoff it is withheld, and the same note resolves cleanly into the final tone on the lockup.",
+        "beats": [
+          {
+            "t": "0-1.8s",
+            "visual": "Extreme macro of near-black paper stock under a single hard raking light from top-left. Fluorescent orange, red, magenta and violet halftone dots, still wet, swell and bleed into each other and pool into a muddy brown smear. The halftone grid is collapsing. A dark steel guillotine blade edge drops in from the top of frame and the shot cuts on contact.",
+            "camera": "100mm macro, f/2.8, razor-thin focal plane across the dots, locked off with a slow 2% creep toward the smear. Render i2v. Something moves from frame 1: the dots are already bleeding.",
+            "sound": "Tape hiss already running. Wet ink tick and blooming squelch. A low detuned synth note rises and wobbles, then the guillotine THUNK cuts the note mid-wobble. Dead air.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "1.8-3.6s",
+            "visual": "Macro of a near-black sheet feeding between two matte rubber rollers. The four ink layers are visibly misregistered, so the halftone band ghosts into doubled offset dots. The sheet's leading edge tips over into the steel teeth of a shredder and the teeth bite into it. No hands, no people.",
+            "camera": "Low angle along the roller line, shallow focus racking from dots to teeth, slight lateral track matching the paper's travel (motion left to right). Render i2v.",
+            "sound": "Risograph drum roll, a rhythmic 'shhk-shhk'. The detuned note returns a semitone higher, then the shredder BITE cuts it off. Dead air.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "3.6-5.2s",
+            "visual": "Macro of an ink drum's mesh surface. Orange and violet inks have mixed into a grey-mauve sludge that blooms outward. A flat steel scraper blade sweeps across from left to right and wipes the mesh back to bare black.",
+            "camera": "Top-down macro, same raking light, scraper motion continuing left to right as a graphic rhyme with the previous shot. Render i2v.",
+            "sound": "Viscous ink drag. The note returns higher and more strained. The scraper SCRAPE cuts it off. Dead air.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "5.2-6.4s",
+            "visual": "Macro of a sheet with a washed-out, overexposed halftone band: pale, lifeless pink dots with no density. A heavy flat steel press plate descends and fills the frame.",
+            "camera": "Side macro at paper level, plate entering from the top. Shorter shot as the rhythm escalates. Render i2v.",
+            "sound": "Note, then a hydraulic CLUNK cuts it. Shorter dead air.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "6.4-7.4s",
+            "visual": "Macro of halftone dots stuttering in a repeating, tiled pattern, the same cluster cloned over and over like a copy loop. A steel reject-tray flap snaps shut over it.",
+            "camera": "Locked macro, fast. Render i2v.",
+            "sound": "Note, then a SNAP cuts it. Dead air.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "7.4-8.4s",
+            "visual": "Macro of a sheet edge where the gradient band has dissolved into scattered noise dots, almost static. The guillotine blade returns, closer and faster than in shot 1, and the cut lands on contact.",
+            "camera": "Tighter than shot 1 so the opening rhymes. Blade enters from the top again. Render i2v.",
+            "sound": "The note is barely born before the THUNK cuts it. Dead air.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "8.4-11.8s",
+            "visual": "The turn. The rollers from shot 2, now still in the dark. Nothing moves for a beat, then the rollers slowly turn and a new near-black sheet begins to emerge, edge first, inching out under the raking light. Its leading edge carries a sliver of hot colour. The guillotine blade hangs, out of focus, at the top of frame. Will it drop?",
+            "camera": "Same low roller angle as shot 2 for continuity, a very slow push toward the emerging edge, focus on the paper lip. Render i2v. This is the longest hold in the film.",
+            "sound": "The shredder bite is the last sound before the shot. Then about 0.8s of total silence, the longest in the film. Then only the soft risograph roll and the hiss. No note. The audience waits for the cut that never comes.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "11.8-14.8s",
+            "visual": "Payoff. Extreme macro of the surviving sheet. A single flowing liquid band of halftone (orange #ff7a1a, red #ff1f3d, magenta #e0189a, violet #7b2cf0), each dot crisp and perfectly registered, with a soft white-hot fringe where the band meets near-black paper. Grain is visible in the paper fibre. The band seems to drift slowly as the light moves. Lots of black negative space around it. Nothing rejects it.",
+            "camera": "Slow rack focus sweeping along the band from the orange end to the violet end, ending on a pull-back that reveals the full band crossing the frame like the key art. Conditioned on key-art-cover. Render i2v.",
+            "sound": "The detuned note finally enters steady and in tune, then opens into a warm, melodic three-note phrase over a low sub-bass pulse. Soft print-roll foley continues. No riser.",
+            "type": "'4,000' in Unbounded 800, white, centred in the black space above the band, with a small '$' and 'in prizes' set in Inter beneath it. Hard on at 12.6s on the first melodic note, hard off at 14.6s. No easing.",
+            "needs_product_ref": true
+          },
+          {
+            "t": "14.8-18.5s",
+            "visual": "End frame, built entirely in post. A grainy near-black #0d0d0d ground with the surviving halftone band carried over from the payoff shot, dimmed and drifting low in the frame, and the white '36 × fal' lockup centred with clear space at least the height of the '36'.",
+            "camera": "Static frame, held 3.7s. Grain shimmer only.",
+            "sound": "A clean, confident final tone resolves the motif on the lockup. Tape hiss decays to silence at 18.3s.",
+            "type": "Lockup '36 × fal' (from key-art-cover) in white, plus one small white Inter line beneath it: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'.",
+            "needs_product_ref": true
+          }
+        ],
+        "sound_plan": "Music: a minimal, underground melodic motif. A single warm analogue synth voice is detuned and wobbling (the 'slop' note), climbing a semitone each time it returns over a restrained low sub-bass pulse, and it is never allowed to finish. Each attempt is cut by a dry, hard mechanical foley hit (guillotine thunk, shredder bite, scraper scrape, hydraulic clunk, flap snap), then dead air, so the edit and the sound are one decision. Every picture cut lands on a rejection hit. Rejections come faster from shot 4 onward to build tension (1.8s, 1.8s, 1.6s, 1.2s, 1.0s, 1.0s). Throughout: tape hiss, vinyl or print crackle and risograph drum roll, mirroring the grain and halftone. Silence: about 300ms after each cut, and about 0.8s of total silence at the turn (9.0-9.8s) before the surviving sheet emerges with only roll foley under it. Payoff: the same note arrives in tune and opens into a three-note melodic phrase, which then lands as one clean final tone on the lockup. No EDM drop, no whoosh, no riser, no voiceover.",
+        "end_frame": "Post-built, 3.7s hold. Grainy #0d0d0d ground with the drifting halftone band from the payoff shot, kept low and dimmed so it is the only gradient element. The white '36 × fal' lockup from key-art-cover is centred, with lowercase fal, the logos not recoloured and clear space of at least the '36' height. Beneath it is one small white Inter line: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'. No CTA pill, no URL, no Luma wordmark.",
+        "risks": [
+          "Constraint fit: macro_tactile, tension and montage_on_a_rule suit the brand well. The halftone, grain and risograph texture are the brand's own material language, and the critique loop (explore, choose, critique, improve) is staged literally as reject, reject, reject, survive. No rejection was needed.",
+          "Physics: blades, shredder teeth, scraper and press contacting paper are complex physics that may warp or look wrong. Fallback: prompt each clip so the mechanism only enters the frame edge, and cut on the first contact frame. The foley hit sells the rejection, so the picture never has to render the destruction.",
+          "Text inside generated frames: paper and print imagery invites garbled lettering. Every keyframe_prompt should specify 'abstract halftone dots only, no letters, no text, no labels, no markings on machinery', and any frame with glyphs is rerolled.",
+          "Hands and people: print rooms invite operator hands. Negative-prompt hands and people. The machines carry the agency.",
+          "Slop shots must read as deliberate, not as generation failure. Keep the same raking light, lens feel, black paper and dark grade in every shot (continuity rule 22), so only the ink quality degrades. Dark frames stay on brand, with one gradient element per frame.",
+          "Payoff band fidelity: the model may render smooth vector gradients or a glossy 3D ribbon. Condition on key-art-cover and specify 'coarse halftone dot screen, printed on matte paper, film grain, no gloss'. Fallback: render the payoff as image_kenburns from the best key-art-conditioned keyframe. That is the only near-static beat allowed.",
+          "Turn tension depends on the hanging blade staying out of focus and still. If the model drops it, regenerate with 'blade motionless'. Otherwise crop it out in the edit and let the silence carry the tension.",
+          "Copy omitted on purpose to respect minimal words (rule 28): the challenge line and the hiring fast-track. Both should live on the RSVP page and post copy. If the brief owner insists, the fast-track line could replace the middot line on the end frame. Assumption recorded: the date and venue line takes priority for driving RSVPs."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c3",
+        "scores": {
+          "idea": 4,
+          "originality": 3,
+          "emotion": 4,
+          "right_brain": 3,
+          "hook": 4,
+          "structure": 3,
+          "format_and_style_fit": 4,
+          "brand_authorship": 4
+        },
+        "evidence": {
+          "idea": "The rule is crisp and retellable: every muddy print is destroyed by a machine until one sharp sheet comes out untouched. It expresses the 'judgement is the job' truth through image alone.",
+          "originality": "Macro print-room tactility is well executed but expected for a riso-styled brand, and it overlaps heavily with c4's print-room world in the same run.",
+          "emotion": "Tension is built with real craft. The detuned note is never allowed to finish, rejections accelerate from 1.8s to 1.0s, and the hanging out-of-focus blade at 8.4-11.8s leaves the viewer asking 'will it drop?'.",
+          "right_brain": "The machines carry agency and the story unfolds without words. However, it is almost all disembodied extreme macro with no sense of place beyond the rollers, which drifts toward the abstract-close-up side of the table.",
+          "hook": "Wet brand-coloured halftone bleeding into brown sludge, then a guillotine dropping on contact within 1.8s, is a sensory hook built from the brand's own material language.",
+          "structure": "The montage escalates well, but the turn starts at 8.4s of 18.5 (~45%), early against the 60-75% target. The payoff band at 11.8s lands closer to the mark.",
+          "format_and_style_fit": "Macro and tactile suits the halftone/riso assets and avoids faces and hands. The blade, shredder and press contacts are mitigated by cutting on first contact and letting foley sell each rejection.",
+          "brand_authorship": "The halftone gradient is both the material being judged and the surviving payoff. The Cut sound device recurs and resolves on the lockup."
+        },
+        "hard_fails": [],
+        "soft_penalties": [],
+        "top_fix": "Shift the turn later. Add two more accelerating rejections, or extend the first shots, so the silent roller hold begins around 11s and the surviving sheet lands at ~13s, putting the reversal inside the 60-75% window.",
+        "weighted_total": 65.0,
+        "pass_threshold": 65,
+        "verdict": "pass"
+      }
+    },
+    {
+      "id": "c2",
+      "title": "Seen through infrared film, a black landscape full of dull grey growth goes dark patch by patch until only one living river of hot magenta foliage is left, and from above it is the No Slop Allowed band.",
+      "logline": "Infrared shows what is actually alive. The critique loop plays as a landscape being judged: everything generic drops to black, and the one thing worth watching keeps burning.",
+      "territory": {
+        "format": "infrared_false_colour: Aerochrome/infrared palette, uncanny natural landscapes",
+        "tone": "tension",
+        "structure": "sustained_visual_metaphor",
+        "emotional_arc": null
+      },
+      "hook": "Tight, low view inside a dense stand of reeds at night, shot on Aerochrome-style infrared film. Every reed is a dull ashen grey with a faint plastic sameness, on a near-black ground with heavy film grain. In the first second one reed stem catches from its base: a hot magenta-to-orange glow climbs it like a slow fuse, with a white-hot fringe and halftone dot texture. It is the only colour in the frame. keyframe_prompt: 'infrared aerochrome film photograph, dense reeds at night, all reeds dull ash grey, one single reed glowing hot magenta and orange from its base, white-hot fringe, near-black background, coarse halftone dot screen, heavy film grain, risograph print texture, low angle, vast darkness'. motion_prompt: 'the glow creeps slowly up the single reed, the grey reeds sway very slightly, grain shimmers, camera holds'. Render: i2v.",
+      "rationale": "Brand device: The brand's liquid gradient band shown as a living landscape: a winding strip of infrared foliage running Flare Orange → Signal Red → Hot Magenta → Electric Violet with a white-hot fringe, crossing grain-black country. Its sound is a dry tape-hiss 'slop' drone that cuts hard to silence every time a grey patch dies.",
+      "detail": {
+        "concept_id": "c2",
+        "constraints": {
+          "style": "infrared_false_colour",
+          "emotion": "tension",
+          "narrative_shape": "sustained_visual_metaphor"
+        },
+        "idea": "Seen through infrared film, a black landscape full of dull grey growth goes dark patch by patch until only one living river of hot magenta foliage is left, and from above it is the No Slop Allowed band.",
+        "logline": "Infrared shows what is actually alive. The critique loop plays as a landscape being judged: everything generic drops to black, and the one thing worth watching keeps burning.",
+        "brand_device": "The brand's liquid gradient band shown as a living landscape: a winding strip of infrared foliage running Flare Orange → Signal Red → Hot Magenta → Electric Violet with a white-hot fringe, crossing grain-black country. Its sound is a dry tape-hiss 'slop' drone that cuts hard to silence every time a grey patch dies.",
+        "beats": [
+          {
+            "t": "0-2s",
+            "visual": "Tight, low view inside a dense stand of reeds at night, shot on Aerochrome-style infrared film. Every reed is a dull ashen grey with a faint plastic sameness, on a near-black ground with heavy film grain. In the first second one reed stem catches from its base: a hot magenta-to-orange glow climbs it like a slow fuse, with a white-hot fringe and halftone dot texture. It is the only colour in the frame. keyframe_prompt: 'infrared aerochrome film photograph, dense reeds at night, all reeds dull ash grey, one single reed glowing hot magenta and orange from its base, white-hot fringe, near-black background, coarse halftone dot screen, heavy film grain, risograph print texture, low angle, vast darkness'. motion_prompt: 'the glow creeps slowly up the single reed, the grey reeds sway very slightly, grain shimmers, camera holds'. Render: i2v.",
+            "camera": "Locked-off low angle at reed height, 35mm feel, very shallow depth",
+            "sound": "Room tone of tape hiss and print crackle. A low warm sub-bass pulse enters exactly as the glow ignites. Under it, a faint detuned, smeary synth drone: the 'slop' bed.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "2-6s",
+            "visual": "Wide view of a flat moor under an infrared-black sky. The whole moor is covered in identical ashen-grey scrub. Running through it is one narrow winding strip of living hedgerow glowing orange → red → magenta → violet as halftone dots with a soft white fringe. It is the brand band as terrain, and grey growth presses in on both sides. keyframe_prompt: 'infrared false colour landscape photograph, black sky, vast flat moorland covered in uniform dull grey scrub, one narrow winding hedgerow glowing orange red magenta violet, soft white-hot edge, coarse halftone dot screen, film grain, risograph texture, lots of negative space, no people'. motion_prompt: 'wind moves across the grey scrub in slow waves, the glowing hedgerow stays still and bright, very slow lateral drift right'. Render: i2v.",
+            "camera": "Wide, slightly elevated, slow lateral drift. Not a drone push-in.",
+            "sound": "Wind as dry noise texture. The slop drone gets thicker and louder, crowding the pulse. A single low melodic synth line, three notes in a minor key, states the motif.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "6-8s",
+            "visual": "Mid shot at the edge of the glowing hedgerow. A dark cloud shadow sweeps across the grey scrub, and everything it passes over falls to pure black and stays black. The glowing strip stays lit. keyframe_prompt: 'infrared aerochrome photograph, mid shot, boundary between dull grey scrub and a glowing magenta-red hedgerow, half the grey scrub already in deep black shadow, halftone dots, film grain, black sky'. motion_prompt: 'a hard-edged shadow sweeps left to right across the grey scrub, turning it black, the glowing hedgerow remains lit, slight wind'. Render: i2v.",
+            "camera": "Static mid shot. Hard cut in on the beat.",
+            "sound": "Crisp percussive hit on the cut. The slop drone hisses and is chopped dead as the shadow lands, leaving a dry gap of a few frames before the pulse returns.",
+            "type": "Overlay in post, Unbounded 800 white, small, lower third, on the hit: 'explore'. Fades on the next cut.",
+            "needs_product_ref": false
+          },
+          {
+            "t": "8-10s",
+            "visual": "Closer: a clump of grey stalks right against the glowing foliage. Another shadow pass blacks them out. The magenta leaves beside them seem hotter by contrast. keyframe_prompt: 'infrared photograph close shot, grey dead stalks pressed against glowing hot magenta and orange leaves, white-hot fringe, black background, halftone dot screen, heavy grain'. motion_prompt: 'shadow falls over the grey stalks turning them black, magenta leaves glow steadily, slight breeze'. Render: i2v.",
+            "camera": "Static close shot, hard cut",
+            "sound": "Second hit, a semitone higher. Slop drone fragment chopped off. Soft risograph roll foley under the glow.",
+            "type": "Overlay in post, same style and position: 'choose'",
+            "needs_product_ref": false
+          },
+          {
+            "t": "10-12s",
+            "visual": "Wider again. Most of the moor is now black, and only a few grey islands remain. The glowing band is revealed as longer and more liquid than we thought, curving out of frame. keyframe_prompt: 'infrared false colour landscape, mostly pitch black moor, a few small patches of grey scrub remaining, one long winding glowing band of orange red magenta violet foliage curving through, black sky, halftone dots, film grain, negative space'. motion_prompt: 'the remaining grey patches blink to black one by one, the glowing band shimmers with grain, camera holds'. Render: i2v.",
+            "camera": "Static wide, hard cut. Quick-quick rhythm across the three escalation cuts.",
+            "sound": "Two fast hits, one for each grey island that dies. The motif climbs a step.",
+            "type": "Overlay in post on the two hits: 'critique', then 'make it better'",
+            "needs_product_ref": false
+          },
+          {
+            "t": "12-15s",
+            "visual": "THE TURN. Hard cut to top-down: the entire landscape is pure grain-black, and the one surviving river of infrared foliage flows diagonally across the frame as a single liquid halftone band with a white-hot fringe. It is unmistakably the key-art band. The metaphor resolves: what survived the critique is the brand. keyframe_prompt (conditioned on key-art-cover for band shape and gradient): 'top-down aerial infrared photograph, completely black landscape, one single winding river of glowing foliage flowing diagonally, gradient orange to red to magenta to violet, coarse halftone dot screen, soft white-hot edge, heavy film grain, risograph print texture, vast negative space'. motion_prompt: 'very slow liquid drift of the glowing band, foliage shimmers, grain flickers, camera static'. Render: i2v.",
+            "camera": "Locked top-down, held. The money shot gets the longest hold.",
+            "sound": "Half-second of total silence on the cut (slop fully gone), then the three-note motif resolves to its major note over the clean sub pulse.",
+            "type": "none",
+            "needs_product_ref": true
+          },
+          {
+            "t": "15-18.5s",
+            "visual": "The same top-down band keeps drifting, dimmed slightly in post to sit behind the end frame (continuity from the previous shot; extended from the 12-15s clip, no new generation). See end_frame.",
+            "camera": "Static",
+            "sound": "One clean, confident final tone lands on the lockup with no riser. Tape hiss tails out.",
+            "type": "Finishing: end frame composited from key-art-cover (white '36 × fal' lockup, centred, clear space ≥ height of '36'). Below it one Inter line in white: '$4,000 in prizes · Sat 28 Nov · Ramen Space, Dalston'. Hard cut on, no bouncy easing, held ≥2s.",
+            "needs_product_ref": true
+          }
+        ],
+        "sound_plan": "Melodic, restrained underground electronic score. The anchor is a low warm sub-bass pulse with a three-note minor-key synth motif that climbs one step per cut and resolves to a major note at the turn. The antagonist is a detuned, smeary 'slop' drone with tape-hiss texture that thickens through 2-6s. On each hard cut (6s, 8s, 10s, 11s) a crisp percussive hit lands and the drone is chopped off mid-phrase, leaving a few frames of dry silence that build the tension. Key foley: wind as dry noise, risograph roll under the glowing foliage, print crackle throughout. Big silence: a full half-second at 12s before the resolved motif. Ending: one clean tone on the lockup, no riser, no VO.",
+        "end_frame": "Top-down infrared band drifting on grain-black behind a centred white '36 × fal' lockup composited from key-art-cover (lowercase fal, not recoloured, generous clear space). Beneath it is one small Inter line in white: '$4,000 in prizes · Sat 28 Nov · Ramen Space, Dalston'. Held for at least 2 seconds.",
+        "risks": [
+          "Constraint fit: infrared/Aerochrome naturally renders living vegetation hot magenta-red, which matches the brand gradient, so the set is accepted. Tension point: the brand's official art is abstract with no scenes. Mitigation: keep the landscape flat, sparse and mostly black, with heavy halftone and grain, so it reads as a risograph print rather than AI fantasy art. Fallback: crush the blacks in the grade until only the band and a few grey shapes remain.",
+          "Generic AI aesthetic risk: models may add moody sky colour, golden light or glossy foliage. Mitigation: prompt for 'black sky', 'film grain' and 'halftone', and add negatives (no sunset, no glow particles, no lens flare). Grade to #0d0d0d-#151011 blacks in post.",
+          "Shadow-sweep motion (6-12s) may morph or flicker. Fallback: make each beat a hard cut between two states (grey patch present, then gone) and add the blackout as a post wipe or matte, so the model only renders gentle wind.",
+          "Gradient order (orange→red→magenta→violet) may come out muddy or random. Fallback: condition the 12-15s keyframe on key-art-cover and colour-correct the band toward the brand hexes in post.",
+          "Continuity across shots (grain size, black level, halftone scale) may drift. Fallback: apply one unified grain and halftone overlay and one LUT in finishing across every shot.",
+          "Four verb overlays push against minimal-words. They are kept because the brand asks for the loop as kinetic type: single words only, small, on the hits. If the critic flags clutter, drop to 'critique' alone at 8s.",
+          "Assumption: the 15-18.5s beat reuses the tail of the 12-15s clip (an i2v extension or slow-down), not a new generation, so only one near-static shot exists and there is no Ken Burns beat."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c2",
+        "scores": {
+          "idea": 3,
+          "originality": 3,
+          "emotion": 3,
+          "right_brain": 2,
+          "hook": 3,
+          "structure": 4,
+          "format_and_style_fit": 3,
+          "brand_authorship": 4
+        },
+        "evidence": {
+          "idea": "The metaphor (grey growth dies, the brand band survives) is coherent, but it needs the 12-15s top-down reveal to make sense and is hard for a stranger to retell as a story rather than an effect.",
+          "originality": "Infrared Aerochrome foliage is a recognisable photographic reference. However, a moody landscape slowly going dark is close to the generic-AI 'epic landscape' register and carries no ownable situation.",
+          "emotion": "Tension is claimed through the thickening drone and chopped silences (2-12s), but the antagonist is an abstract shadow wiping grey scrub, so there is little at stake to feel tense about.",
+          "right_brain": "The verb overlays 'explore / choose / critique / make it better' (6-12s) spell the meaning out in words, and nothing in the landscape has agency. Change happens to the scrub rather than being done by anyone.",
+          "hook": "The single reed igniting magenta at 0-2s is a deliberate surprise image and moves in the first second, but it could open any infrared art film and is not specific to this brand.",
+          "structure": "Escalating hard cuts at 6, 8, 10 and 11s build to a top-down turn at 12s of 18.5 (~65%), and the film ends on the band-as-river image.",
+          "format_and_style_fit": "The style avoids faces and text-in-frame and suits the brand's grain and dark palette. The shadow-sweep blackouts invite morph and flicker, though there is a sensible post-wipe fallback.",
+          "brand_authorship": "The surviving river conditioned on key-art-cover is the brand band, so the brand arrives as the payoff of the metaphor."
+        },
+        "hard_fails": [],
+        "soft_penalties": [
+          "Four kinetic verb overlays explain the metaphor (rule 28, section 3)"
+        ],
+        "top_fix": "Cut all four verb overlays and give the landscape an agent. For example, the glowing band visibly creeps or grows into each patch as it dies, so the critique reads as an action the band takes rather than as captions.",
+        "weighted_total": 50.0,
+        "pass_threshold": 65,
+        "verdict": "revise"
+      }
+    }
+  ]
+}

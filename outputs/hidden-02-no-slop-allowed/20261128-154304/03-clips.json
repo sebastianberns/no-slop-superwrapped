@@ -1,0 +1,368 @@
+{
+  "storyboard": {
+    "concept": {
+      "id": "c1",
+      "title": "A deadpan 16mm fly-on-the-wall film in a dark ramen kitchen, where bowl after bowl of grey slop goes straight into the bin until one bowl comes out clean enough to hold the brand's hot gradient in its broth.",
+      "logline": "Generating is easy; binning the slop is the job. An observational kitchen film where rejection is the method and the last bowl survives.",
+      "territory": {
+        "format": "16mm_documentary: Grainy 16mm, handheld, natural light, observational framing (no faces in close-up)",
+        "tone": "disgust_played_for_comedy",
+        "structure": "transformation",
+        "emotional_arc": null
+      },
+      "hook": "Mid-wide in a near-black ramen kitchen at night, lit only by a single gas ring burning hot orange-magenta-violet under a steel stockpot. A ladle rises out of the pot holding grey gelatinous slop. It doesn't drip; it slides off in one quivering lump and lands back with a slap. Render: i2v. Keyframe: grainy 16mm, deep black kitchen, one hot coloured flame as the only colour, steel pot, ladle of grey sludge, no people in frame. Motion: ladle lifts, lump slides off and drops, flame flickers.",
+      "rationale": "Brand device: The 'slop cut': a wet, detuned gloop sound slammed off by a steel bin lid into dead silence. It repeats on every rejection and is absent on the final bowl, where the hot orange-to-violet halftone glow arrives in its place.",
+      "detail": {
+        "concept_id": "c1",
+        "constraints": {
+          "style": "16mm_documentary",
+          "emotion": "disgust_played_for_comedy",
+          "narrative_shape": "transformation"
+        },
+        "idea": "A deadpan 16mm fly-on-the-wall film in a dark ramen kitchen, where bowl after bowl of grey slop goes straight into the bin until one bowl comes out clean enough to hold the brand's hot gradient in its broth.",
+        "logline": "Generating is easy; binning the slop is the job. An observational kitchen film where rejection is the method and the last bowl survives.",
+        "brand_device": "The 'slop cut': a wet, detuned gloop sound slammed off by a steel bin lid into dead silence. It repeats on every rejection and is absent on the final bowl, where the hot orange-to-violet halftone glow arrives in its place.",
+        "beats": [
+          {
+            "t": "0-2s",
+            "visual": "Mid-wide in a near-black ramen kitchen at night, lit only by a single gas ring burning hot orange-magenta-violet under a steel stockpot. A ladle rises out of the pot holding grey gelatinous slop. It doesn't drip; it slides off in one quivering lump and lands back with a slap. Render: i2v. Keyframe: grainy 16mm, deep black kitchen, one hot coloured flame as the only colour, steel pot, ladle of grey sludge, no people in frame. Motion: ladle lifts, lump slides off and drops, flame flickers.",
+            "camera": "Handheld 16mm, slight drift, observational, pot framed off-centre with lots of black negative space",
+            "sound": "Room tone, tape hiss, gas hiss. A thick wet SLAP as the lump lands, then a low warm sub-bass pulse starts underneath.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "2-5s",
+            "visual": "A ceramic bowl of the same grey slop is slid along a steel pass into frame. A spoon stands bolt upright in it, then very slowly keels over. Render: i2v. Keyframe: dark steel kitchen pass, single bowl of grey sludge with a spoon standing upright, edge light from the warm flame, 16mm grain, no hands or faces. Motion: bowl slides to a stop, spoon slowly tips and rests on the rim.",
+            "camera": "Handheld, locked-ish at bowl height, deadpan hold, wide enough to keep the whole bowl and pass in context",
+            "sound": "Ceramic scrape on steel. A tiny wet creak as the spoon tips. A sparse, slightly sour two-note melodic motif on a muted Rhodes enters, like a shrug.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "5-9s",
+            "visual": "Montage on a rule: three bowls tipped into a steel bin, one per shot, each matched on the same circular bowl shape and the same tipping direction. Each bowl is less awful than the last: grey sludge, beige paste, cloudy broth with a stray lump. Render: three i2v shots. Keyframe: top-down into a dark steel bin, a bowl tilting over it, contents mid-pour, 16mm grain, warm flame spill as the only colour. Motion: contents slop out and fall, bowl pulls away.",
+            "camera": "Handheld top-down, bowl rim matched in the same frame position across all three cuts (graphic rhyme), quick hard cuts on the beat",
+            "sound": "Each tip: wet gloop, then the 'slop cut' as the bin lid bangs it into half a beat of silence. Crisp percussive hits on each cut, read as explore, choose, critique. The melody climbs one note per bowl.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "9-12s",
+            "visual": "Mid-wide: the stockpot is tipped out into a floor drain in one long grey glug. Cut to a fresh, empty pot on the gas ring. The flame flares a little hotter, orange through magenta to violet, filling the dark. Render: two i2v shots. Keyframe A: steel pot pouring grey liquid into a drain, dark kitchen, 16mm. Keyframe B: clean empty stockpot on a hot gradient-coloured gas flame, deep black around it. Motion: pour; flame swells and steadies.",
+            "camera": "Handheld, a touch closer and calmer than before; the second shot holds still longer",
+            "sound": "A long, gross descending glug down the drain (the biggest laugh beat), then the slop cut. Gas whoosh as the flame swells. Sub-bass sustains.",
+            "type": "none",
+            "needs_product_ref": false
+          },
+          {
+            "t": "12-15s",
+            "visual": "The turn. A single bowl is set down on the pass: clear, glossy broth, still and clean, with a faint wisp of steam. On its surface the reflected light of the flame reads as a liquid band of orange, red, magenta and violet, broken into coarse halftone-like dots by the 16mm grain, with a white-hot fringe. Nothing is binned. Render: i2v. Keyframe: dark kitchen pass, one ceramic bowl of clear amber broth reflecting a flowing orange-to-violet light band, white-hot edge glow, grainy 16mm, vast black negative space. Motion: gentle steam rise, the reflected band drifts slowly across the broth surface.",
+            "camera": "For the first time the handheld settles almost to stillness. The money shot is held for 3 seconds.",
+            "sound": "Half a second of total silence where the slop cut would be. Then the melody resolves in full: warm, simple, four notes over the sub-bass. A soft printer-roll crackle as the reflection appears.",
+            "type": "Overlay at 13.5-15s, small white Unbounded 800 numerals in negative space above the bowl: '$4,000'. Finishing layer only.",
+            "needs_product_ref": false
+          },
+          {
+            "t": "15-19s",
+            "visual": "End frame, built in code from the key art: a grainy near-black ground with the halftone gradient band drifting slowly behind the white '36 × fal' lockup.",
+            "camera": "Static with slow liquid drift of the band and a grain shimmer. Hard cut in from the bowl.",
+            "sound": "One clean, confident final tone landing on the cut to the lockup, with no riser. Tape hiss tails out.",
+            "type": "Finishing: lockup from asset key-art-cover, centred with clear space ≥ the '36' height, lowercase fal, never recoloured. One small Inter line in white below: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'. Held 3s or more.",
+            "needs_product_ref": false
+          }
+        ],
+        "sound_plan": "Music: a minimal underground electronic piece with a low warm sub-bass pulse and a sparse muted Rhodes melody. It starts sour and shrugging, climbs one note with each rejected bowl, and resolves into a warm four-note phrase on the clean bowl. It is melodic, never just a beat bed, and has no EDM drop. Foley carries the comedy and the disgust: the ladle slap, the creak of the spoon tipping, three escalating wet gloops into the bin, and the long descending drain glug. The ownable 'slop cut' is a detuned wet gloop slammed off by a steel bin lid into half a beat of silence, repeated on every rejection. Silence: the big drop comes at 12s, where the slop cut is expected and doesn't arrive. Texture: tape hiss and print crackle throughout to match the grain. Gas hiss and whoosh tie the flame to the gradient. No voiceover; the joke works without words. All cuts land on percussive accents.",
+        "end_frame": "Grainy near-black (#0d0d0d) with a slowly drifting halftone band (#ff7a1a → #ff1f3d → #e0189a → #7b2cf0) and a white-hot fringe. The white '36 × fal' lockup from key-art-cover is centred with generous clear space. Beneath it sits one small white Inter line: 'No Slop Allowed · Sat 28 Nov · Ramen Space, Dalston'. It holds for 3s or more, with no CTA button and no URL.",
+        "risks": [
+          "Constraint fit: 16mm natural-light documentary could drift towards a bright, warm kitchen. Mitigation: every keyframe prompt specifies a near-black night kitchen lit only by the gradient-coloured gas flame, so each frame stays dark with one hot element, as the brand requires. The constraint set was accepted, not rejected, because 16mm grain rhymes with the brand's grain and risograph texture.",
+          "Disgust slop physics (sliding lump, pours, glug) could render as unconvincing liquid. Fallback: favour short clips with the moment of motion near the start, lean on foley to sell the texture, and accept slightly stylised gloop since slop is meant to look wrong. If a pour fails, cut it and keep the matched bowl-tip graphic rhyme with fewer frames.",
+          "The spoon-tipping beat relies on a subtle physical action. Fallback: keep the spoon standing upright in a static deadpan hold. That still lands as a visual gag.",
+          "Hands and faces are excluded by design: bowls slide in and tip from out of frame. If the model adds a hand, crop it or regenerate with 'no people, no hands'.",
+          "The reflected gradient in the broth could read as a glossy 3D blob or a lens flare (both brand don'ts). Mitigation: prompt for a coarse grain-broken reflection, flat light and no flare, and grade it down in finishing. Fallback: render the clean bowl on its own and let the hard cut to the halftone end frame carry the colour payoff.",
+          "Generated frames must contain no text or logos: no labels on pots, no signage. Add 'no text, no writing, no labels' to every keyframe prompt.",
+          "Uniform handheld wobble across independently generated clips risks a stitched-clip feel. Mitigation: use the same lens, grain, flame colour and light direction in every prompt, and settle the camera only at the turn, as a deliberate authored change.",
+          "Assumption: the '$4,000' super over the bowl is the only mid-film type, to meet the brand's 'show $4,000 before the end' while honouring minimal words. The hiring fast-track and the challenge copy are left to the RSVP page rather than crowding a 19s film."
+        ]
+      },
+      "critique": {
+        "stage": "concept",
+        "item_id": "c1",
+        "scores": {
+          "idea": 4,
+          "originality": 4,
+          "emotion": 4,
+          "right_brain": 4,
+          "hook": 4,
+          "structure": 4,
+          "format_and_style_fit": 3,
+          "brand_authorship": 4
+        },
+        "evidence": {
+          "idea": "The idea is easy to retell: bowls of slop get binned until one clean bowl survives. The jokes are visible without performance, in the spoon standing upright and then keeling over (2-5s) and the bin-tip rhyme (5-9s).",
+          "originality": "Setting a fly-on-the-wall 16mm kitchen film in the actual venue (Ramen Space) is a borrowed genre a juror wouldn't expect from a hackathon spot, and it avoids the category's abstract-gradient cliché.",
+          "emotion": "Comic disgust is pushed and escalated through foley: the ladle slap, three worsening gloops, and the long drain glug at 9-12s billed as the biggest laugh beat.",
+          "right_brain": "There is a strong sense of place (the night ramen kitchen), an unfolding story of rejection, and implicit meaning (slop equals bad AI output) with no voiceover. Agency is only implied because the bowls move from off-frame.",
+          "hook": "The 0-2s ladle of quivering grey slop sliding off into the pot is a deliberate surprise/disgust hook that could only open a film called No Slop Allowed at a ramen venue.",
+          "structure": "Escalation runs through three improving bowls and the pot dump. The turn lands at 12s of 19 (~63%) with the withheld slop cut and silence, and the film pays off on an image: the clean broth reflecting the gradient.",
+          "format_and_style_fit": "Hands and faces are excluded, but the film leans heavily on generated liquid physics: the sliding lump, three pours and the drain glug. The handheld 16mm look also risks a stitched-clip feel across 8+ separate clips.",
+          "brand_authorship": "The gas flame carries the brand gradient throughout and becomes the reflection in the surviving bowl, so the brand colour arrives as the payoff rather than as a sticker."
+        },
+        "hard_fails": [],
+        "soft_penalties": [],
+        "top_fix": "Lower the physics risk in 5-12s:\n- Replace the three mid-pour bin shots with matched top-down holds of each bowl at the bin rim, so the cut lands on the tip and the gloop and lid-slam foley carry the dump.\n- Replace the drain pour with a single static shot of the empty, dripping pot.\nThis keeps the comedy in the edit and sound rather than in generated liquid.",
+        "weighted_total": 72.5,
+        "pass_threshold": 65,
+        "verdict": "pass"
+      }
+    },
+    "aspect_ratio": "16:9",
+    "music_brief": "Minimal underground electronic at 96 BPM, about 1.5s per bar. Instrumentation: a low, warm analogue sub-bass pulse, a sparse muted Rhodes, dry tight percussion, constant tape hiss and print crackle. No EDM drop and no riser. 0-2.5s: sub-bass enters on the ladle slap. 2.5s: a sour, shrugging two-note Rhodes motif. 5.5s and 8.5s: each rejection lands on a crisp percussive hit, and the motif climbs one note each time. Every rejection ends with the ownable 'slop cut': a detuned wet gloop slammed off by a steel bin lid into half a beat of dead silence. 11.5s: the expected slop cut is withheld for 0.5s of total silence. The Rhodes then resolves into a warm, simple four-note phrase over the sub-bass, with a soft printer-roll crackle as the reflection appears. 15s: one clean, confident final tone lands on the hard cut to the lockup, and tape hiss tails out to 18.5s. All cuts land on percussive accents.",
+    "shots": [
+      {
+        "id": "c1-s1",
+        "duration_s": 2.5,
+        "purpose": "hook",
+        "render": "i2v",
+        "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. A dented brushed steel stockpot sits off-centre right on a single gas ring flame burning orange to magenta to violet, the only light and the only colour in the frame. A battered steel ladle hangs just above the pot rim, holding one thick quivering lump of dull grey gelatinous slop. Brushed steel surfaces catch thin edge highlights of the flame; everything else falls into deep black negative space filling the left two-thirds of the frame. Mid-wide observational framing at counter height, 16mm lens feel, heavy organic film grain, slightly lifted blacks, matte texture, no lens flare. No people, no hands, no text, no labels.",
+        "motion_prompt": "In the first second, the grey lump slides off the ladle in one piece, without dripping, and drops back into the pot with a heavy wobble. The gas flame flickers. Subtle handheld drift, slow and observational, with no push-in.",
+        "framing": "Mid-wide, pot off-centre right, vast black negative space left",
+        "camera": "Handheld 16mm, slight observational drift",
+        "lighting": "Single gas-flame source from below, orange-magenta-violet, deep black falloff",
+        "palette": [
+          "#151011",
+          "#211015",
+          "#ff7a1a",
+          "#e0189a",
+          "#7b2cf0",
+          "#b7b3b4"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": null,
+        "finishing": "Grade: crush blacks toward #151011, keep flame saturated, add matched 16mm grain plate used on every shot.",
+        "audio": "Room tone, tape hiss, gas hiss. A thick wet SLAP as the lump lands, with the low warm sub-bass pulse starting right underneath it.",
+        "transition_out": "hard cut on percussive accent",
+        "continuity_anchors": [
+          "grainy 16mm documentary film still",
+          "near-black night ramen kitchen",
+          "single gas ring flame burning orange to magenta to violet",
+          "brushed steel surfaces",
+          "no people, no hands, no text, no labels"
+        ]
+      },
+      {
+        "id": "c1-s2",
+        "duration_s": 3.0,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. A long brushed steel kitchen pass runs across the frame at bowl height. On it sits one plain off-white ceramic bowl filled to the brim with dense grey sludge, a steel spoon standing bolt upright in the middle of it. Out of frame to the right, a single gas ring flame burning orange to magenta to violet throws a warm coloured edge light across the bowl rim and the brushed steel surfaces. The rest is deep black negative space. Deadpan, slightly wide composition with the whole bowl and pass in context and the bowl left of centre. 16mm lens feel, heavy organic film grain, matte texture, no lens flare. No people, no hands, no text, no labels.",
+        "motion_prompt": "The bowl slides a short distance along the steel pass and stops. The spoon stays upright for a beat, then very slowly keels over and comes to rest on the rim. The camera holds almost still with faint handheld breathing.",
+        "framing": "Bowl-height mid shot, bowl left of centre, pass running across frame",
+        "camera": "Handheld, near-locked deadpan hold",
+        "lighting": "Warm flame edge light from frame right, deep black elsewhere",
+        "palette": [
+          "#151011",
+          "#211015",
+          "#ff7a1a",
+          "#ff1f3d",
+          "#b7b3b4",
+          "#fef1f4"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": null,
+        "finishing": "Same grade and grain plate as s1.",
+        "audio": "Ceramic scrape on steel. A tiny wet creak as the spoon tips. The sour, shrugging two-note muted Rhodes motif enters. The shot ends on the first 'slop cut': a detuned wet gloop slammed off by a steel bin lid, then half a beat of silence.",
+        "transition_out": "hard cut on the bin-lid slam",
+        "continuity_anchors": [
+          "grainy 16mm documentary film still",
+          "near-black night ramen kitchen",
+          "single gas ring flame burning orange to magenta to violet",
+          "brushed steel surfaces",
+          "plain off-white ceramic bowl",
+          "no people, no hands, no text, no labels"
+        ]
+      },
+      {
+        "id": "c1-s3",
+        "duration_s": 3.0,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. A top-down view straight into a dark open brushed steel bin. A plain off-white ceramic bowl, centred in the frame, is held tilted at the bin rim with its circular rim forming a bold ellipse in the middle of the image. The bowl is full of cloudy beige broth with one stray grey lump, still inside the bowl and not yet poured. Warm spill from a single gas ring flame burning orange to magenta to violet, just out of frame, grazes the brushed steel surfaces and the bowl rim. Everything else is deep black negative space. 16mm lens feel, heavy organic film grain, matte texture, no lens flare. No people, no hands, no text, no labels.",
+        "motion_prompt": "The bowl tilts slowly further toward the bin, and the broth creeps to the lip but does not pour on camera. A light handheld top-down sway. The shot is meant to be cut just as the tip begins.",
+        "framing": "Top-down, bowl rim centred as a bold circle (graphic rhyme with the s5 bowl)",
+        "camera": "Handheld top-down, minimal sway",
+        "lighting": "Warm flame spill from one side, black bin interior",
+        "palette": [
+          "#151011",
+          "#211015",
+          "#ff7a1a",
+          "#e0189a",
+          "#b7b3b4",
+          "#fef1f4"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": null,
+        "finishing": "Same grade and grain plate. Editor cuts on the start of the tip so the dump happens in sound only.",
+        "audio": "A crisp percussive hit on the cut in, and the Rhodes motif climbs one note. On the tip comes an escalating wet gloop off-screen, then the 'slop cut' bin-lid slam into half a beat of silence.",
+        "transition_out": "hard cut on the bin-lid slam",
+        "continuity_anchors": [
+          "grainy 16mm documentary film still",
+          "near-black night ramen kitchen",
+          "single gas ring flame burning orange to magenta to violet",
+          "brushed steel surfaces",
+          "plain off-white ceramic bowl",
+          "no people, no hands, no text, no labels"
+        ]
+      },
+      {
+        "id": "c1-s4",
+        "duration_s": 3.0,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. A dented brushed steel stockpot, emptied, sits centred on a single gas ring flame burning orange to magenta to violet. A few slow strings of grey residue cling to and hang from its rim, and the inside is dark and empty. The flame is the only light and the only colour, licking up the pot's brushed steel surfaces. Calm mid shot, a touch closer than before, with deep black negative space all around. 16mm lens feel, heavy organic film grain, matte texture, no lens flare. No people, no hands, no text, no labels.",
+        "motion_prompt": "A single slow drip of grey residue falls from the pot rim. Then the gas flame swells and flares a little hotter, filling more of the dark with orange, magenta and violet, and steadies. The camera holds almost static, calmer than the earlier shots.",
+        "framing": "Mid shot, pot centred, black all around",
+        "camera": "Near-static, calmer handheld",
+        "lighting": "Gas flame swelling, the only source",
+        "palette": [
+          "#151011",
+          "#211015",
+          "#ff7a1a",
+          "#ff1f3d",
+          "#e0189a",
+          "#7b2cf0",
+          "#b7b3b4"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": null,
+        "finishing": "Same grade and grain plate.",
+        "audio": "Opens on the tail of a long, gross descending glug draining off-screen (the biggest laugh beat), then the final 'slop cut'. A gas whoosh as the flame swells. The sub-bass sustains, and the Rhodes climbs a third note.",
+        "transition_out": "hard cut into silence",
+        "continuity_anchors": [
+          "grainy 16mm documentary film still",
+          "near-black night ramen kitchen",
+          "single gas ring flame burning orange to magenta to violet",
+          "brushed steel surfaces",
+          "no people, no hands, no text, no labels"
+        ]
+      },
+      {
+        "id": "c1-s5",
+        "duration_s": 3.5,
+        "purpose": "payoff",
+        "render": "i2v",
+        "keyframe_prompt": "Grainy 16mm documentary film still. Near-black night ramen kitchen. One plain off-white ceramic bowl sits low-centre on a dark brushed steel kitchen pass, filled with perfectly clear, still, amber broth and a faint wisp of steam. On the broth surface lies a single flowing reflected band of light shading orange to red to magenta to violet, broken into coarse halftone-like dots by heavy film grain, with a soft white-hot fringe where the colour meets the dark. The light comes from a single gas ring flame burning orange to magenta to violet, out of frame. Vast black negative space fills the upper two-thirds of the frame. Still, composed, matte rather than glossy, with no lens flare and no 3D sheen. 16mm lens feel. No people, no hands, no text, no labels.",
+        "motion_prompt": "A gentle wisp of steam rises. The reflected colour band drifts slowly and liquidly across the broth surface, and the grain shimmers. The camera is completely still for the first time.",
+        "framing": "Bowl low-centre, vast negative space above for type",
+        "camera": "Locked off, stillness as the turn",
+        "lighting": "Off-screen flame reflected in the broth, white-hot fringe, deep black",
+        "palette": [
+          "#151011",
+          "#ff7a1a",
+          "#ff1f3d",
+          "#e0189a",
+          "#7b2cf0",
+          "#fef1f4"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": "$4,000",
+        "finishing": "From 1.5s into the shot, set '$4,000' small in white Unbounded 800 in the negative space above the bowl, hard on with no easing, held to the cut. Grade the reflection down to keep it matte and halftone-like. Same grain plate.",
+        "audio": "Half a second of total silence where the slop cut should be. Then the Rhodes resolves into a warm, simple four-note phrase over the sub-bass, with a soft printer-roll crackle as the reflection drifts.",
+        "transition_out": "hard cut on the final tone",
+        "continuity_anchors": [
+          "grainy 16mm documentary film still",
+          "near-black night ramen kitchen",
+          "single gas ring flame burning orange to magenta to violet",
+          "brushed steel surfaces",
+          "plain off-white ceramic bowl",
+          "no people, no hands, no text, no labels"
+        ]
+      },
+      {
+        "id": "c1-s6",
+        "duration_s": 3.5,
+        "purpose": "endcard",
+        "render": "i2v",
+        "keyframe_prompt": "Bold abstract graphic in the style of a risograph club flyer. A grainy near-black ground with visible film grain. A single flowing liquid band of hot gradient, orange to red to magenta to violet, crosses the frame horizontally through the centre, rendered as a coarse halftone dot screen with a soft white-hot fringe where the colour meets the black. Printed, matte texture, no glossy 3D, no lens flare. Generous empty black above and below the band. 16:9 composition. No text, no logos, no letters.",
+        "motion_prompt": "The halftone gradient band drifts slowly and liquidly sideways, with a subtle halftone and grain shimmer. No camera movement.",
+        "framing": "Centred band, clear space for the centred lockup",
+        "camera": "Static",
+        "lighting": "Flat, printed graphic",
+        "palette": [
+          "#151011",
+          "#ff7a1a",
+          "#ff1f3d",
+          "#e0189a",
+          "#7b2cf0",
+          "#fef1f4"
+        ],
+        "reference_asset_ids": [
+          "key-art-cover"
+        ],
+        "overlay_text": "No Slop Allowed · Sat 28 Nov · Dalston",
+        "finishing": "Composite the white '36 × fal' lockup from asset key-art-cover, centred, with clear space at least the height of the '36', lowercase fal, never recoloured or gradient-filled. Below it, set one small white Inter line, 'No Slop Allowed · Sat 28 Nov · Dalston' (7 words, cut from 11 for reading time; the venue name goes to the RSVP page). Hard cut in, hold the full 3.5s, no CTA, no URL, no easing.",
+        "audio": "One clean, confident final tone lands on the hard cut, with no riser. The sub-bass decays, and tape hiss and print crackle tail out.",
+        "transition_out": "end",
+        "continuity_anchors": [
+          "grainy near-black ground with visible film grain",
+          "coarse halftone dot screen with a soft white-hot fringe",
+          "orange to red to magenta to violet"
+        ]
+      }
+    ],
+    "scores": {
+      "concept": 72.5,
+      "keyframes": 53.8
+    },
+    "critique_notes": [
+      "concept verdict: pass",
+      "top fix: Lower the physics risk in 5-12s:\n- Replace the three mid-pour bin shots with matched top-down holds of each bowl at the bin rim, so the cut lands on the tip and the gloop and lid-slam foley carry the dump.\n- Replace the drain pour with a single static shot of the empty, dripping pot.\nThis keeps the comedy in the edit and sound rather than in generated liquid.",
+      "keyframes verdict: revise",
+      "keyframes top fix: Regenerate c1-s3 to spec, because it carries the film's rule. Make it a true top-down view into a dark open steel bin, with the off-white bowl tilted at the rim as a bold centred ellipse. Match the near-black, crushed-shadow grade of s2/s5 and add the orange-magenta-violet flame spill, so the binning reads without sound and the rejection→clean-bowl transformation is legible. Reuse that frame's composition for each bowl in the matched-cut montage."
+    ]
+  },
+  "clips": [
+    {
+      "shot_id": "c1-s1",
+      "uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/clips/c1-s1.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/keyframes/c1-s1.jpg",
+      "duration_s": 2.5
+    },
+    {
+      "shot_id": "c1-s2",
+      "uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/clips/c1-s2.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/keyframes/c1-s2.jpg",
+      "duration_s": 3.0
+    },
+    {
+      "shot_id": "c1-s3",
+      "uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/clips/c1-s3.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/keyframes/c1-s3.jpg",
+      "duration_s": 3.0
+    },
+    {
+      "shot_id": "c1-s4",
+      "uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/clips/c1-s4.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/keyframes/c1-s4.jpg",
+      "duration_s": 3.0
+    },
+    {
+      "shot_id": "c1-s5",
+      "uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/clips/c1-s5.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/keyframes/c1-s5.jpg",
+      "duration_s": 3.5
+    },
+    {
+      "shot_id": "c1-s6",
+      "uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/clips/c1-s6.mp4",
+      "model": "kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/hidden-02-no-slop-allowed/20261128-154304/keyframes/c1-s6.jpg",
+      "duration_s": 3.5
+    }
+  ]
+}

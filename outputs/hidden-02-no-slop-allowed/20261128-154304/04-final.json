@@ -1,0 +1,150 @@
+{
+  "path": "outputs/hidden-02-no-slop-allowed/20261128-154304/final.mp4",
+  "duration_s": 17.972,
+  "storyboard_title": "A deadpan 16mm fly-on-the-wall film in a dark ramen kitchen, where bowl after bowl of grey slop goes straight into the bin until one bowl comes out clean enough to hold the brand's hot gradient in its broth.",
+  "contact_sheet": "outputs/hidden-02-no-slop-allowed/20261128-154304/contact_sheet.jpg",
+  "critique": {
+    "stage": "final",
+    "item_id": "c1",
+    "scores": {
+      "craft": 3,
+      "emotional_payoff": 2,
+      "rewatchability": 2,
+      "edit_rhythm": 3,
+      "sound_design": 1,
+      "artefact_free": 3,
+      "first_3s": 2,
+      "type_and_end_frame": 2
+    },
+    "evidence": {
+      "craft": "Cinematography and production design hold together well: one dark steel kitchen with consistent low-key light and the blue-purple flame carried through s1-s5. But no single axis reaches award level yet, because the 16mm grain plate, the black crush and the whole designed sound layer are not applied.",
+      "emotional_payoff": "The turn at s5 (~12s) is visible: murky grey slop gives way to clear amber broth with a drifting colour reflection. But the '$4,000' super and the withheld slop-cut silence are both missing, so the rejected-then-accepted logic, and the warm resolve it should trigger, is not yet felt.",
+      "rewatchability": "The planned rewatch moments are the escalating gloop/bin-lid gags in s2-s4 and the withheld cut at 11.5s, and they exist only in the sound design, which is absent. Picture alone (a bowl tipping on a burner in s3, a dripping pot in s4) gives no moment worth showing someone.",
+      "edit_rhythm": "Every cut lands on a beat of the track, and the cut into s5 hits the drop at 12.0s after 0.5s of silence. However, s1-s4 run at near-uniform 2.2-3.8s lengths, and the money shot s5 is held only 2.2s before the endcard, so quick→hold→quick never really happens.",
+      "sound_design": "The delivered audio is only a licensed iTunes preview ('Camelblues', 80.7 BPM, not the briefed 96 BPM score). It has no ladle slap, no gloop or bin-lid slop cut, no gas whoosh and no printer crackle, so the ownable sound device and the sound-led humour the concept depends on are entirely missing.",
+      "artefact_free": "Shots are consistent in grade and lens with no obvious morphing. In s3, though, the bowl sits inside the burner frame and tips steeply while its liquid stays oddly level and unspilled, and the pot drips in s4 read frozen. Both are mild physics-wrongness risks.",
+      "first_3s": "The first four frames (0-2s) of s1 are near-identical: a ladle hangs over a pot with no visible lump landing. Without the planned wet slap and sub-bass hit, the opener reads as a still and as a generic kitchen that could belong to any brand.",
+      "type_and_end_frame": "The s6 endcard is held a good 3.7s, but it shows only the gradient wave band on textured grey. The '36 × fal' lockup and the event line are not composited, and the '$4,000' super in s5 is missing, so the brand is not yet recognisable."
+    },
+    "hard_fails": [],
+    "soft_penalties": [
+      "Static opener: s1 shows no visible change in the first second, against rule 5.",
+      "The licensed preview track stands in for the briefed score, which is also a rights risk for the delivered cut."
+    ],
+    "top_fix": "Replace the iTunes preview with the briefed 96 BPM score and lay the designed foley. Put the wet SLAP plus sub-bass hit on the ladle in s1. End each rejection in s2, s3 and s4 with the escalating detuned gloop slammed off by the steel bin lid into half a beat of silence, keeping the s3 dump in sound only. Withhold the slop cut for 0.5s of total silence at 11.5s before the warm four-note Rhodes resolve under the s5 reflection. Re-time the cuts to the new score's accents. The concept's hook, humour, ownable device and turn all live in this sound layer, and right now none of it exists.",
+    "weighted_total": 31.2,
+    "pass_threshold": 72,
+    "verdict": "revise"
+  },
+  "music": {
+    "source": "itunes preview",
+    "query": "Mndsgn Camelblues",
+    "artist": "Mndsgn",
+    "title": "Camelblues",
+    "path": "outputs/hidden-02-no-slop-allowed/20261128-154304/music/897702790.m4a",
+    "score": 2.843,
+    "tempo_bpm": 80.7,
+    "melodic": 0.88,
+    "section": {
+      "start": 6.269,
+      "end": 24.242,
+      "length": 17.972
+    },
+    "drop": 12.005,
+    "silence_before_drop": [
+      11.505,
+      12.005
+    ],
+    "beats": [
+      0.0,
+      0.743,
+      1.486,
+      2.206,
+      2.995,
+      3.762,
+      4.505,
+      5.271,
+      5.991,
+      6.803,
+      7.5,
+      8.22,
+      8.986,
+      9.776,
+      10.495,
+      11.238,
+      12.005,
+      12.794,
+      13.491,
+      14.234,
+      15.0,
+      15.743,
+      16.486,
+      17.252,
+      17.972
+    ],
+    "bars": [
+      0.0,
+      2.995,
+      5.991,
+      8.986,
+      12.005,
+      15.0,
+      17.972
+    ],
+    "cuts": [
+      2.206,
+      5.271,
+      8.22,
+      12.005,
+      14.234
+    ],
+    "beat_period": 0.743,
+    "candidates": [
+      {
+        "query": "Mndsgn Camelblues",
+        "artist": "Mndsgn",
+        "title": "Camelblues",
+        "score": 2.843,
+        "tempo_bpm": 80.7,
+        "melodic": 0.88,
+        "error": null
+      },
+      {
+        "query": "Boards of Canada Roygbiv",
+        "artist": "Boards of Canada",
+        "title": "Roygbiv",
+        "score": 2.682,
+        "tempo_bpm": 83.4,
+        "melodic": 0.85,
+        "error": null
+      },
+      {
+        "query": "Nicolas Jaar Too Many Kids Finding Rain in the Dust",
+        "artist": "Nicolas Jaar",
+        "title": "Too Many Kids Finding Rain In the Dust",
+        "score": 2.22,
+        "tempo_bpm": 107.7,
+        "melodic": 0.9,
+        "error": null
+      },
+      {
+        "query": "Mount Kimbie Carbonated",
+        "artist": "Mount Kimbie",
+        "title": "Carbonated",
+        "score": 1.724,
+        "tempo_bpm": 107.7,
+        "melodic": 0.32,
+        "error": null
+      },
+      {
+        "query": "Floating Points Vacuum Boogie",
+        "artist": "Floating Points",
+        "title": "Vacuum Boogie",
+        "score": null,
+        "tempo_bpm": null,
+        "melodic": null,
+        "error": "operands could not be broadcast together with shapes (58,) (57,) "
+      }
+    ]
+  }
+}
