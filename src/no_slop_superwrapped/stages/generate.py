@@ -13,6 +13,8 @@ Video models render whole seconds (min 3s); assemble trims each clip to duration
 
 from __future__ import annotations
 
+import hashlib
+import json
 import math
 import os
 import subprocess
@@ -38,10 +40,33 @@ KLEIN_SIZES = {"16:9": "landscape_16_9", "9:16": "portrait_16_9", "1:1": "square
 class _RefUploads:
     """Upload each brand reference image to fal once, on first use."""
 
-    def __init__(self, enhanced: EnhancedBrief):
-        self.assets = {a.id: a for a in enhanced.assets}
+    RASTER = {".png", ".jpg", ".jpeg"}
+
+    def __init__(self, enhanced: EnhancedBrief, ctx: RunContext | None = None):
+        self.assets = {a.id: a for a in enhanced.assets if a.kind != "video"}
+        self.ctx = ctx
         self.urls: dict[str, str] = {}
         self.lock = threading.Lock()
+
+    def _fetch(self, asset_id: str, url: str) -> Path | None:
+        import httpx
+
+        suffix = Path(url.split("?")[0]).suffix.lower() or ".img"
+        dest = (self.ctx.artifact("refs") if self.ctx else Path("refs")) / f"{asset_id}-src{suffix}"
+        try:
+            r = httpx.get(url, headers={"User-Agent": "Mozilla/5.0"}, follow_redirects=True, timeout=30)
+            r.raise_for_status()
+        except httpx.HTTPError:
+            return None
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(r.content)
+        return dest
+
+    def _raster(self, asset_id: str, path: Path) -> Path | None:
+        if path.suffix.lower() in self.RASTER:
+            return path
+        base = self.ctx.artifact("refs") if self.ctx else path.parent / "_raster"
+        return _to_png(path, base / f"{asset_id}.png")
 
     def url(self, asset_id: str) -> str | None:
         a = self.assets.get(asset_id)
@@ -50,24 +75,44 @@ class _RefUploads:
         with self.lock:
             if asset_id not in self.urls:
                 if a.local_path and Path(a.local_path).is_file():
-                    self.urls[asset_id] = fal.upload(a.local_path)
+                    src = Path(a.local_path)
                 elif a.uri.startswith("http"):
-                    self.urls[asset_id] = a.uri
+                    # brand-extract keeps media remote; fetch once (brand sites often block
+                    # hotlinking from model servers), then rasterise and upload like a file
+                    src = self._fetch(asset_id, a.uri)
                 else:
+                    src = None
+                path = self._raster(asset_id, src) if src else None
+                if path is None:
                     return None
+                self.urls[asset_id] = fal.upload(path)
             return self.urls[asset_id]
+
+
+def prewarm(board: Storyboard, enhanced: EnhancedBrief, ctx: RunContext) -> None:
+    """Render a storyboard's keyframes as soon as ideation finishes it (called from the CLI
+    while the other storyboard is still being written). run() reuses them from the cache."""
+    _keyframes([board], _RefUploads(enhanced, ctx), ctx)
+
+
+def _to_png(src: Path, dest: Path) -> Path | None:
+    """Image models only take raster images: render SVG (ffmpeg's librsvg decoder) and
+    convert WebP/AVIF/GIF to PNG. Returns None if ffmpeg can't read it."""
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    vf = "scale='if(gt(iw,1536),1536,iw)':-2"
+    if src.suffix.lower() == ".svg":
+        vf = "scale=1024:-2"  # vector: render at a usable size
+    proc = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-frames:v", "1",
+                           "-vf", vf, str(dest)], capture_output=True, text=True)
+    return dest if proc.returncode == 0 and dest.exists() else None
 
 
 def run(boards: StoryboardSet, ctx: RunContext) -> ClipSet:
     if ctx.dry_run:
         return _dummy(boards.chosen, ctx)
 
-    refs = _RefUploads(boards.enhanced)
     candidates = boards.storyboards[:CANDIDATES]
-    jobs = [(b, s) for b in candidates for s in b.shots]
-    with ThreadPoolExecutor(max_workers=min(len(jobs), 12)) as pool:
-        urls = list(pool.map(lambda bs: _keyframe(bs[1], bs[0], refs, ctx), jobs))
-    keyframes = {s.id: u for (_, s), u in zip(jobs, urls)}
+    keyframes = _keyframes(candidates, _RefUploads(boards.enhanced, ctx), ctx)
 
     board = _pick(candidates, keyframes, ctx)
     with ThreadPoolExecutor(max_workers=len(board.shots)) as pool:
@@ -75,28 +120,73 @@ def run(boards: StoryboardSet, ctx: RunContext) -> ClipSet:
     return ClipSet(storyboard=board, clips=clips)
 
 
+def _keyframes(boards: list[Storyboard], refs: _RefUploads, ctx: RunContext) -> dict[str, str]:
+    """Keyframe URL per shot id, rendering in parallel only what isn't cached already."""
+    jobs = [(b, s) for b in boards for s in b.shots]
+    cached = {s.id: u for b, s in jobs if (u := _cache_get(ctx, s, b))}
+    todo = [(b, s) for b, s in jobs if s.id not in cached]
+    if todo:
+        with ThreadPoolExecutor(max_workers=min(len(todo), 12)) as pool:
+            urls = list(pool.map(lambda bs: _keyframe(bs[1], bs[0], refs, ctx), todo))
+        cached.update({s.id: u for (_, s), u in zip(todo, urls)})
+    return cached
+
+
+_cache_lock = threading.Lock()
+
+
+def _cache_key(shot: Shot, board: Storyboard) -> str:
+    raw = json.dumps([shot.keyframe_prompt, shot.reference_asset_ids, board.aspect_ratio,
+                      IMAGE_MODEL, REF_IMAGE_MODEL])
+    return hashlib.sha256(raw.encode()).hexdigest()[:16]
+
+
+def _cache_get(ctx: RunContext, shot: Shot, board: Storyboard) -> str | None:
+    index = ctx.artifact("keyframes/index.json")
+    with _cache_lock:
+        data = json.loads(index.read_text()) if index.exists() else {}
+    hit = data.get(shot.id)
+    if hit and hit["key"] == _cache_key(shot, board) and ctx.artifact(f"keyframes/{shot.id}.jpg").exists():
+        return hit["url"]
+    return None
+
+
+def _cache_put(ctx: RunContext, shot: Shot, board: Storyboard, url: str) -> None:
+    index = ctx.artifact("keyframes/index.json")
+    with _cache_lock:
+        data = json.loads(index.read_text()) if index.exists() else {}
+        data[shot.id] = {"key": _cache_key(shot, board), "url": url}
+        index.parent.mkdir(parents=True, exist_ok=True)
+        index.write_text(json.dumps(data, indent=2))
+
+
 def _keyframe(shot: Shot, board: Storyboard, refs: _RefUploads, ctx: RunContext) -> str:
     with ctx.tracer.step("generate.keyframe", inputs={"shot": shot.id,
                                                       "refs": shot.reference_asset_ids}) as step:
         ref_urls = [u for a in shot.reference_asset_ids[:10] if (u := refs.url(a))]
+        img = None
         if ref_urls:
             prompt = (f"{shot.keyframe_prompt}\n\nThe reference images show the real brand "
                       f"product/logo: reproduce its shape, controls, colours and markings exactly.")
-            img = fal.run(REF_IMAGE_MODEL, {"prompt": prompt, "image_urls": ref_urls,
-                                            "image_size": KLEIN_SIZES[board.aspect_ratio]})
-        else:
+            try:
+                img = fal.run(REF_IMAGE_MODEL, {"prompt": prompt, "image_urls": ref_urls,
+                                                "image_size": KLEIN_SIZES[board.aspect_ratio]})
+            except Exception as e:  # a bad reference shouldn't kill the run: render without
+                step.error = f"reference render failed, fell back to text-to-image: {e}"[:500]
+                ref_urls = []
+        if img is None:
             img = fal.run(IMAGE_MODEL, {"prompt": shot.keyframe_prompt,
                                         "aspect_ratio": board.aspect_ratio, "resolution": "1k"})
         url = img["images"][0]["url"]
         fal.download(url, ctx.artifact(f"keyframes/{shot.id}.jpg"))
+        _cache_put(ctx, shot, board, url)
         step.outputs = {"url": url, "model": REF_IMAGE_MODEL if ref_urls else IMAGE_MODEL}
         return url
 
 
 def _pick(candidates: list[Storyboard], keyframes: dict[str, str], ctx: RunContext) -> Storyboard:
     """whats-good keyframes stage: critique each candidate's keyframes, render the best."""
-    results = []
-    for b in candidates:
+    def critique_one(b: Storyboard) -> dict:
         with ctx.tracer.step("generate.critique_keyframes", inputs={"concept": b.concept.id}) as step:
             material = (
                 "Keyframes are attached in shot order: "
@@ -111,8 +201,11 @@ def _pick(candidates: list[Storyboard], keyframes: dict[str, str], ctx: RunConte
             result = whatsgood.score("keyframes", cr) if cr else {
                 "weighted_total": 0.0, "verdict": "reject", "top_fix": "no critique returned"}
             result["concept_id"] = b.concept.id
-            results.append(result)
             step.outputs = result
+            return result
+
+    with ThreadPoolExecutor(max_workers=len(candidates)) as pool:
+        results = list(pool.map(critique_one, candidates))
     best = whatsgood.rank(results)[0]
     board = next(b for b in candidates if b.concept.id == best["concept_id"])
     return board.model_copy(update={

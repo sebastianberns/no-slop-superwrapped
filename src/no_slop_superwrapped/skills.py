@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, TypeVar
@@ -102,7 +103,7 @@ class LocalSkillError(RuntimeError):
 
 
 def run_local(prompt: str, schema: type[T], *, workdir: Path,
-              allowed_tools: list[str] | None = None) -> T:
+              allowed_tools: list[str] | None = None, timeout_s: int | None = None) -> T:
     """Run a task with headless Claude Code (`claude -p`) in the repo, so it can use project
     skills and real tools. Returns a validated `schema` instance.
 
@@ -122,8 +123,8 @@ def run_local(prompt: str, schema: type[T], *, workdir: Path,
            "--allowedTools", *tools, "--add-dir", str(workdir)]
     if LOCAL_MODEL:
         cmd += ["--model", LOCAL_MODEL]
-    proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True,
-                          timeout=LOCAL_TIMEOUT_S, stdin=subprocess.DEVNULL)
+    proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, env=_env_with_python(),
+                          timeout=timeout_s or LOCAL_TIMEOUT_S, stdin=subprocess.DEVNULL)
     try:
         result = json.loads(proc.stdout)
     except json.JSONDecodeError:
@@ -140,3 +141,19 @@ def run_local(prompt: str, schema: type[T], *, workdir: Path,
     if result.get("is_error") or output is None:
         raise LocalSkillError(f"claude -p returned no structured output: {meta}")
     return schema.model_validate(output)
+
+
+def _env_with_python() -> dict[str, str]:
+    """Skills call `python3`; make sure it resolves to this project's interpreter (stdlib
+    scripts) even when the system python3 is a broken shim (e.g. asdf with no version)."""
+    import tempfile
+
+    shim_dir = Path(tempfile.gettempdir()) / "noslop-python-shim"
+    shim_dir.mkdir(exist_ok=True)
+    for name in ("python3", "python"):
+        link = shim_dir / name
+        if not link.exists():
+            link.symlink_to(sys.executable)
+    env = dict(os.environ)
+    env["PATH"] = f"{shim_dir}{os.pathsep}{env.get('PATH', '')}"
+    return env

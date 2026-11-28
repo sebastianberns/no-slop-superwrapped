@@ -34,3 +34,15 @@ def test_resume_keeps_seed(tmp_path):
                                  "--run-dir", str(run_dir)])
     assert result.exit_code == 0, result.output
     assert json.loads((run_dir / "traces.json").read_text())["seed"] == 42
+
+
+def test_run_all_runs_briefs_in_parallel(tmp_path, monkeypatch):
+    import shutil
+    monkeypatch.chdir(tmp_path)
+    for b in ("01-ep-133.md", "02-nike.md"):
+        (tmp_path / "briefs").mkdir(exist_ok=True)
+        shutil.copy(ROOT / "briefs" / b, tmp_path / "briefs" / b)
+    result = runner.invoke(app, ["run-all", "briefs", "--dry-run"])
+    assert result.exit_code == 0, result.output
+    finals = list(tmp_path.glob("outputs/*/*/final.mp4"))
+    assert {f.parts[-3] for f in finals} == {"01-ep-133", "02-nike"}
