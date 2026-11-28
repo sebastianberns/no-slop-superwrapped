@@ -1,0 +1,264 @@
+{
+  "storyboard": {
+    "concept": {
+      "id": "c6",
+      "title": "Crumbs to a Feast",
+      "logline": "Claymation. Two clay people chat across a tiny table while three wobbly clay crumbs sit on the cream laptop beside them, plainly not enough to be notes. Then the crumbs swell and roll out into a long cream clay ribbon that spills joyfully across the table, and the two people never stop talking.",
+      "territory": {
+        "format": "stop-motion / claymation",
+        "tone": "playful",
+        "structure": "transformation (before → after)",
+        "emotional_arc": "tension → release"
+      },
+      "hook": "0-1.5s: a stop-motion clay set with a cream clay tabletop and a cream clay laptop with its lid closed flat. On the lid sit three tiny dark-brown clay crumbs. A little green clay mug sits beside them. Two chunky clay figures chat at the table edge. Overlay, dark: '2 people. 0 bots.'",
+      "rationale": "Claymation makes 'small becoming full' tactile and funny. Before and after are one physical transformation, crumbs into a feast. Tension comes from the crumbs wobbling in shot 2 as if about to roll away, which is the anxiety of thin notes. Release comes when they puff up and unroll in shot 3. The figures chatting throughout shows presence without any stressed-worker cliché. The granola-crumb wordplay is ownable to this brand alone.\nPayoff: Shot 5: a wide shot of the whole clay table. A long cream clay ribbon is draped off the edge and pooling on the floor with a green clay tab at its end, and the two figures are still chatting, unbothered. Overlay: dark 'you made crumbs.' then lighter 'granola made the meal.' and the wordmark.\nProduct role: The three dark crumbs are the user's sparse fragments, with overlay labels 'pricing??', 'Dan, 2 eng' and 'ship fri'. They are the 'before'. The 'after' is the cream ribbon, lighter in colour and much bigger, rolling out from them: Granola's full structured notes, with lighter overlay lines ('Decision: ship Friday. Owner: Dan.'). Two-tone dark-crumb/cream-ribbon is the product's two-inks distinction in clay. The opening counter and the undisturbed figures land the no-bot truth.\nRisks: AI 'claymation' can drift into glossy 3D render; prompt 'handmade plasticine, visible thumbprints, stepped stop-motion frame rate, matte'.; Clay ribbon unrolling may morph unpredictably; keep it a single unfurl in one direction in one clip.; Clay figures' mouths may warp when 'talking'; use simple head bobs and body tilts instead of lip motion.; The tiny crumbs may vanish or multiply between shots; frame them large in shots 1-2 and let the ribbon take over after."
+    },
+    "aspect_ratio": "9:16",
+    "music_brief": "Playful handmade chamber pop at 104 BPM: dry pizzicato strings, wooden marimba, a soft felt-piano bass and brushed snare. s1: light pizzicato pulse under room tone and the murmur of two people chatting. s2: music thins to a single hesitant marimba note repeating while the crumbs wobble, creating tension. s3: on the first frame of the unroll, the full arrangement lands warmly with a rising marimba run that follows the ribbon. s4: it settles into a bouncy groove. s5: the groove resolves on a cadence as the overlay lands. s6: one closing marimba tap and a soft clay 'pat', then silence. It must work with sound off; nothing narrative depends on the audio.",
+    "shots": [
+      {
+        "id": "c6-s1",
+        "duration_s": 2.5,
+        "purpose": "hook",
+        "render": "i2v",
+        "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. A cream clay tabletop fills the lower half of frame against a warm oatmeal felt backdrop. On the table sits a closed cream clay laptop with its lid shut flat, and on the lid rest three tiny dark-brown clay crumbs, lumpy and uneven, clearly visible. A small green clay mug sits beside the laptop. Behind the table, two chunky clay figures sit facing each other mid-conversation: one terracotta clay figure in a mustard clay sweater and one slate-blue clay figure in a charcoal clay sweater. Both have simple dot eyes and no mouths, and their stubby arms are raised mid-gesture. Soft warm key light from upper left, gentle soft shadows, slightly high three-quarter angle, 50mm macro lens, shallow depth of field. Palette is cream, oatmeal, dark brown, terracotta, slate blue and one green accent. No text, no logos, no screens.",
+        "motion_prompt": "Stepped stop-motion frame rate at 12fps. The two clay figures chat with small head bobs and body tilts toward each other, and the terracotta figure waves a stubby arm. No lip movement. The three crumbs stay still. The camera makes a very slow push-in toward the laptop lid.",
+        "framing": "Medium-wide of the whole tabletop with figures behind. The laptop and crumbs sit in the lower-centre third.",
+        "camera": "slow push-in",
+        "lighting": "Soft warm key from upper left, gentle fill, matte surfaces, no specular gloss",
+        "palette": [
+          "#F3EBDD",
+          "#D9CBB4",
+          "#3B2A1E",
+          "#C4673F",
+          "#5C7A99",
+          "#4F8A3C"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": "2 people. 0 bots.",
+        "audio": "Warm room tone, muffled friendly murmur of two voices chatting (unintelligible), light pizzicato pulse begins",
+        "transition_out": "cut",
+        "continuity_anchors": [
+          "handmade matte plasticine claymation, visible thumbprints",
+          "cream clay tabletop",
+          "warm oatmeal felt backdrop",
+          "closed cream clay laptop",
+          "three tiny dark-brown clay crumbs",
+          "small green clay mug",
+          "terracotta clay figure in a mustard clay sweater",
+          "slate-blue clay figure in a charcoal clay sweater"
+        ]
+      },
+      {
+        "id": "c6-s2",
+        "duration_s": 3.0,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Low macro close-up on the lid of a closed cream clay laptop resting on a cream clay tabletop. On the lid sit three tiny dark-brown clay crumbs, lumpy and uneven, spaced apart and framed large in the centre of frame, one of them perched near the lid's front edge. A small green clay mug sits soft-focus at the right edge of frame. In the deep background, out of focus, are the blurred shapes of a terracotta clay figure in a mustard clay sweater and a slate-blue clay figure in a charcoal clay sweater against a warm oatmeal felt backdrop. Soft warm key light from upper left, crisp small shadows under each crumb, 100mm macro lens, very shallow depth of field. Palette is cream, oatmeal, dark brown and one green accent. No text, no logos, no screens.",
+        "motion_prompt": "Stepped stop-motion frame rate at 12fps. The three dark-brown crumbs wobble and rock nervously in place, and the one near the edge tips toward the drop as if about to roll off, then rocks back. The background figures bob gently out of focus. The camera is locked-off.",
+        "framing": "Macro close-up, crumbs large and central",
+        "camera": "locked-off",
+        "lighting": "Soft warm key from upper left, small crisp contact shadows, matte clay",
+        "palette": [
+          "#F3EBDD",
+          "#D9CBB4",
+          "#3B2A1E",
+          "#4F8A3C"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": "pricing?? · Dan, 2 eng · ship fri",
+        "audio": "Music thins to one hesitant repeating marimba note. Tiny clay tick-tick sounds as the crumbs rock.",
+        "transition_out": "cut",
+        "continuity_anchors": [
+          "handmade matte plasticine claymation, visible thumbprints",
+          "cream clay tabletop",
+          "warm oatmeal felt backdrop",
+          "closed cream clay laptop",
+          "three tiny dark-brown clay crumbs",
+          "small green clay mug",
+          "terracotta clay figure in a mustard clay sweater",
+          "slate-blue clay figure in a charcoal clay sweater"
+        ]
+      },
+      {
+        "id": "c6-s3",
+        "duration_s": 4.0,
+        "purpose": "product",
+        "render": "i2v",
+        "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Close-up from a low three-quarter angle on the lid of a closed cream clay laptop on a cream clay tabletop. On the lid sits a fat, tightly rolled coil of long cream clay ribbon, like a rolled-up scroll, with three tiny dark-brown clay crumbs pressed into its outer loose end. The loose end points toward the camera and the front edge of the laptop. A small green clay mug sits to the right. The background is a warm oatmeal felt backdrop with soft out-of-focus clay figures. Soft warm key light from upper left, gentle shadows, 85mm macro lens, shallow depth of field. Palette is cream, oatmeal, dark brown and one green accent. No text, no logos, no screens.",
+        "motion_prompt": "Stepped stop-motion frame rate at 12fps. The cream clay coil unrolls in one single direction toward the camera, flattening into a long cream clay ribbon that slides off the front of the laptop and runs across the tabletop. The three dark crumbs ride along on the leading end. It is one continuous unfurl with no morphing. The camera makes a slow dolly back to follow the ribbon's growth.",
+        "framing": "Close-up opening to medium as the ribbon extends toward the lens",
+        "camera": "slow dolly back",
+        "lighting": "Soft warm key from upper left, matte clay, soft shadow under the unrolling ribbon",
+        "palette": [
+          "#F3EBDD",
+          "#D9CBB4",
+          "#3B2A1E",
+          "#4F8A3C"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": "Decision: ship Friday. Owner: Dan.",
+        "audio": "Full arrangement lands with a rising marimba run. A soft squishy clay roll sound follows the ribbon.",
+        "transition_out": "cut",
+        "continuity_anchors": [
+          "handmade matte plasticine claymation, visible thumbprints",
+          "cream clay tabletop",
+          "warm oatmeal felt backdrop",
+          "closed cream clay laptop",
+          "three tiny dark-brown clay crumbs",
+          "small green clay mug",
+          "long cream clay ribbon"
+        ]
+      },
+      {
+        "id": "c6-s4",
+        "duration_s": 3.0,
+        "purpose": "build",
+        "render": "i2v",
+        "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Medium shot at table height of two chunky clay figures sitting at a cream clay tabletop, facing each other mid-conversation: a terracotta clay figure in a mustard clay sweater on the left and a slate-blue clay figure in a charcoal clay sweater on the right. Both have simple dot eyes and no mouths. Between them in the foreground, a long cream clay ribbon snakes across the tabletop in loose loops, and a small green clay mug sits near the slate-blue figure. The background is a warm oatmeal felt backdrop. Soft warm key light from upper left, gentle shadows, 50mm lens, moderate depth of field. Palette is cream, oatmeal, terracotta, mustard, slate blue and one green accent. No text, no logos, no screens.",
+        "motion_prompt": "Stepped stop-motion frame rate at 12fps. The figures keep chatting with head bobs and body tilts, ignoring the ribbon. The slate-blue figure lifts the green mug slightly with a stubby arm and sets it down. No lip movement. The cream ribbon nudges a little further across the foreground. The camera makes a slow orbit a few degrees to the right.",
+        "framing": "Medium two-shot at table height, ribbon loops in the foreground",
+        "camera": "slow orbit right",
+        "lighting": "Soft warm key from upper left, gentle fill, matte clay",
+        "palette": [
+          "#F3EBDD",
+          "#D9CBB4",
+          "#C4673F",
+          "#D9A441",
+          "#5C7A99",
+          "#4F8A3C"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": "nobody joined the call.",
+        "audio": "Bouncy groove continues with the friendly two-voice murmur and a soft clay clink of the mug",
+        "transition_out": "cut",
+        "continuity_anchors": [
+          "handmade matte plasticine claymation, visible thumbprints",
+          "cream clay tabletop",
+          "warm oatmeal felt backdrop",
+          "small green clay mug",
+          "terracotta clay figure in a mustard clay sweater",
+          "slate-blue clay figure in a charcoal clay sweater",
+          "long cream clay ribbon"
+        ]
+      },
+      {
+        "id": "c6-s5",
+        "duration_s": 4.5,
+        "purpose": "payoff",
+        "render": "i2v",
+        "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Wide shot of the whole miniature scene. A cream clay tabletop on stubby clay legs sits in the upper half of frame, with a closed cream clay laptop and a small green clay mug on it. A long cream clay ribbon runs from the laptop across the table, drapes over the front edge and pools in generous loose folds on a pale oatmeal clay floor in the lower half of frame, ending in a small green clay tab. Two chunky clay figures, a terracotta clay figure in a mustard clay sweater and a slate-blue clay figure in a charcoal clay sweater, sit at the table chatting, unbothered. The background is a warm oatmeal felt backdrop. Soft warm key light from upper left, gentle long shadows, 35mm lens, deep depth of field, slightly high angle. Palette is cream, oatmeal, terracotta, slate blue and one green accent. No text, no logos, no screens.",
+        "motion_prompt": "Stepped stop-motion frame rate at 12fps. The two figures keep chatting with small head bobs and tilts. The last fold of cream ribbon settles onto the floor pile with a tiny flop. The camera makes a slow tilt down from the table to the pooled ribbon and green tab.",
+        "framing": "Wide, full set. The ribbon's pool and green tab dominate the lower half.",
+        "camera": "slow tilt down",
+        "lighting": "Soft warm key from upper left, gentle long shadows, matte clay",
+        "palette": [
+          "#F3EBDD",
+          "#D9CBB4",
+          "#3B2A1E",
+          "#C4673F",
+          "#5C7A99",
+          "#4F8A3C"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": "you made crumbs. granola made the meal.",
+        "audio": "Groove resolves on a warm cadence. A soft clay flop as the ribbon settles, with the murmur of chat continuing.",
+        "transition_out": "cut",
+        "continuity_anchors": [
+          "handmade matte plasticine claymation, visible thumbprints",
+          "cream clay tabletop",
+          "warm oatmeal felt backdrop",
+          "closed cream clay laptop",
+          "small green clay mug",
+          "terracotta clay figure in a mustard clay sweater",
+          "slate-blue clay figure in a charcoal clay sweater",
+          "long cream clay ribbon",
+          "small green clay tab"
+        ]
+      },
+      {
+        "id": "c6-s6",
+        "duration_s": 2.0,
+        "purpose": "endcard",
+        "render": "image_kenburns",
+        "keyframe_prompt": "Handmade matte plasticine claymation, visible thumbprints, stop-motion miniature set, vertical 9:16 composition. Top-down macro close-up of the end of a long cream clay ribbon lying in soft folds on a pale oatmeal clay floor, finished with a small green clay tab. The ribbon and tab sit in the lower third, leaving wide calm empty cream space in the upper two thirds. Soft warm key light from upper left, gentle soft shadows in the folds, 100mm macro lens, even focus. Palette is cream, oatmeal and one green accent. No text, no logos.",
+        "motion_prompt": "Near-static. A very slow push-in toward the green clay tab.",
+        "framing": "Top-down macro, generous negative space above for the wordmark",
+        "camera": "very slow push-in",
+        "lighting": "Soft warm key from upper left, matte clay, soft fold shadows",
+        "palette": [
+          "#F3EBDD",
+          "#D9CBB4",
+          "#4F8A3C"
+        ],
+        "reference_asset_ids": [],
+        "overlay_text": "granola",
+        "audio": "A single closing marimba tap and a soft clay pat, then silence",
+        "transition_out": "end",
+        "continuity_anchors": [
+          "handmade matte plasticine claymation, visible thumbprints",
+          "long cream clay ribbon",
+          "small green clay tab"
+        ]
+      }
+    ],
+    "scores": {
+      "judge": 6.67,
+      "critique": 6.22
+    },
+    "critique_notes": [
+      "[c6-s1] The no-bot truth is the brand's spine, but the hook shows two figures talking in person. Nobody would expect a bot at a table, so '0 bots' has no visual tension and s4's 'nobody joined the call' contradicts the image, since there is no call.",
+      "[c6-s1] The laptop is closed flat in every shot. A shut laptop with crumbs on the lid reads as someone eating at their desk, not as the user's own notes, and it implies the notepad isn't even in use.",
+      "[c6-s3] The transformation is skipped. s2 ends on three loose crumbs, and s3 opens on a fully formed fat coil with the crumbs pressed into it. The magic moment, crumbs becoming notes, happens in the cut.",
+      "[film] Cream ribbon on cream table, on a cream laptop, pooling on a pale oatmeal floor. In s3, s4, s5 and s6 the hero object has almost no tonal separation.",
+      "[c6-s4] The slate-blue figure lifting and setting down the mug is a fine-manipulation action that models fuse or melt. The figures also recur across s1, s4 and s5 with empty reference_asset_ids, which invites drift in sweater colour, body shape and eyes.",
+      "[c6-s5] The 'you made crumbs. granola made the meal.' payoff carries the two-ink idea, but both lines share one 4.5s shot during a tilt. The lighter second line also risks disappearing on a cream ribbon pool.",
+      "[c6-s5] The pun is slightly muddled. Granola is itself crumbs, so 'you made crumbs / granola made the meal' half-undercuts itself. The film also never says what the product is.",
+      "[c6-s2] Three tiny crumbs that each wobble independently, with one tipping toward the edge, is exactly the kind of small-object motion that multiplies or vanishes in i2v."
+    ]
+  },
+  "clips": [
+    {
+      "shot_id": "c6-s1",
+      "uri": "outputs/04-granola/live1/clips/c6-s1.mp4",
+      "model": "blackforestlabs/flux-3/text-to-image → kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/04-granola/live1/keyframes/c6-s1.jpg",
+      "duration_s": 2.5
+    },
+    {
+      "shot_id": "c6-s2",
+      "uri": "outputs/04-granola/live1/clips/c6-s2.mp4",
+      "model": "blackforestlabs/flux-3/text-to-image → kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/04-granola/live1/keyframes/c6-s2.jpg",
+      "duration_s": 3.0
+    },
+    {
+      "shot_id": "c6-s3",
+      "uri": "outputs/04-granola/live1/clips/c6-s3.mp4",
+      "model": "blackforestlabs/flux-3/text-to-image → kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/04-granola/live1/keyframes/c6-s3.jpg",
+      "duration_s": 4.0
+    },
+    {
+      "shot_id": "c6-s4",
+      "uri": "outputs/04-granola/live1/clips/c6-s4.mp4",
+      "model": "blackforestlabs/flux-3/text-to-image → kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/04-granola/live1/keyframes/c6-s4.jpg",
+      "duration_s": 3.0
+    },
+    {
+      "shot_id": "c6-s5",
+      "uri": "outputs/04-granola/live1/clips/c6-s5.mp4",
+      "model": "blackforestlabs/flux-3/text-to-image → kling/v4/flash/image-to-video",
+      "keyframe_uri": "outputs/04-granola/live1/keyframes/c6-s5.jpg",
+      "duration_s": 4.5
+    },
+    {
+      "shot_id": "c6-s6",
+      "uri": "outputs/04-granola/live1/clips/c6-s6.mp4",
+      "model": "blackforestlabs/flux-3/text-to-image + ffmpeg zoompan",
+      "keyframe_uri": "outputs/04-granola/live1/keyframes/c6-s6.jpg",
+      "duration_s": 2.0
+    }
+  ]
+}

@@ -11,7 +11,6 @@ from pathlib import Path
 from typing import Annotated, Optional
 
 import typer
-from dotenv import load_dotenv
 from pydantic import BaseModel
 
 from . import stages
@@ -120,5 +119,4 @@ def assemble(clips_json: Path, dry_run: DryRun = False, run_dir: RunDir = None) 
 
 
 def main() -> None:
-    load_dotenv()
     app()

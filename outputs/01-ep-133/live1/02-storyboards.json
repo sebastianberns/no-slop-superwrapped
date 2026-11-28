@@ -1,0 +1,544 @@
+{
+  "enhanced": {
+    "brief": {
+      "slug": "01-ep-133",
+      "name": "Teenage Engineering EP-133 K.O. II",
+      "url": "https://teenage.engineering/products/ep-133",
+      "description": "A portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.",
+      "raw": "# Teenage Engineering EP-133 K.O. II\n\nURL: https://teenage.engineering/products/ep-133\n\nA portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.\n"
+    },
+    "brand_summary": "A portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.",
+    "brand_kit": {
+      "palette": [],
+      "typography": [],
+      "voice": "",
+      "visual_signatures": [],
+      "dos": [],
+      "donts": []
+    },
+    "products": [
+      {
+        "name": "Teenage Engineering EP-133 K.O. II",
+        "description": "A portable hardware sampler, sequencer and composer built by Teenage Engineering. It pairs a built-in microphone and speaker with pressure-sensitive pads, punch-in effects and a segmented display in a calculator-sized chassis.",
+        "key_features": [],
+        "asset_ids": []
+      }
+    ],
+    "objective": "Drive awareness and desire for the product (inferred: brief states none)",
+    "audience": "Inferred from brand positioning (brief states none)",
+    "assets": [],
+    "assumptions": [
+      "dry-run: objective and audience are placeholders"
+    ]
+  },
+  "storyboards": [
+    {
+      "concept": {
+        "id": "c5",
+        "title": "quarterly figures",
+        "logline": "A tense, cinematic paper-collage thriller of an accounts office: rubber stamps slamming, receipt tape spooling, a calculator keypad under a hard lamp. It feels like an audit gone wrong, until the 'calculator' reveals a speaker grille, the stamp thuds snap into a beat, and the numbers were never numbers.",
+        "territory": {
+          "format": "graphic kinetic collage",
+          "tone": "cinematic",
+          "structure": "misdirection then twist",
+          "emotional_arc": "tension → release"
+        },
+        "hook": "0-1.5s: Graphic top-down collage. A cut-out photo of the EP-133 keypad, with only the 3x4 grid visible and cropped like a desk calculator, sits under a harsh cone of desk-lamp light on layered, halftone paper. Long noir shadows. Overlay: 'quarterly figures.'",
+        "rationale": "The misdirection works only because the EP-133 really does look like a calculator, so the twist is pure product truth and impossible for any MPC-style rival to borrow. Office noise is the most joyless sound imaginable, and turning it into a groove is the brand's 'constraint as freedom' attitude in one move. Collage keeps it graphic and TE-catalogue-flat rather than glossy.\nPayoff: 15-18s: Pull back to reveal the full device, speaker grille and orange keys visible, sitting in the centre of a collage grid of 12 cut-out rubber stamps, each slamming in turn like steps in a sequence. Release from tension into groove. Overlay: 'it was never a calculator.' then 'ep-133 k.o. II'.\nProduct role: Shot 1 (0-3s): cropped keypad, calculator misdirection. Shot 2 (3-6s): stop-motion collage of a paper-cut rubber stamp slamming onto a ledger, with a halftone shockwave and dramatic side light. Shot 3 (6-9s): receipt-tape strips coiling downward in a tense cascade. Shot 4 (9-11s): back on the keypad, one pad presses down with no hands, as a cut-out mechanical action, and orange segments ignite (post). The stamp's thud is sampled. Shot 5 (11-18s): reveal and payoff, with the stamps now playing as a pattern from the device's speaker.\nRisks: The collage texture may become noisy, so restrict the palette to warm grey, black, paper white and one orange.; The model may render fake numbers on ledgers and receipts. Ask for blank paper and add any figures in post.; Stop-motion feel can turn into morphing in image-to-video. Use short, punchy single actions per shot.; The reveal must keep the keypad proportions accurate. Match reference product photography in the keyframe."
+      },
+      "aspect_ratio": "9:16",
+      "music_brief": "Tempo is 120 BPM (0.5s per beat). A wall-clock tick lands on every beat from 0.0s, so every cut (1.5, 3.5, 5.0, 8.0, 12.5s) and the 16.0s end fall exactly on the grid, and the clock secretly counts in the groove. No music until 8.0s. Until then the bed is a tense, sparse foley score built from office noise: a 50Hz desk-lamp hum, a low sub drone and the dry ratchet of an adding-machine crank. At 0.0s the first tick sounds in pure black. On frame 3 a hard lamp-switch clack lands and the hum kicks in. At 1.0s (beat 3) the first rubber-stamp THUD hits, tight and close. At 2.0s (beat 5) the second THUD hits, huge and roomy with a paper-slap transient, on the hard-cut impact frame of s2. At 3.5s a thermal receipt printer chatters in nervous off-beat bursts (3.75, 4.25, 4.75s) as the drone rises in pitch. At 5.0s the room drops out completely: no hum, no tick, nothing, and the last half beat (5.5-6.0s) is dead silent. At 6.0s one dry mechanical pad click sounds, and the stamp THUD plays back small, dry and band-limited, as if from a tiny speaker. That is the proof it was sampled. At 7.0s a second press plays the same THUD pitched down an octave, as the sample turning into a kick, then half a beat of silence. At 8.0s the drop lands: a 120 BPM half-time boom-bap built only from the office sounds. The stamp THUD, pitched across the pads, is the kick on beat 1, the 'and' of 2 and beat 4. A receipt-tape tear is the snare on beat 3. A calculator-key click is the hi-hat on every 8th note. The adding-machine ratchet is the fill across 11.5-12.0s. It plays mono and slightly boxy, like the device's own speaker, and widens a touch in the last bar. The pattern resolves on a single small stamp THUD at 12.5s for the endcard, followed by one clock tick at 14.0s and silence to 16.0s. There is no voiceover.",
+      "shots": [
+        {
+          "id": "c5-s1",
+          "duration_s": 1.5,
+          "purpose": "hook",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Graphic paper-collage stop-motion style, top-down flat lay, 9:16 vertical. Layered sheets of blank halftone ledger paper in warm grey and paper white fill the whole frame, with torn scissor-cut edges, visible dot-screen texture and tiny crisp drop shadows under each torn layer. The paper is completely blank, with no numbers, no lines and no text. The composition is plain and open, with no objects, so the lower-centre of the frame is clean paper. Lit with flat, even top light, with no vignette and no cast shadows beyond the tiny layer edges. Palette restricted to warm grey, black, paper white and a single TE orange, with the orange appearing only as one thin torn-paper sliver peeking from under the bottom layer near the frame edge. Shot on a 50mm lens directly overhead with deep focus and crisp, matte, flat print texture. No gloss, no lens flare, no legible text, logos or digits anywhere.",
+          "motion_prompt": "All done in post, with no generative motion. Composite the tight crop of the real EP-133 K.O. II keypad from te-ep133-keypad-crop (3x4 grid of 12 chunky square light-grey pads with orange accent keys, scissor-cut so no display, speaker or branding shows) directly onto the paper in the lower-centre, slightly askew, with a hard cut-out edge and a short hard drop shadow. Then apply ONE lighting grade layer across both keypad and paper together: a hard-edged desk-lamp cone ellipse from the top of frame, long black diagonal noir shadows, and deep black outside the ellipse, so device and paper share one light. Frames 1-2 are pure black under the 0.0s tick. On frame 3 the cone snaps to full in one frame, with a one-frame overexposure blip, and the keypad slams out of darkness. Hold. From 0.85s, a flat black cut-out silhouette of a rubber stamp shadow sweeps diagonally across the keypad in 3 stepped frames (12fps). On the 1.0s beat the frame jolts with a 2-frame post shake, and one flat halftone-dot ring snaps outward from beneath the shadow. Hold to the cut. A 1% post push runs across the shot.",
+          "framing": "Top-down, cropped keypad in the lower-centre third, with the lamp cone and black shadow filling the upper frame as negative space",
+          "camera": "Locked-off overhead, 50mm, 1% post push, 2-frame post shake at 1.0s",
+          "lighting": "Black, then a hard desk-lamp switch-on on frame 3, applied as a post grade over the composite: a single hard cone from the top of frame, deep black falloff and long diagonal shadows across both keypad and paper",
+          "palette": [
+            "#D8D4CC",
+            "#141414",
+            "#F3EFE6",
+            "#FF5000"
+          ],
+          "reference_asset_ids": [
+            "te-ep133-keypad-crop"
+          ],
+          "overlay_text": "quarterly figures.",
+          "audio": "0.0s: a clock tick in black. Frame 3: a hard lamp-switch clack, then the 50Hz hum and low sub drone swell in, with the clock ticking every beat at 120 BPM. 1.0s: a tight, close rubber-stamp THUD as the shadow lands.",
+          "transition_out": "hard cut on the beat at 1.5s",
+          "continuity_anchors": [
+            "paper-collage stop-motion style",
+            "blank halftone ledger paper",
+            "flat, even top light",
+            "warm grey, black, paper white and a single TE orange"
+          ]
+        },
+        {
+          "id": "c5-s2",
+          "duration_s": 2.0,
+          "purpose": "build",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Generate two frames from this same description, making Frame B as an image edit of Frame A so everything else stays identical. Graphic paper-collage stop-motion style, low side angle at table height, 9:16 vertical. A cut-out photograph of a black rubber stamp with a worn wooden handle stands upright, centred in frame, over a sheet of blank halftone ledger paper in warm grey and paper white with dot-screen texture and torn layered edges. The paper is completely blank, with no numbers and no text. A harsh cone of desk-lamp light hits from hard frame-left as dramatic side light, throwing a long black shadow of the stamp to the right, with no fill and deep black behind. Palette restricted to warm grey, black, paper white and a single TE orange, with the orange appearing only as a thin ink edge on the stamp's rubber face. Shot on a 35mm lens at table height for a slight low angle, matte print texture. No hands, no arms, no people, no gloss, no lens flare, no legible text or digits. FRAME A: the stamp floats about 3cm above the paper, with a clear gap of paper visible under the rubber face. FRAME B: the stamp is pressed flat down onto the paper, with a crescent of fresh black ink squeezed out around the rubber base.",
+          "motion_prompt": "No generative motion. Hold Frame A from 1.5 to 2.0s with a 1% post push. On the 2.0s beat, hard-cut to Frame B as the impact frame. In post on that frame, add a 2-frame camera shake, a one-frame paper-slap jolt (the paper layer shifts down 3px and back), and a flat ring of paper-cut halftone dots that expands outward from the impact point in two stepped frames at 12fps. Hold Frame B still to 3.5s.",
+          "framing": "Medium close, stamp centred, ledger occupying the lower half",
+          "camera": "Locked-off at table height, 35mm, 1% post push, post shake on the impact cut",
+          "lighting": "Harsh desk-lamp side light from frame-left, black shadow side, no fill",
+          "palette": [
+            "#D8D4CC",
+            "#141414",
+            "#F3EFE6",
+            "#FF5000"
+          ],
+          "reference_asset_ids": [],
+          "overlay_text": null,
+          "audio": "Clock ticks on 1.5s. On the 2.0s impact cut, a massive roomy rubber-stamp THUD with a paper-slap transient and a short low-boom tail, then the clock tick resumes on 2.5, 3.0 and 3.5s.",
+          "transition_out": "hard cut on the beat at 3.5s",
+          "continuity_anchors": [
+            "paper-collage stop-motion style",
+            "black rubber stamp with a worn wooden handle",
+            "blank halftone ledger paper",
+            "harsh cone of desk-lamp light",
+            "crescent of fresh black ink",
+            "warm grey, black, paper white and a single TE orange"
+          ]
+        },
+        {
+          "id": "c5-s3",
+          "duration_s": 1.5,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Graphic paper-collage stop-motion style, top-down flat lay, 9:16 vertical. Three long strips of blank paper-white receipt tape spill down from the top edge of the frame in tight curling coils across layered blank halftone ledger paper in warm grey. The tape is completely blank, with no numbers, no text and no print. The strips run toward the bottom of the frame, and the bottom fifth of the frame is plain ledger paper. A harsh cone of desk-lamp light from above catches the curls, giving each coil a bright edge and a hard black cast shadow. The corners fall into deep black. Palette restricted to warm grey, black, paper white and a single TE orange, with one thin orange torn-paper sliver tucked behind the middle strip. Shot on a 50mm lens directly overhead, flat graphic composition, matte print texture. No gloss, no lens flare, no legible text or digits.",
+          "motion_prompt": "Locked-off camera. The three receipt-tape coils slowly uncurl and slide gently downward toward the bottom of the frame. That is the only motion. There is no tearing, no new objects, no morphing and no camera movement. In post, step the render to 12fps with frame holds for a nervous stop-motion feel. Then add the top edge of the keypad from te-ep133-keypad-crop as a locked overlay plate entering at frame-bottom, with a hard cut-out edge, a matched hard cast shadow and the same lamp-cone grade, so the strips end pointing at it.",
+          "framing": "Vertical strips running top to bottom, ending on the cropped keypad edge entering at frame-bottom",
+          "camera": "Locked-off overhead, 50mm",
+          "lighting": "Harsh desk-lamp cone from above, rim-lit curls, hard cast shadows, with the overlay keypad edge graded to match",
+          "palette": [
+            "#D8D4CC",
+            "#141414",
+            "#F3EFE6",
+            "#FF5000"
+          ],
+          "reference_asset_ids": [
+            "te-ep133-keypad-crop"
+          ],
+          "overlay_text": "doesn't add up.",
+          "audio": "A thermal receipt printer chatters in nervous bursts on the off-beats (3.75, 4.25, 4.75s) over the adding-machine crank ratchet, with clock ticks on 4.0 and 4.5s. The drone rises in pitch. The overlay is in on frame 1 and holds 4 frames past the cut into the silence.",
+          "transition_out": "hard cut to silence at 5.0s",
+          "continuity_anchors": [
+            "paper-collage stop-motion style",
+            "blank halftone ledger paper",
+            "blank paper-white receipt tape",
+            "harsh cone of desk-lamp light",
+            "warm grey, black, paper white and a single TE orange"
+          ]
+        },
+        {
+          "id": "c5-s4",
+          "duration_s": 3.0,
+          "purpose": "product",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Graphic paper-collage stop-motion style, top-down flat lay, 9:16 vertical. Layered blank halftone ledger paper in warm grey and paper white fills the frame, with torn edges and dot-screen texture, completely blank with no numbers and no text. In the upper third, seen from directly above, a cut-out photograph of a black rubber stamp with a worn wooden handle stands upright, pressed down onto the paper so only the round top of its wooden handle and the black body are visible, with a crescent of fresh black ink squeezed out around its rubber base. The lower two-thirds of the frame is plain open ledger paper. Lit with flat, even top light with tiny crisp drop shadows only. Palette restricted to warm grey, black, paper white and a single TE orange, with the orange only as a thin ink edge at the stamp base. Shot on a 50mm lens directly overhead, matte print texture. No hands, no gloss, no lens flare, no legible text, logos or digits.",
+          "motion_prompt": "All in post, with a slow 2% overhead push across the shot. Composite the real EP-133 K.O. II from te-ep133-topdown-full-hires as an undistorted hard-edged cut-out filling the lower two-thirds, with a short drop shadow. Its top edge (perforated speaker grille, pinhole mic and dark display window) sits just below the stamp. Apply one lighting grade across device, stamp and paper together: a tight hard desk-lamp cone over the stamp and the device top edge, with black surround and diagonal shadows. 5.0s: three flat rings of paper-cut halftone dots surround the stamp, then travel inward and collapse into the mic pinhole over 4 stepped frames at 12fps, and vanish. Everything then freezes dead still. 6.0s: the centre pad layer offsets down 4px and darkens for 3 frames, then springs back. On the same frame the display lights orange segments (post-built shapes, no digits rendered by the model) and one halftone ring emits outward from the speaker grille. The overlay lands on this frame. 7.0s: the same pad press repeats with one slightly larger outward ring from the grille. Hold still to the cut.",
+          "framing": "Top-down, stamp at the top, device top edge (grille, mic and display) just below it, pads filling the lower frame",
+          "camera": "Overhead 50mm, 2% Ken Burns push-in",
+          "lighting": "Tight harsh desk-lamp cone over the stamp and grille edge, applied as one post grade across device and paper, black surround",
+          "palette": [
+            "#D8D4CC",
+            "#141414",
+            "#F3EFE6",
+            "#FF5000"
+          ],
+          "reference_asset_ids": [
+            "te-ep133-topdown-full-hires"
+          ],
+          "overlay_text": "stamp. sampled.",
+          "audio": "The room is gone, with total silence from 5.0s and the last half beat dead. 6.0s: one dry mechanical pad click, and the stamp THUD plays back small, dry and band-limited, as if from a tiny speaker. 7.0s: a second press plays the THUD an octave lower. Half a beat of silence before the cut.",
+          "transition_out": "hard cut on the downbeat at 8.0s into the drop",
+          "continuity_anchors": [
+            "paper-collage stop-motion style",
+            "black rubber stamp with a worn wooden handle",
+            "blank halftone ledger paper",
+            "crescent of fresh black ink",
+            "flat, even top light",
+            "warm grey, black, paper white and a single TE orange"
+          ]
+        },
+        {
+          "id": "c5-s5",
+          "duration_s": 4.5,
+          "purpose": "payoff",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Graphic paper-collage stop-motion style, top-down flat lay, 9:16 vertical. A wide sheet of blank halftone ledger paper in warm grey and paper white with layered torn edges, completely blank with no numbers and no text. Along the top edge sit three separate small cut-out objects with generous space between them, each with a crisp small drop shadow. On the left, a black rubber stamp with a worn wooden handle seen from directly above, upright with its round handle top facing camera. In the middle, a short torn strip of blank paper-white receipt tape, lying flat. On the right, a single blank light-grey square plastic calculator key with no symbol. The rest of the paper is generous, even negative space. Lit with flat, even top light like a product catalogue, with short crisp drop shadows and no vignette. Museum-flat staging. Palette restricted to warm grey, black, paper white and a single TE orange. Shot on a 35mm lens directly overhead with deep focus and matte print texture. No hands, no gloss, no lens flare, no legible text, logos or digits.",
+          "motion_prompt": "Built in After Effects, with no generative motion. Composite the full EP-133 K.O. II from te-ep133-topdown-full-hires as an undistorted cut-out in the lower half. Extract the three objects and build a 3x4 grid of 12 cut-out cells in the upper half that mirrors the keypad exactly, with each cell in the same position as its pad. The top-left cell is the calculator key (hi-hat), the top-right cell is the receipt strip (snare), and the other ten cells are stamps (the stamp THUD pitched across those pads). The cut lands at 8.0s on a black matte with the s4 lamp-cone ellipse, which irises open in two stepped frames into the flat catalogue light, revealing the full device and grid at once. Then, animated on 12fps, a cell moves only when its voice plays. On each kick, the stamp cell for that pitch hops up 3-4px with a bigger shadow and slams down, and the speaker grille emits one halftone ring. On the snare, the receipt cell jolts. On each 8th-note hat, the calculator-key cell dips 2px. Across 11.5-12.0s the receipt cell judders in 4 rapid steps for the ratchet fill. On every hit, the matching pad on the device darkens and offsets down 3px on the same frame, so the device visibly triggers each sound. A simple post scale-out runs from 112% to 100% over the shot.",
+          "framing": "Top-down, 3x4 cell grid in the upper half mirroring the full device keypad in the lower half",
+          "camera": "Post-driven overhead scale-out, 112% to 100%, 35mm look",
+          "lighting": "Opens on the s4 noir lamp cone, then irises in two stepped frames into hard, even catalogue top light with short crisp drop shadows: the noir resolved into daylight",
+          "palette": [
+            "#D8D4CC",
+            "#141414",
+            "#F3EFE6",
+            "#FF5000"
+          ],
+          "reference_asset_ids": [
+            "te-ep133-topdown-full-hires"
+          ],
+          "overlay_text": null,
+          "audio": "The drop at 8.0s: a 120 BPM half-time boom-bap made only from office sounds. The stamp THUD pitched across the pads is the kick on beat 1, the 'and' of 2 and beat 4. A receipt tear is the snare on beat 3. A calculator-key click is the 8th-note hat. An adding-machine ratchet is the fill at 11.5-12.0s. Every visual hit is locked to its sound. It plays mono and boxy like the device speaker, widening slightly on the last bar.",
+          "transition_out": "hard cut on the final stamp hit at 12.5s",
+          "continuity_anchors": [
+            "paper-collage stop-motion style",
+            "black rubber stamp with a worn wooden handle",
+            "blank halftone ledger paper",
+            "blank paper-white receipt tape",
+            "flat, even top light",
+            "warm grey, black, paper white and a single TE orange"
+          ]
+        },
+        {
+          "id": "c5-s6",
+          "duration_s": 3.5,
+          "purpose": "endcard",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Graphic paper-collage stop-motion style, top-down flat lay, 9:16 vertical. One clean sheet of blank halftone ledger paper in paper white with a faint warm-grey dot screen, completely blank with no numbers and no text. Near the lower-right of the frame, a single small cut-out photograph of a black rubber stamp with a worn wooden handle lies on its side, at rest, with a crisp small drop shadow. The lower-centre and the upper half of the frame are clean, open paper. Lit with flat, even top light like a product catalogue, with crisp small drop shadows. Museum-flat staging. Palette restricted to warm grey, black, paper white and a single TE orange. Shot on a 50mm lens directly overhead, matte print texture. No hands, no gloss, no lens flare, no legible text, logos or digits.",
+          "motion_prompt": "Near-static. Composite the full EP-133 K.O. II from te-ep133-topdown-full-hires as an undistorted cut-out in the lower-centre, beside the resting stamp, with a short crisp drop shadow matched to the flat top light. A very slow 2% push-in runs toward the device over the full shot. Overlay in two hard-cut beats in the clean upper half: 'it was never a calculator.' from 12.5 to 14.0s, then on the 14.0s clock tick, the lockup 'ep-133 k.o. II' with 'teenage engineering' in small TE-orange type beneath, holding from 14.0 to 16.0s. On the 12.5s frame, one final halftone ring emits from the speaker grille. There is no other movement.",
+          "framing": "Top-down, device in the lower-centre with the stamp at rest beside it, upper half clean for overlay type",
+          "camera": "Ken Burns slow 2% push-in, 50mm overhead",
+          "lighting": "Hard, even catalogue top light, short crisp drop shadows",
+          "palette": [
+            "#D8D4CC",
+            "#141414",
+            "#F3EFE6",
+            "#FF5000"
+          ],
+          "reference_asset_ids": [
+            "te-ep133-topdown-full-hires"
+          ],
+          "overlay_text": "it was never a calculator. / ep-133 k.o. II / teenage engineering",
+          "audio": "12.5s: a final dry stamp THUD on the downbeat, played small through the device speaker. 14.0s: one clock tick lands on the type change, then silence to 16.0s.",
+          "transition_out": "cut to black at 16.0s",
+          "continuity_anchors": [
+            "paper-collage stop-motion style",
+            "black rubber stamp with a worn wooden handle",
+            "blank halftone ledger paper",
+            "flat, even top light",
+            "warm grey, black, paper white and a single TE orange"
+          ]
+        }
+      ],
+      "scores": {
+        "judge": 7.14,
+        "critique": 7.07
+      },
+      "critique_notes": [
+        "[c5-s4] The full device, including the speaker grille, mic and display, is composited at 5.0s. That spends the twist 7.5s before the endcard line 'it was never a calculator.', which then lands as a stale explanation, and makes the s5 'reveal' a repeat.",
+        "[c5-s6] The automated finding is real in substance. Line 1 gives 5 words exactly 1.5s (12.5-14.0s) with zero settle time, on a hard cut. The full 12-word stack is too much for a 3.5s card.",
+        "[film] Nothing tells a stranger the object is a sampler or drum machine. 'it was never a calculator' raises the question but never answers it, and the lockup is just a product code.",
+        "[c5-s4] A stamp seen directly from above is a round wooden knob, which reads as a dot or button, not a stamp. This repeats as ten identical knobs in the s5 grid, so the mute viewer can't tell what sound was captured. The 3-4px pad offsets are also invisible at feed size.",
+        "[c5-s1] Frames 1-2 are pure black, which becomes the autoplay and thumbnail frame on Reels and TikTok. The 1.5s also stacks a lamp snap, overlay, shadow sweep, shake and halftone ring, so the calculator grid never gets a clean held beat.",
+        "[c5-s4] The sampling logic is backwards. The halftone rings collapse into the mic at 5.0s, in silence and after the thud happened in s2, so the capture appears to happen after the sound.",
+        "[c5-s5] Twelve animated cells plus twelve animated pads plus grille rings plus a scale-out create 24+ moving elements with no single focus. This is also the most expensive, sync-critical AE build in the film.",
+        "[c5-s3] The i2v uncurling receipt coils are prone to morphing, tearing and phantom printed digits. The shot is also the most generic frame in the film; receipt tape spilling down could front any fintech ad.",
+        "[c5-s2] A 'cut-out photograph' standing upright at a low table-height side angle contradicts the flat top-down collage language of every other shot. Frame A (stamp floating 3cm up) reads as an AI composite, and the A/B image edit risks handle and lighting drift.",
+        "[film] The concept rationale says Shot 1 is 0-3s, the payoff is 15-18s and the film is 18s, but the board runs 16.0s with cuts at 1.5, 3.5, 5.0, 8.0 and 12.5. Editors and sound designers will work from conflicting timings.",
+        "[reading-time] c5-s6 overlay has 12 words for 3.5s; cut copy"
+      ]
+    },
+    {
+      "concept": {
+        "id": "c2",
+        "title": "the 4:51",
+        "logline": "A tilt-shift aerial of what looks like a tiny grey city square turns out to be the EP-133 on a model-railway table. A miniature train races towards it, and there is one chance to catch the rattle as it passes the mic. Press, captured, and the train comes back round, again and again, on the beat.",
+        "territory": {
+          "format": "miniature world / tilt-shift",
+          "tone": "tense",
+          "structure": "hook → reveal → payoff",
+          "emotional_arc": "tension → release"
+        },
+        "hook": "0-1.5s: Extreme tilt-shift top-down. A grid of 12 square 'rooftops', warm grey with one orange, sits in a sliver of sharp focus with everything else melting into blur. Tiny model trees line the edge. A miniature train's headlight glows at the far blurred end of a track. Overlay: '4:51. two seconds. once.'",
+        "rationale": "The insight is that ideas die to friction, and here that becomes a literal race against a departing train. Miniature scale makes the stakes cute but real, and tilt-shift turns TE's object into architecture, which suits a brand loved for industrial design. The looping track is the sequencer made physical. A generic beat-maker wouldn't double as a city square seen from above.\nPayoff: 15-18s: Wide tilt-shift of the whole diorama. The track has become a loop circling the device, and the train passes the mic hole on every downbeat, a loop you can see. Overlay: 'now it's every bar.' then 'ep-133 k.o. II'. Release: the moment you were afraid of missing is now endless.\nProduct role: Shot 1 (0-3s): tilt-shift hook on the pads as rooftops. Shot 2 (3-7s): low three-quarter tilt-shift. The train barrels towards the device's mic grille along a track running right past it, and a giant, out-of-focus fingertip hovers above one orange pad. Shot 3 (7-9s): the single press lands as the train passes the grille. Orange segments glow (added in post). Shot 4 (9-18s): the train reappears and repeats its pass in rhythm. The device's built-in mic and speaker are the whole drama.\nRisks: Tilt-shift blur may smear the pad grid. Keep the focus band on the keypad in shots 1 and 3.; The giant fingertip could look anatomically wrong. Keep it soft-focus, a single slow press, and never in macro.; Model trains may render with incoherent tracks. Use one simple oval track and generate it in the keyframe.; Viewers might read the toy train as kitsch, so grade it with restrained, museum-flat light and an orange accent only on the train's lamp."
+      },
+      "aspect_ratio": "9:16",
+      "music_brief": "Diegetic sound only for the first 9 seconds. At 96 BPM one bar of 4/4 lasts exactly 2.5s, and the faint station-clock tick is phase-locked so a tick lands on 9.0s. From 0s: near-silence, the clock tick and a distant rail hum. The hum swells into a tight metallic clatter of tiny wheels as the train closes in (2.5-6.0s) and peaks right at the mic (6.0-7.5s). At 7.5s, on the cut to the pad insert, a crisp plastic pad click lands. A hard 100ms dropout to absolute silence follows, then only faint dead room tone until 9.0s. At 9.0s the groove drops. The captured train rattle is chopped on the EP-133 into a dry, lo-fi loop: the rattle is the kick and snare, the wheel-flange squeal is a pitched-down hat, and the pad click is a rimshot. It is EQ'd to sound like it plays from the device's tiny built-in speaker: mono, mid-heavy, no sub. There are no other instruments, no synth pads and no riser. The loop runs exactly four bars, 9.0-19.0s: two bars under the repeated train-pass edit (9.0-14.0s), then two bars under the empty-track frame and endcard (14.0-19.0s). It stops dead on the final frame at 19.0s, which falls precisely on what would be the next downbeat. Total runtime is 19.0s.",
+      "shots": [
+        {
+          "id": "c2-s1",
+          "duration_s": 2.5,
+          "purpose": "hook",
+          "render": "i2v",
+          "keyframe_prompt": "Extreme top-down tilt-shift miniature photograph that reads as an aerial view of a tiny grey city square. In the centre sits a flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos. It has no text, no logos, no markings and a blank dark display. The device rests on a matte pale-grey diorama tabletop with tiny muted green model trees. It is placed so its tiny built-in microphone pinhole at the exact position shown in the reference photos is on the side closest to the track. A single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast runs as a straight line down the right side of the frame, hugging that side of the device. A tiny fingertip-length dark-grey Z-scale commuter train with one orange headlamp sits on the track in the upper third of the frame, just above the sharp band and heading down towards the device. It is a short two-car set, so small that the device dwarfs it like a city block. A thin horizontal band of razor-sharp focus runs across the pad grid and the track beside it, so the 12 square pads read like flat rooftops. Everything above and below melts into creamy tilt-shift blur. Museum-flat soft-box light from directly above, soft shadows, low contrast, restrained catalogue aesthetic. Palette of warm light grey, pale grey, charcoal and muted sage, with orange only on one pad and the headlamp. Tilt-shift lens with a narrow focus band, vertical 9:16, device in the centre third, generous negative space, no text.",
+          "motion_prompt": "Locked-off top-down camera with no camera movement. The tiny train is the only moving thing. It slides steadily down the straight track from the blurred upper area into the sharp focus band beside the device, becoming crisp and clearly recognisable as a train by about 1.2 seconds, then keeps moving towards the device at constant speed. The track, device, pads and trees stay completely still and unchanged.",
+          "framing": "Top-down aerial, device centred, pad grid and adjacent track inside the focus band, train entering from above. Production note: confirm the mic position from the reference photos and rotate the device on the table so the mic side faces the track straight.",
+          "camera": "Locked-off, tilt-shift lens",
+          "lighting": "Museum-flat overhead soft-box, soft shadows, low contrast",
+          "palette": [
+            "#D8D5CE",
+            "#EEECE7",
+            "#3B3B39",
+            "#8C9179",
+            "#FF5B1F"
+          ],
+          "reference_asset_ids": [
+            "ep133_ref_topdown",
+            "ep133_ref_three_quarter",
+            "ep133_ref_mic_detail"
+          ],
+          "overlay_text": "one train. one press.",
+          "audio": "Near-silence. A faint station-clock tick at 96 BPM and a distant, low rail hum that starts to grow as the train sharpens into focus.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos",
+            "no text, no logos, no markings and a blank dark display",
+            "tiny built-in microphone pinhole at the exact position shown in the reference photos",
+            "matte pale-grey diorama tabletop with tiny muted green model trees",
+            "single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast",
+            "tiny fingertip-length dark-grey Z-scale commuter train with one orange headlamp",
+            "museum-flat soft-box light"
+          ]
+        },
+        {
+          "id": "c2-s2",
+          "duration_s": 3.5,
+          "purpose": "build",
+          "render": "i2v",
+          "keyframe_prompt": "Low three-quarter tilt-shift miniature photograph at model-railway eye level. In the mid-ground a flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos, towers like a low grey architectural block. It has no text, no logos, no markings and a blank dark display. Its tiny built-in microphone pinhole at the exact position shown in the reference photos is on the side facing the track. A single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast runs in a straight line from the blurred background, tight past the microphone side of the device, across a matte pale-grey diorama tabletop with tiny muted green model trees. Far down the track, a tiny fingertip-length dark-grey Z-scale commuter train with one orange headlamp approaches. It is a short two-car set dwarfed by the device, and its headlamp is the only bright accent. Nothing else is in frame: no hands, no people. Museum-flat soft-box light from above-left, soft shadows, low contrast catalogue aesthetic. Palette of warm light grey, charcoal and muted sage, with orange only on the pad and the headlamp. Tilt-shift lens, focus band across the device's mic side and the near track, vertical 9:16, no text.",
+          "motion_prompt": "Locked-off camera with an almost imperceptible slow push-in. The tiny train is the only moving thing. It travels steadily along the straight track towards camera and the device, growing larger as its orange headlamp brightens. The device, track and trees stay perfectly still and keep their shape.",
+          "framing": "Low three-quarter, straight track leading from the blurred background past the device's mic side, train approaching",
+          "camera": "Locked-off with a barely perceptible push-in, tilt-shift lens",
+          "lighting": "Museum-flat soft-box from above-left, soft shadows",
+          "palette": [
+            "#D8D5CE",
+            "#EEECE7",
+            "#3B3B39",
+            "#8C9179",
+            "#FF5B1F"
+          ],
+          "reference_asset_ids": [
+            "ep133_ref_topdown",
+            "ep133_ref_three_quarter",
+            "ep133_ref_mic_detail"
+          ],
+          "overlay_text": null,
+          "audio": "The rail hum swells into a rising, tightening metallic clatter of tiny wheels. The clock tick continues underneath and feels faster against the approach.",
+          "transition_out": "cut",
+          "continuity_anchors": [
+            "flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos",
+            "no text, no logos, no markings and a blank dark display",
+            "tiny built-in microphone pinhole at the exact position shown in the reference photos",
+            "matte pale-grey diorama tabletop with tiny muted green model trees",
+            "single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast",
+            "tiny fingertip-length dark-grey Z-scale commuter train with one orange headlamp",
+            "museum-flat soft-box light"
+          ]
+        },
+        {
+          "id": "c2-s3",
+          "duration_s": 1.5,
+          "purpose": "product",
+          "render": "i2v",
+          "keyframe_prompt": "Locked-off low three-quarter tilt-shift miniature photograph framed tight on the side of a flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos. It has no text, no logos, no markings and a blank dark display. Its tiny built-in microphone pinhole at the exact position shown in the reference photos sits sharp in the focus band. A single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast runs in a straight line right past the microphone, across a matte pale-grey diorama tabletop with tiny muted green model trees. A tiny fingertip-length dark-grey Z-scale commuter train with one orange headlamp enters from the right edge of the frame on the track, nose pointing left towards the microphone. It is a short two-car set dwarfed by the device wall beside it. No hands, no people. The focus band is sharp across the track and the microphone, and everything else falls into creamy tilt-shift blur. The upper third of the frame is soft, empty pale-grey blur. Museum-flat soft-box light, soft shadows, low contrast. Palette of warm light grey, charcoal and muted sage, with orange on the pad and the headlamp. Tilt-shift lens, vertical 9:16, no text.",
+          "motion_prompt": "Locked-off camera, no camera movement. The tiny train slides from right to left along the straight track past the microphone in one smooth pass at constant speed, staying on the rails. Nothing else moves. Generate a 2.5-second clip: the edit uses 1.5 seconds here, ending as the train's nose reaches the microphone, and reuses the full 2.5-second pass in c2-s5.",
+          "framing": "Low three-quarter, tight on the device's mic side and straight track, train only, empty soft upper third",
+          "camera": "Locked-off, tilt-shift lens",
+          "lighting": "Museum-flat soft-box, soft shadows",
+          "palette": [
+            "#D8D5CE",
+            "#3B3B39",
+            "#8C9179",
+            "#FF5B1F"
+          ],
+          "reference_asset_ids": [
+            "ep133_ref_topdown",
+            "ep133_ref_three_quarter",
+            "ep133_ref_mic_detail"
+          ],
+          "overlay_text": null,
+          "audio": "Peak wheel rattle right at the mic, loud, close and metallic, cut off mid-rattle by the cut.",
+          "transition_out": "hard cut on the pad click as the train's nose reaches the microphone",
+          "continuity_anchors": [
+            "flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos",
+            "no text, no logos, no markings and a blank dark display",
+            "tiny built-in microphone pinhole at the exact position shown in the reference photos",
+            "matte pale-grey diorama tabletop with tiny muted green model trees",
+            "single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast",
+            "tiny fingertip-length dark-grey Z-scale commuter train with one orange headlamp",
+            "museum-flat soft-box light"
+          ]
+        },
+        {
+          "id": "c2-s4",
+          "duration_s": 1.5,
+          "purpose": "product",
+          "render": "i2v",
+          "keyframe_prompt": "Extreme top-down tilt-shift close photograph of part of the pad grid of a flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos. The device has no text, no logos, no markings and a blank dark display. The single orange pad sits dead centre, razor sharp, surrounded by pale-grey pads that read as flat rooftops and soften into tilt-shift blur towards the frame edges. The edge of the blank dark display just enters the top of the frame. No finger, no hand, no people. Museum-flat soft-box light plus one small hard key light from the upper left, so each pad casts a crisp, thin shadow along its lower-right edge. Palette of warm light grey, pale grey and charcoal, with orange only on the one pad. Tilt-shift lens, vertical 9:16, no text.",
+          "motion_prompt": "Locked-off top-down camera, no camera movement. In the first few frames the orange pad alone sinks quickly a few millimetres into the device, as if pressed by an unseen finger, and stays down. Its hard shadow on the upper-left edge snaps deeper and sharper as it sinks. Nothing else moves; the surrounding pads stay perfectly still.",
+          "framing": "Top-down insert, orange pad dead centre, display edge at the top",
+          "camera": "Locked-off, tilt-shift lens",
+          "lighting": "Museum-flat soft-box plus a small hard key from the upper left for a crisp pad shadow",
+          "palette": [
+            "#D8D5CE",
+            "#EEECE7",
+            "#3B3B39",
+            "#FF5B1F"
+          ],
+          "reference_asset_ids": [
+            "ep133_ref_topdown",
+            "ep133_ref_three_quarter",
+            "ep133_ref_mic_detail"
+          ],
+          "overlay_text": "caught.",
+          "audio": "A crisp plastic pad click exactly on the cut, then a hard 100ms dropout to total silence, then only faint dead room tone. The clock tick is gone.",
+          "transition_out": "cut on the 9.0s downbeat, with orange display segments added in post flaring at the top edge in the last 6 frames",
+          "continuity_anchors": [
+            "flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos",
+            "no text, no logos, no markings and a blank dark display",
+            "museum-flat soft-box light"
+          ]
+        },
+        {
+          "id": "c2-s5",
+          "duration_s": 5.0,
+          "purpose": "payoff",
+          "render": "i2v",
+          "keyframe_prompt": "Locked-off low three-quarter tilt-shift miniature photograph framed tight on the side of a flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos. It has no text, no logos, no markings and a blank dark display. Its tiny built-in microphone pinhole at the exact position shown in the reference photos sits sharp in the focus band. A single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast runs in a straight line right past the microphone, across a matte pale-grey diorama tabletop with tiny muted green model trees. A tiny fingertip-length dark-grey Z-scale commuter train with one orange headlamp enters from the right edge of the frame on the track, nose pointing left towards the microphone. It is a short two-car set dwarfed by the device wall beside it. No hands, no people. The focus band is sharp across the track and the microphone, and everything else falls into creamy tilt-shift blur. The upper third of the frame is soft, empty pale-grey blur. Museum-flat soft-box light, soft shadows, low contrast. Palette of warm light grey, charcoal and muted sage, with orange on the pad and the headlamp. Tilt-shift lens, vertical 9:16, no text.",
+          "motion_prompt": "Do not generate a new clip. Reuse the c2-s3 render: the full 2.5-second locked-off pass of the train sliding right to left past the microphone. The editor places that identical clip at 9.0s and again at 11.5s, each starting exactly on a downbeat, frame-for-frame the same, so the mechanical repetition reads as a sample. Orange display segments, added in post, pulse on every beat. Fallback only, if a regeneration is ever needed: locked-off camera, the train slides right to left past the microphone in one smooth pass at constant speed, and nothing else moves.",
+          "framing": "Identical to c2-s3: low three-quarter, tight on the mic side and straight track, empty soft upper third for type",
+          "camera": "Locked-off, tilt-shift lens (edit-built repeat of the c2-s3 render)",
+          "lighting": "Museum-flat soft-box, soft shadows",
+          "palette": [
+            "#D8D5CE",
+            "#3B3B39",
+            "#8C9179",
+            "#FF5B1F"
+          ],
+          "reference_asset_ids": [
+            "ep133_ref_topdown",
+            "ep133_ref_three_quarter",
+            "ep133_ref_mic_detail"
+          ],
+          "overlay_text": "now it's every bar.",
+          "audio": "The groove drops at 9.0s: the captured rattle chopped into a 96 BPM loop through the tiny device speaker. Each repeated train pass starts exactly on a bar downbeat (9.0s and 11.5s).",
+          "transition_out": "hard cut on the 14.0s downbeat to the same frame with the track empty",
+          "continuity_anchors": [
+            "flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos",
+            "no text, no logos, no markings and a blank dark display",
+            "tiny built-in microphone pinhole at the exact position shown in the reference photos",
+            "matte pale-grey diorama tabletop with tiny muted green model trees",
+            "single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast",
+            "tiny fingertip-length dark-grey Z-scale commuter train with one orange headlamp",
+            "museum-flat soft-box light"
+          ]
+        },
+        {
+          "id": "c2-s6",
+          "duration_s": 5.0,
+          "purpose": "endcard",
+          "render": "image_kenburns",
+          "keyframe_prompt": "Locked-off low three-quarter tilt-shift miniature photograph framed tight on the side of a flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos. It has no text, no logos, no markings and a blank dark display. Its tiny built-in microphone pinhole at the exact position shown in the reference photos sits sharp in the focus band. A single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast runs in a straight line right past the microphone, across a matte pale-grey diorama tabletop with tiny muted green model trees. The track is completely empty: no train anywhere in frame, just bare rails. No hands, no people. The focus band is sharp across the empty track and the microphone, and everything else falls into creamy tilt-shift blur. The upper third of the frame is soft, empty pale-grey blur. Museum-flat soft-box light, soft shadows, low contrast. Palette of warm light grey, charcoal and muted sage, with orange only on the pad. Tilt-shift lens, vertical 9:16, no text. Production note: make this plate by removing the train from the c2-s3 keyframe so it matches that frame pixel-for-pixel.",
+          "motion_prompt": "Hold perfectly still for the first 2.5 seconds, identical to the c2-s3 framing with the train gone. Then, over the final 2.5 seconds, a very slow, barely perceptible push-in. Orange display segments, added in post, keep pulsing on every beat throughout.",
+          "framing": "Identical to c2-s3 with the track empty, type in the soft upper third",
+          "camera": "Static plate, then a very slow Ken Burns push-in in the second bar",
+          "lighting": "Museum-flat soft-box, soft shadows",
+          "palette": [
+            "#D8D5CE",
+            "#EEECE7",
+            "#3B3B39",
+            "#8C9179",
+            "#FF5B1F"
+          ],
+          "reference_asset_ids": [
+            "ep133_ref_topdown",
+            "ep133_ref_three_quarter",
+            "ep133_ref_mic_detail"
+          ],
+          "overlay_text": "14.0-16.5s: the train's gone. the rattle isn't. | 16.5-19.0s: ep-133 k.o. II / sampler. mic built in. / teenage engineering (small, in TE type)",
+          "audio": "The loop keeps playing through the device speaker for exactly two more bars over the empty track, then stops dead on the final frame at 19.0s, on the downbeat.",
+          "transition_out": "hard cut to black",
+          "continuity_anchors": [
+            "flat warm-grey EP-133 K.O. II with 12 chunky square pale-grey pads in a three-by-four keypad grid and one orange pad, matching the reference photos",
+            "no text, no logos, no markings and a blank dark display",
+            "tiny built-in microphone pinhole at the exact position shown in the reference photos",
+            "matte pale-grey diorama tabletop with tiny muted green model trees",
+            "single simple Z-scale (1:220) model railway track of fine dark steel rails on grey ballast",
+            "museum-flat soft-box light"
+          ]
+        }
+      ],
+      "scores": {
+        "judge": 6.76,
+        "critique": 6.72
+      },
+      "critique_notes": [
+        "[c2-s5] The payoff is the full 2.5s pass placed twice, once per bar. With sound off this reads as a replay, not a sample turned into a beat. It also drops the logline's own promised payoff, the train circling a loop track 'on every downbeat, a loop you can see', so the film never visually becomes rhythmic.",
+        "[c2-s6] This is the automated finding, and it is real but partly mis-measured. The overlay_text field contains timecodes ('14.0-16.5s:'), slashes and a production note ('small, in TE type'), which will be counted, and could even be typeset literally. The genuine lockup, 'ep-133 k.o. II / sampler. mic built in. / teenage engineering', is about 9 words in 2.5s.",
+        "[c2-s3] The whole drama is the train passing the mic, but the mic is a pinhole the model won't render readably. It is also placed 'on the side', which may not match the real EP-133, where the mic sits on the top face. If it does, a tight side shot frames nothing. With no visible mic, viewers don't know the device is listening.",
+        "[c2-s1] There are three problems. First, tilt-shift on a perfectly top-down flat plane has no physical depth to blur, so models produce a smeared band rather than a miniature, and may smear the pad grid the hook depends on. Second, the train starts in blur and only reads at ~1.2s, so nothing is happening in the critical first beat. Third, the hook overlay '4:51. two seconds. once.' from the concept was swapped for 'one train. one press.', which orphans the title.",
+        "[film] Scale is under-specified and self-contradictory. A real Z-scale two-car set is roughly half the device's length, not 'fingertip-length' and 'dwarfed like a city block'. The model will pick one at random per shot, and the train size will drift between c2-s1, c2-s2 and c2-s3. The prompts also say '12 ... pale-grey pads ... and one orange pad', which invites 13 pads.",
+        "[c2-s4] The lighting contradicts itself: the keyframe puts the pad shadow on the lower-right edge (key from upper-left), while the motion prompt says the shadow on the upper-left edge snaps deeper. Also, 'pressed by an unseen finger' is a cue models often answer by inventing a finger.",
+        "[c2-s3] The c2-s3 to c2-s4 cut must land 'as the nose reaches the microphone' at exactly 1.5s into a 2.5s clip, but i2v models won't hold a constant train speed or hit a mark on cue. The c2-s5 chop also depends on knowing that frame.",
+        "[c2-s2] At 3.5s this is the longest pre-capture shot, and it repeats c2-s1's beat (train approaches device) from a more generic low angle. It is the one frame that could belong to any model-railway video.",
+        "[c2-s5] render is set to 'i2v' and the shot carries a full keyframe prompt, even though the motion prompt says 'do not generate'. An automated pipeline will spend money rendering a clip you will throw away.",
+        "[film] The built-in speaker, the second half of the truth 'mic and speaker are the whole drama', is never seen. The loop just plays on the soundtrack.",
+        "[reading-time] c2-s6 overlay has 24 words for 5.0s; cut copy"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "c1",
+      "title": "counter, settled",
+      "logline": "One locked-off top-down frame of a chaotic morning kitchen counter: kettle shrieking, toaster jumping, pan lid rattling, everything going at once. The EP-133 sits in the middle. One press, and the mess transforms in place into a neat 3x4 grid of objects that mirrors the keypad and pulses as a loop, then everything stops dead.",
+      "territory": {
+        "format": "single continuous transformation",
+        "tone": "chaotic",
+        "structure": "problem → product → relief",
+        "emotional_arc": "high energy throughout, hard stop"
+      },
+      "hook": "0-1.5s: Hard top-down on a warm-grey worktop. The EP-133 sits dead centre, its 12-pad calculator grid crisp and graphic under hard soft-box light. Around it the counter is in uproar: steam blasting from a kettle spout, a pan lid jittering, toast launching out of a chrome toaster. Overlay: 'idea, 7:42am'.",
+      "rationale": "It dramatises the insight directly. The spark of an idea arrives in the middle of everyday noise, and the EP-133 catches it before it is lost, with no laptop and no menus. The transformation lands on the calculator-keypad grid, so the payoff could only belong to this object. Swap in an MPC or an app and the 3x4 mirror stops making sense. Problem (noise), product (one press), relief (order) all sit in one frame.\nPayoff: 16-18s: All twelve objects sit in a perfect 3x4 grid matching the pads, each one pulsing in sequence like a step sequencer. Then a hard stop: every object freezes, the steam hangs mid-air, and the single orange pad stays lit. Overlay: 'the kettle was the idea.' then 'ep-133 k.o. II'. The viewer keeps the before-and-after: chaos in, pattern out, on the same counter.\nProduct role: The device stays at the centre of every frame, so it is the axis of the transformation. Shot 1 (0-5s): chaos, kettle at full boil beside the device. Shot 2 (5-8s): one deliberate press on an orange pad. Overlay segment digits flick to 'rec', and the kettle's click is visibly captured as the steam cuts off on the press. Shot 3 (8-16s): continuous transformation. Objects slide and snap into the 3x4 grid in time with the loop, which plays from the device's own speaker. The same locked-off top-down framing across all three shots makes the cuts invisible, so it reads as one continuous transformation.\nRisks: Objects sliding into a precise grid may drift or deform. Generate the end-state grid as its own keyframe and animate from mess to grid with a simple slide/snap motion.; The device's keypad may warp during heavy motion around it. Keep it locked as a static composited plate if needed.; Steam and toast physics can look mushy, so limit the chaos to 3-4 objects with one clear action each.; The model may try to render digits on the display. Keep the display dark or a plain glow and add the segments in post."
+    },
+    {
+      "id": "c6",
+      "title": "1, 2, 3",
+      "logline": "First-person POV, walking a city street with the EP-133 held at chest height. You sample three sounds, each bigger than the last: a bike bell, a manhole cover's clunk, then a ship's horn at the harbour. They stack into one loop, then a hard cut to black.",
+      "territory": {
+        "format": "first-person POV",
+        "tone": "playful",
+        "structure": "escalating list of three",
+        "emotional_arc": "high energy throughout, hard stop"
+      },
+      "hook": "0-1.5s: POV looking down at your own palm holding the EP-133 flat, its keypad grid crisp in bright daylight, the pavement blurring below as you walk. One orange key accent. Overlay, in segment-style type: '1.'",
+      "rationale": "Playful escalation makes 'any sound within arm's reach' a dare. The arm's reach is literally in frame, because it's your arm. POV puts the viewer in charge of the tool, which suits an audience who crave instant, hands-on instruments over screens. The device's palm size is the comedy against the scale of a ship, a contrast only a calculator-sized sampler can deliver.\nPayoff: 17-19s: POV raises the device towards a huge container ship's hull at the quay as the horn blasts. All three samples now play together as one loop from the little speaker. Then a hard cut to black. Overlay: 'what's within reach?' then 'ep-133 k.o. II'. The joke is escalation: if a ship's horn is fair game, so is anything.\nProduct role: Shot 1 (0-3s): POV device in palm, overlay '1.'. Shot 2 (3-6s): POV leaning the device towards a parked bike's chrome bell, which rings with a visible vibration, then one press. Shot 3 (6-10s): overlay '2.' POV low over a cast-iron manhole cover as it rocks and clunks under a passing van wheel, then one press. Shot 4 (10-17s): overlay '3.' POV at the harbour edge with the vast ship hull towering, device held up to it. Shot 5 (17-19s): hard stop. The mic, single presses and speaker are all shown in a portable, battery-powered context.\nRisks: POV hands holding the device may render with extra fingers. Keep the grip simple and flat, with the palm under the device and no finger close-ups.; Device appearance must stay consistent across shots. Use the same product reference image in every keyframe.; The ship's hull may show model-rendered text or logos. Specify a plain, unmarked painted hull.; Walking-motion POV can warp the background. Use a gentle forward dolly rather than bobbing steps."
+    },
+    {
+      "id": "c4",
+      "title": "grandad's clock",
+      "logline": "At dusk, an old grandfather clock stands alone in a meadow of tall grass with the EP-133 resting on its ledge. The clock ticks once and the device keeps it. The whole meadow then breathes in rhythm with that tick before settling back to the quiet clock, now ticking as a gentle loop from the little speaker.",
+      "territory": {
+        "format": "surreal dreamlike",
+        "tone": "tender",
+        "structure": "hook → reveal → payoff",
+        "emotional_arc": "calm → spike → warm landing"
+      },
+      "hook": "0-1.5s: Low three-quarter angle, still and quiet. The EP-133 lies flat on the polished wooden ledge of a grandfather clock, its calculator keypad clear in warm, low dusk light, with soft meadow blur behind it. Overlay: 'grandad's clock'.",
+      "rationale": "The tender twist on the insight is that the sounds worth catching aren't only sparks for tracks. They're also the small noises of people and places that vanish. The surreal clock-in-a-field gives the tick dreamlike weight, and the device's simplicity (no cables, no screen) lets it sit in a meadow without breaking the spell. A calculator-shaped sampler on a clock ledge is an image no competitor owns.\nPayoff: 16-19s: Back to the device on the ledge, the sky now deep amber. The meadow is still. Only the clock's pendulum swings, keeping time with the loop playing softly from the device's speaker. Overlay: 'one tick was enough.' then 'ep-133 k.o. II'. A warm landing: a loved sound kept, not lost.\nProduct role: Shot 1 (0-3s): device on the clock ledge. Shot 2 (3-6s): wide, dreamlike. A lone grandfather clock in a waist-high meadow at dusk, slow push-in, with the pendulum mid-swing. Shot 3 (6-8s): a single unhurried press on an orange pad as the pendulum swings, capturing the tick through the built-in mic. Shot 4 (8-14s): the spike. In a drone-high wide, the grass ripples in rhythmic bands across the meadow, pulsing with the loop. Shot 5 (14-19s): the warm landing back on the ledge, the loop coming from the device's own speaker.\nRisks: Rhythmic grass bands may look like noise rather than pulses. Describe a single clear wave sweeping across the meadow, repeated.; The clock face could render with garbled numerals. Keep it in silhouette or side-on.; Dusk lighting may lose the grey chassis colour, so add a warm key light that keeps the warm-grey and orange accents readable.; The pendulum's motion may stutter. Keep the motion simple and slow."
+    },
+    {
+      "id": "c3",
+      "title": "dryer 4",
+      "logline": "Handheld vérité in a fluorescent laundrette near midnight. Someone sets an EP-133 on a spinning washer, samples the slam of dryer door 4, and suddenly the whole room is running on that thud: drums turning, a stranger in the background dancing badly. The final door slam is the first frame, so the film loops forever.",
+      "territory": {
+        "format": "documentary vérité",
+        "tone": "euphoric",
+        "structure": "seamless loop",
+        "emotional_arc": "high energy throughout, hard stop"
+      },
+      "hook": "0-1.5s: Handheld top-down, slightly shaky, on the EP-133 lying on a white washing-machine lid that is vibrating with the spin cycle. Its 12-pad keypad is sharp under harsh fluorescent tubes. A real, grainy, observational feel. Overlay: 'laundrette, 11:58pm'.",
+      "rationale": "Vérité proves the proposition isn't a studio trick: a real, unglamorous room becomes a beat in seconds on a battery-powered box. The euphoria comes from the setting, not from people grinning at a product. The seamless loop format literally is a sample loop, which is the product's core behaviour. Only a device with a mic and speaker built in could live on a washing machine.\nPayoff: 17-18s: A hard door SLAM, the same framing as the opening cut, so the feed autoplay restarts the film seamlessly as if it were the next bar of the loop. Overlay: 'dryer 4, sampled.' then 'ep-133 k.o. II'. The viewer feels they caught a real night where a boring sound turned into a party.\nProduct role: Shot 1 (0-3s): device on the vibrating washer. Shot 2 (3-6s): handheld medium shot of a person slamming a round dryer door shut, with the device in the foreground on the machine. Shot 3 (6-8s): one firm press on a pad. The tiny speaker grille is visible, and orange segments flick on in post. Shot 4 (8-15s): handheld wide of the row of machines spinning in visible sync. In the background, soft focus, a person in a hoodie dances loosely with their back half-turned, not looking at the device. Shot 5 (15-18s): the door slam again, a match of shot 2 that loops back to shot 1. The loop structure itself shows the sequencer at work.\nRisks: Handheld shake in image-to-video can turn into warping. Request subtle handheld drift, not heavy shake.; Rows of washing-machine doors may render with inconsistent counts or shapes, so frame tightly on 3-4 machines.; The background dancer may render with broken limbs. Keep them soft-focus, small in frame, with simple swaying.; The loop matching shots 2 and 5 must share a keyframe, so reuse the same image for both."
+    }
+  ]
+}

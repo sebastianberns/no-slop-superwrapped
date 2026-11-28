@@ -39,4 +39,4 @@ uv run no-slop-superwrapped run briefs/02-nike.md --from generate --run-dir <run
 uv run pytest
 ```
 
-Env (`.env`, loaded automatically): `ANTHROPIC_API_KEY`, `FAL_KEY`. Optional: `NOSLOP_LLM_MODEL`.
+Env (`.env`, loaded automatically): `FAL_KEY` (all models, Claude included, go through fal by default). Optional: `NOSLOP_FAL_LLM_MODEL` (default `anthropic/claude-opus-5.5`), or `NOSLOP_LLM_PROVIDER=anthropic` + `ANTHROPIC_API_KEY` to call Anthropic directly.
